@@ -42,7 +42,7 @@ Enamikule piisab ühest projektist. Loo uus projekt siis, kui tööd tuleb hoida
 
 Saad valida, kuidas projektiga alustada:
 
-- **"Seadistame koos"** on märgitud valikuna **"Soovitatud"** ja juba valitud. Taibu esitab sinu vastuste põhjal mõned küsimused, saab vaadata sinu veebisaiti ning loob lõpuks kaks kuni neli abilist. Igaüks neist saab esimese ülesande. Selleks kulub umbes kümme minutit. Taibu töötab palju paremini, kui tunneb sinu ettevõtet.
+- **"Seadistame koos"** on märgitud valikuna **"Soovitatud"** ja juba valitud. Taibu esitab sinu vastuste põhjal mõned küsimused, saab vaadata sinu veebisaiti ning loob lõpuks kaks kuni neli abilist. Igaüks neist saab esimese ülesande. Selleks kulub umbes kümme minutit. Taibu töötab palju paremini, kui tunneb sinu ettevõtet. See ei küsi kunagi sama asja kaks korda. Enne lõpetamist näitab samm **"Kontroll"** teema kaupa, kuidas Taibu sinust aru sai, ja saad vajaduse korral kõike parandada. Kui lähed tagasi, on su vastused endiselt alles.
 - **"Alusta kohe"** jätab küsimused vahele ja Taibu õpib sinu ettevõtet tundma töö käigus. Seda valikut pakutakse alates teisest projektist. Esimene projekt algab alati intervjuuga.
 - **"Too midagi teisest projektist üle"** võimaldab valida ükshaaval, mida olemasolevast projektist kopeerida. Kopeeritakse ainult sinu märgitud asjad.
 

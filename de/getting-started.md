@@ -42,7 +42,7 @@ Die meisten brauchen nur ein Projekt. Erstelle ein weiteres, wenn Arbeitsbereich
 
 Du entscheidest, wie das Projekt beginnt:
 
-- **"Gemeinsam einrichten"** ist als **"Empfohlen"** gekennzeichnet und bereits ausgewählt. Taibu stellt einige Fragen, die auf deinen Antworten aufbauen, kann sich deine Website ansehen und richtet abschließend zwei bis vier Helfer ein, die jeweils eine erste Aufgabe erhalten. Das dauert etwa zehn Minuten. Taibu arbeitet deutlich besser, sobald es dein Unternehmen kennt.
+- **"Gemeinsam einrichten"** ist als **"Empfohlen"** gekennzeichnet und bereits ausgewählt. Taibu stellt einige Fragen, die auf deinen Antworten aufbauen, kann sich deine Website ansehen und richtet abschließend zwei bis vier Helfer ein, die jeweils eine erste Aufgabe erhalten. Das dauert etwa zehn Minuten. Taibu arbeitet deutlich besser, sobald es dein Unternehmen kennt. Taibu fragt dich nie zweimal dasselbe. Vor dem Abschluss siehst du im Schritt **"Prüfen"** Thema für Thema, was Taibu verstanden hat, und kannst alles korrigieren. Wenn du zurückgehst, bleiben deine Antworten erhalten.
 - **"Jetzt starten"** überspringt die Fragen. Taibu lernt deine Angaben stattdessen während der Arbeit kennen. Diese Option wird ab deinem zweiten Projekt angeboten. Dein erstes Projekt beginnt immer mit dem Interview.
 - Mit **"Etwas aus einem anderen Projekt übernehmen"** kannst du einzeln auswählen, was aus einem vorhandenen Projekt kopiert werden soll. Es wird nur übernommen, was du auswählst.
 

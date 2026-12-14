@@ -42,7 +42,7 @@ Most people need one project. Make another when work must stay separate.
 
 You choose how the project starts:
 
-- **"Get set up together"** is marked **"Recommended"** and is chosen already. Taibu asks a few questions that follow your answers, can take a look at your website, and ends with two to four helpers that each have a first task. It takes about ten minutes, and Taibu works much better once it knows your business.
+- **"Get set up together"** is marked **"Recommended"** and is chosen already. Taibu asks a few questions that follow your answers, can take a look at your website, and ends with two to four helpers that each have a first task. It takes about ten minutes, and Taibu works much better once it knows your business. It never asks the same thing twice. Before the end a **"Check"** step shows what Taibu understood, topic by topic, and you can correct any of it. If you go back, your answers are still there.
 - **"Start right now"** skips the questions and Taibu picks up your details as you work. It is offered from your second project on: your first project always starts with the interview.
 - **"Bring something over from another project"** lets you pick, item by item, what to copy from a project you already have. Nothing comes along unless you tick it.
 
