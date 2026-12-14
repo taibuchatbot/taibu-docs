@@ -29,7 +29,7 @@ Jede Kachel zeigt eine Live-Vorschau der App. Klicke darauf, um die App in Taibu
 | **Live** | Ein kleiner lokaler Server liest die Daten bei jedem Öffnen neu ein | Die App ist für dich bestimmt und du möchtest die aktuellen Zahlen sehen |
 | **Snapshot** | Eine einzelne HTML-Datei, in die die Daten eingebettet sind | Du möchtest sie an einen Kunden oder deine Steuerberatung senden |
 
-Eine Kachel mit der Aufschrift **"Läuft nicht"** gehört zu einer Live-App, deren Server angehalten wurde. Öffne sie und klicke auf **"Server starten"**.
+Eine Kachel mit der Aufschrift **"Läuft nicht"** gehört zu einer Live-App mit angehaltenem Server. Beim Öffnen startet er automatisch, wenn ein Startbefehl gespeichert ist. Falls das nicht klappt, klicke auf **"Server starten"** und lies die angezeigte Fehlermeldung.
 
 Mit **"Manuell hinzufügen"** unten kannst du eine HTML-Datei oder einen bereits von dir betriebenen Server hinzufügen, optional mit einem Startbefehl.
 

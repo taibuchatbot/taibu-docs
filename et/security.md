@@ -11,7 +11,7 @@ Taibu AI OS on Windowsi ja macOS-i töölauarakendus. See käivitab kasutaja arv
 Sellest tuleneb kolm asja, mida käsitletakse selle lehe ülejäänud osas:
 
 - **AI-mudel töötab pilves.** Claude Code'i kasutamisel saadetakse agendi loetud ja kirjutatud sisu Anthropicule kasutaja enda Claude'i tellimuse ja Anthropicu tingimuste alusel. Codexi kasutamisel saadetakse see OpenAI-le. Kohaliku mudeli kasutamisel ei lahku midagi arvutist.
-- **Taibul ei ole serverit, kus sinu sisu hoitakse.** Projektid, mälu, tegevuslogi, võtmed ja mustandid on tavalised failid kasutaja arvutis. Arvutist lahkuva teabe täielik loend on jaotises 2.
+- **Projektifailid asuvad sinu arvutis.** Projektid, mälu, tegevuslogi, võtmed ja mustandid on kohalikud failid. Jagatud tiimisisu krüptitakse ja salvestatakse tiimi valitud edastuskanalisse. AI-mootorid ja ühendatud teenused saavad andmed, mille neile saadad. Jaotises 2 on nende kanalite loend.
 - **Agent, mis saab faile muuta ja käske käivitada, on võimas tööriist.** Jaotistes 3 kuni 7 kirjeldatakse selle kaitsekihte: mida agent ei saa kunagi teha, milleks peab ta luba küsima, kuidas käsitletakse väljast pärit teksti, kuidas tema tööd kontrollitakse ja mida salvestatakse.
 
 ## 2. Kõik, mis sellest arvutist lahkub
@@ -21,9 +21,9 @@ Sellest tuleneb kolm asja, mida käsitletakse selle lehe ülejäänud osas:
 | Viibad, püsijuhised, mälu kokkuvõte, agendi loetud failide sisu ja käivitatud käskude väljund | Anthropic (Claude Code) või OpenAI (Codex) | Agendi igal sammul ja iga rutiini käitamisel | Kõik, mida agent ülesande täitmiseks vajab. See on mudelipäring ise. Kohaliku Ollama mudeli kasutamisel seda ei saadeta. |
 | Veebilehed ja otsingutulemused, mida agent küsib | Asjaomastele veebisaitidele | Ainult siis, kui agent kasutab oma veebitööriistu | Päring. Tulemused tulevad tagasi ja neid käsitletakse ebausaldusväärse tekstina (jaotis 5). |
 | Litsentsikontroll | Taibu litsentsiteenusele, Supabase'i servafunktsioonile | Litsentsivõtme sisestamisel, seejärel rakenduse igal käivitamisel ja iga 24 tunni järel, kuni rakendus on avatud. Kontrollide vahel kontrollitakse salvestatud litsentsi kehtivust kohapeal aegumiskuupäeva järgi. | Litsentsivõti, seadme identifikaator, arvuti nimi, platvorm ja rakenduse versioon. Projekti sisu ei saadeta. |
-| Uuenduse kontrollimine ja allalaadimine | Taibu uuendusteenusele litsentsikontrolli kaudu | Ainult järkudes, kus uuendamine on lubatud: üks kord pärast käivitamist ja seejärel iga kuue tunni järel | Platvormi nimi. Allalaadimine algab alles pärast kasutaja nõusolekut. Uuendus installitakse rakenduse sulgemisel, mitte seansi ajal. |
+| Uuenduse kontrollimine ja allalaadimine | Taibu avalikku uuenduskanalisse GitHubis | Veidi pärast käivitamist, iga kuue tunni järel või käsitsi kontrollides | Versiooniinfo ja uuendusfailid. Windowsis algab allalaadimine automaatselt, Macis kasutaja nõusolekul. Uuendus installitakse sulgemisel või taaskäivitamisel. |
 | Tegevuslogi kontrollsumma | Avalikule RFC 3161 ajatempli teenusele (DigiCert või varuvariandina FreeTSA) | Võrguühenduse olemasolul iga viieteistkümne minuti järel, ainult siis, kui logi on täienenud | Üks 32-baidine räsi. Ei faili, failiteed ega sisu. |
-| Team Sharingu paketid | Administraatori valitud edastuskanalisse: jagatud kausta, git-kaughoidlasse või Taibu Cloudi | Kui Team Sharing on sisse lülitatud | Ainult šifreeritud sisu, AES-256-GCM. Võtmed ei lahku kunagi seadmest. Vaata jaotist 8. |
+| Team Sharingu paketid | Administraatori valitud edastuskanalisse: jagatud kausta, git-kaughoidlasse või Taibu Cloudi | Kui Team Sharing on sisse lülitatud | Ainult šifreeritud sisu, AES-256-GCM. Privaatsed allkirjastamis- ja võtmevahetusvõtmed ei lahku seadmest. Vaata jaotist 8. |
 | Telefoni ümbrikud | Taibu vahendusteenusele, Supabase'i projekti | Kuni telefon on seotud | Suletud ümbrikud, mida vahendusteenus ei saa avada. Vaata jaotist 8. |
 | Allkirjastatud kokkulepped ja abilehed | Taibu avalikesse GitHubi hoidlatesse | Korrapäraselt | Ainult allalaadimine. Kokkulepetel on Ed25519 allkiri, mida rakendus enne kasutamist kontrollib. |
 | Dikteerimise heli | Mitte kellelegi | | whisper.cpp transkribeerib kõne seadmes. Mootori binaarfail laaditakse ühe korra alla whisper.cpp projekti GitHubi väljalaskest ja selle versioon on fikseeritud. |
@@ -168,8 +168,8 @@ Allalaadimise edenemist näidatakse paneelil ja see võib jätkuda ka siis, kui 
 - **Renderdusprotsessi eraldamine.** Aken töötab sisselülitatud kontekstieralduse ja väljalülitatud Node'i integratsiooniga. Leht suhtleb põhiprotsessiga ainult nimeliste kutsete jaoks mõeldud kitsa silla kaudu. Agentide loodud rakendused avanevad eraldi liivakastiga seansis.
 - **Seaded.** Seadistusfail kirjutatakse järjekorra kaudu atomaarselt ja selle kõrval hoitakse varukoopiat. Failist, mida ei saa sõeluda, keeldutakse selle ülekirjutamise asemel.
 - **Koodi allkirjastamine.** Windowsi installerid on koodiallkirjastatud ja ajatempliga. macOS-i järgud allkirjastatakse ja notariaalselt kinnitatakse väljalaskekonveieri kaudu. Windowsis kontrolli faili digitaalallkirja atribuute, macOS-is kasuta käsku `spctl --assess`.
-- **Uuendused.** Taibu kontrollib uut versiooni taustal veidi pärast käivitamist ja seejärel iga kuue tunni järel. Uuendus laaditakse alla alles pärast kasutaja nõusolekut ja installitakse rakenduse sulgemisel, mitte seansi ajal. Taibu ei luba minna tagasi vanemale versioonile.
-- **Kolmandate poolte komponendid.** Taibu kasutab avatud lähtekoodiga teeke ja mõne kaasasoleva teegi kohta on praegu avaldatud turvahoiatused. Kõigil juhtudel pärineb nende töödeldav sisend Taibult endalt või saabub teenusest krüptitud ühenduse kaudu, mitte võõralt sisestajalt. Seetõttu ei saa neid kasutada hoiatustes kirjeldatud viisil. Nende asendamine või uuendamine on järgmine kavandatud töö. Pärast selle lõpetamist uuendatakse ka seda lõiku.
+- **Uuendused.** Taibu kontrollib uut versiooni veidi pärast käivitamist ja iga kuue tunni järel. Windowsis laaditakse allkirjastatud uuendused taustal alla. Macis valid ise, millal allalaadimist alustada. Uuendus installitakse äpi sulgemisel või taaskäivitamisel, mitte keset tööd. Vanemat versiooni uuendaja ei paigalda.
+- **Kolmandate osapoolte komponendid.** Taibu sisaldab avatud lähtekoodiga teeke. See abileht ei ole värske turvanõrkuste kontroll. Konkreetsete turvateadete hindamiseks tuleb kontrollida paigaldatud versiooni sõltuvusi.
 - **Veel tegemata ja seda öeldakse otse.** Rakenduse sees usaldab tööd tegev osa akent joonistavat osa, kui see annab talle failitee. Neid kontrolle tugevdatakse, et iga failitee puhul kinnitataks selle asumine avatud projektis või rakenduse enda kaustas. See on järgmine turvatöö pärast ülaltoodud komponentide uuendamist.
 
 ## 11. IT-meeskonna küsimused ja lühivastused
@@ -180,7 +180,7 @@ Allalaadimise edenemist näidatakse paneelil ja see võib jätkuda ka siis, kui 
 
 **Kas saame piirata kõik kasutajad tasemele "Kõigepealt plaan"?** Iga kasutaja valib taseme iga agendi jaoks eraldi. Praegu puudub keskne poliitika ja MDM-seadistus.
 
-**Kas seda saab kasutada täielikult võrguühenduseta?** Kohaliku Ollama mudeliga küll. Ükski mudelipäring ei lahku arvutist. Sel juhul litsentsikontrolli, ajatempli välist tõendamist ega uuendajat ei käivitata ning logi jääb väliselt tõendamata, kuni arvuti on taas võrgus.
+**Kas Taibut saab kasutada võrguühenduseta?** Kohalik Ollama mudel saab vastata ja kohalike failidega töötada ka internetita. Aktiveerimine, allalaadimised, litsentsi uuendamine ja võrguteenused vajavad ühendust. Internetita kasutamine sõltub salvestatud litsentsi kehtivusest. Tegevuslogi saab järgmise välise ajatempli, kui arvuti on taas võrgus.
 
 **Kus asub auditijälg ja kas seda saab eksportida?** Vaata jaotist 7. Iga rida asub arvutis ning Tegevuslogi lehel saab nähtavad read JSON-vormingus eksportida.
 

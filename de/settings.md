@@ -74,7 +74,7 @@ Was ein Agent niemals tun darf, wofür er nachfragen muss, was auf dich wartet, 
 
 ## Aktivitätsprotokoll
 
-Die Aufzeichnung der Aktivitäten von dir und deinen Agenten: welche Aufgaben gestellt wurden, welche Tools ausgeführt wurden und welche Dateien sich geändert haben. Sie bleibt auf diesem Computer, kann weder deaktiviert noch bearbeitet werden und zeigt an, ob sie unverändert ist. **"Angezeigtes exportieren"** speichert die aktuelle Ansicht.
+Die Aufzeichnung der Aktivitäten von dir und deinen Agenten: welche Aufgaben gestellt wurden, welche Tools ausgeführt wurden und welche Dateien sich geändert haben. Sie bleibt auf diesem Computer und lässt sich in der App nicht deaktivieren. Die Integritätsprüfung erkennt Änderungen an gespeicherten Einträgen. **"Angezeigtes exportieren"** speichert die aktuelle Ansicht.
 
 ## Lizenz
 

@@ -74,7 +74,7 @@ What an agent can never do, what it must ask for, what waits for you, what is ch
 
 ## Activity log
 
-The record of what you and your agents did: what was asked, which tools ran and which files changed. It stays on this computer, cannot be switched off or edited, and says whether it is intact. **"Export what is shown"** saves the current view.
+The record of what you and your agents did: what was asked, which tools ran and which files changed. It stays on this computer and cannot be switched off in the app. Its integrity check detects changes to recorded entries. **"Export what is shown"** saves the current view.
 
 ## Licence
 

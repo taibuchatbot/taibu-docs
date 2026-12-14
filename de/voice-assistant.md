@@ -48,7 +48,7 @@ Jeder Agent und auch der Sprachassistent kann ändern, was auf deinem Bildschirm
 - die Einführung starten
 - den Dialog zum Teilen eines Ordners öffnen
 
-Dadurch ändert sich nur, was du siehst. Agenten und der Sprachassistent verwenden diese Funktion niemals, um etwas zu senden, freizugeben oder zu löschen, etwas auszuführen oder deine Schlüssel beziehungsweise den sicheren Modus zu ändern.
+Diese Funktionen dienen der Navigation und Darstellung. Sie senden oder genehmigen keine Entwürfe, löschen keine Dateien und ändern weder Schlüssel noch den sicheren Modus. Beim Öffnen einer lokalen App kann ihr gespeicherter Server starten.
 
 ## Frag Taibu, wie Taibu funktioniert
 

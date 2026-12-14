@@ -29,7 +29,7 @@ Each tile is a live preview of the app. Click it to open the app inside Taibu.
 | **Live** | A small local server reads the data fresh each time you open it | It is for you and you want today's numbers |
 | **Snapshot** | One HTML file with the data baked in | You want to send it to a client or your accountant |
 
-A tile that says **"Not running"** is a live app whose server is stopped: open it and press **"Start server"**.
+A tile that says **"Not running"** is a live app whose server is stopped. Opening the tile starts it automatically when it has a saved start command. If it does not start, use **"Start server"** and read the error shown.
 
 **"Add one manually"** at the bottom adds an HTML file or a server you already run, with an optional start command.
 

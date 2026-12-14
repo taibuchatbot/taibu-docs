@@ -48,7 +48,7 @@ Kõik agendid ja häälassistent saavad muuta seda, mida sa ekraanil näed. Palu
 - alustada tutvustust
 - avada kausta jagamise dialoogi
 
-See muudab ainult seda, mida sa ekraanil näed. Agendid ega häälassistent ei kasuta seda kunagi millegi saatmiseks, kinnitamiseks, kustutamiseks või käivitamiseks ega sinu võtmete või turvarežiimi muutmiseks.
+Nende toimingutega saab äpis liikuda ja selle välimust muuta. Need ei saada ega kinnita mustandeid, kustuta faile ega muuda võtmeid või turvarežiimi. Kohaliku äpi avamisel võib käivituda selle salvestatud server.
 
 ## Küsi Taibult, kuidas Taibu töötab
 

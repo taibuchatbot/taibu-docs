@@ -31,7 +31,7 @@ Der Sprachassistent benötigt deinen AssemblyAI-Schlüssel. Füge ihn unter **Ei
 Sie sind Teil des Team-Abos. Weitere Informationen findest du unter [Lizenz und Abrechnung](licence.md).
 
 **Eine App ist leer**
-Ihr Server läuft nicht. Öffne die App erneut über Apps oder bitte den Agenten, der sie erstellt hat, sie zu starten.
+Prüfe, ob ihr Server läuft. Öffne sie erneut über Apps, um den gespeicherten Startbefehl auszuführen, oder bitte den zuständigen Agenten, die Fehlermeldung zu prüfen. Läuft die App außerhalb von Taibu, bleibt aber in einer älteren Taibu-Version leer, aktualisiere auf 2.1.0 oder neuer.
 
 ## Lizenz
 
@@ -57,6 +57,6 @@ Das ist auf gewöhnlicher Hardware zu erwarten. Verwende Claude Code oder Codex 
 
 ## Deine Daten und Sicherungen
 
-Alle Daten befinden sich in deinem Projektordner. Auf einem Taibu-Server wird nichts gespeichert. Kopiere für eine Sicherung den Projektordner oder verwende **"Exportieren (zip)"** in der Projektauswahl. Wenn du auf einen neuen Computer wechselst, installiere und aktiviere Taibu und wähle anschließend **"Importieren (zip)…"**.
+Deine Projektdateien liegen im Projektordner. Geteilte Teaminhalte liegen zusätzlich verschlüsselt im Teamspeicher. Sichere die Dateien durch Kopieren des Projektordners oder mit **"Exportieren (zip)"** in der Projektauswahl. App-Einstellungen, Protokolle und Geräteidentitäten werden getrennt gespeichert. Installiere und aktiviere Taibu auf dem neuen Computer, wähle **"Importieren (zip)…"** und melde dich erneut bei deiner KI-Engine an.
 
 Welche Daten deinen Computer verlassen, erfährst du unter [Sicherheit](security.md).

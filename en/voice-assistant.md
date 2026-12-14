@@ -48,7 +48,7 @@ Any agent, and the voice assistant, can change what is on your screen. Ask in pl
 - start the tour
 - open the Share dialog for a folder
 
-This only changes what you see. Agents and the voice assistant never use it to send, approve or delete anything, run anything, or change your keys or secure mode.
+These controls navigate and change the appearance of the app. They do not send or approve drafts, delete files, or change keys or secure mode. Opening a local app can start its saved server.
 
 ## Ask Taibu how Taibu works
 

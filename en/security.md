@@ -11,7 +11,7 @@ Taibu AI OS is a desktop application for Windows and macOS. It runs an AI coding
 Three consequences follow, and the rest of this page is about them:
 
 - **The AI model runs in the cloud.** With Claude Code, what the agent reads and writes is sent to Anthropic under the person's own Claude subscription and Anthropic's terms. With Codex, to OpenAI. With a local model, nothing leaves the computer.
-- **Taibu has no server that stores your content.** Projects, memory, the activity log, keys and drafts are ordinary files on the person's computer. The short list of what does leave is in section 2.
+- **Your project files are stored locally.** Projects, memory, the activity log, keys and drafts are ordinary files on your computer. Shared team content is encrypted and stored through the team's chosen transport. AI engines and connected services receive the data you send them. Section 2 lists these channels.
 - **An agent that can edit files and run commands is a power tool.** Sections 3 to 7 describe the ladder of controls around it: what it can never do, what it must ask for, how outside text is handled, how its work is checked, and what is recorded.
 
 ## 2. Everything that leaves this computer
@@ -21,9 +21,9 @@ Three consequences follow, and the rest of this page is about them:
 | Prompts, the standing instructions, the memory summary, the contents of files the agent reads, and the output of commands it runs | Anthropic (Claude Code) or OpenAI (Codex) | Every agent turn and every routine run | Whatever the agent needs for the task. This is the model call itself. Not sent with a local Ollama model. |
 | Web pages and search results the agent asks for | The sites in question | Only when an agent uses its web tools | The request. Results come back and are treated as untrusted text (section 5). |
 | Licence check | Taibu's licence service, a Supabase edge function | When a licence key is entered, then each time the app starts and every 24 hours while it is open. Between checks the stored licence is evaluated locally against its expiry date. | The licence key, a machine identifier, the computer's name, the platform and the app version. No project content. |
-| Update check and download | Taibu's update service, through the licence gate | Only in builds where updating is enabled: once after launch, then every six hours | The platform name. A download starts only after the person agrees, and installs on quit, never mid-session. |
+| Update check and download | Taibu's public update feed on GitHub | Shortly after launch and every six hours, or when you check manually | The release index and update files. Windows downloads automatically; Mac asks before downloading. Installation happens on quit or restart. |
 | A checksum of the activity log | A public RFC 3161 timestamp authority (DigiCert, or FreeTSA as fallback) | Every fifteen minutes while online, only when the log has grown | One 32-byte hash. No file, no path, no content. |
-| Team Sharing bundles | The transport the admin chose: a shared folder, a git remote, or Taibu Cloud | While Team Sharing is on | Ciphertext only, AES-256-GCM. Keys never leave the device. See section 8. |
+| Team Sharing bundles | The transport the admin chose: a shared folder, a git remote, or Taibu Cloud | While Team Sharing is on | Ciphertext only, AES-256-GCM. Private signing and agreement keys never leave the device. See section 8. |
 | Phone envelopes | Taibu's relay, a Supabase project | While a phone is paired | Sealed envelopes the relay cannot open. See section 8. |
 | The signed conventions and the help pages | Taibu's public GitHub repositories | Periodically | Download only. The conventions carry an Ed25519 signature the app verifies before use. |
 | Dictation audio | Nobody | | Speech is transcribed on the device by whisper.cpp. The engine binary is downloaded once from the whisper.cpp project's GitHub release, version pinned. |
@@ -168,8 +168,8 @@ The download shows its progress in the panel and can run while the panel is clos
 - **Renderer isolation.** The window runs with context isolation on and Node integration off; the page talks to the main process only through a narrow bridge of named calls. Apps built by agents open in a separate sandboxed session.
 - **Settings.** The settings file is written atomically through a queue, with a backup kept beside it, and a file that cannot be parsed is refused rather than overwritten.
 - **Code signing.** Windows installers are code signed and timestamped; macOS builds are signed and notarised through the release pipeline. Verify with the file's digital signature properties on Windows and `spctl --assess` on macOS.
-- **Updates.** Taibu checks quietly for a new version shortly after launch and every six hours. It downloads only after the person agrees, installs when the app is closed rather than mid-session, and refuses to go backwards to an older version.
-- **Third party components.** Taibu is built on open source libraries, and a few of the ones it ships currently carry published advisories. In each case the input they handle comes from Taibu itself or from a service over an encrypted connection, not from anything a stranger can supply, so none of them is reachable in the way the advisory describes. Replacing or upgrading them is the next planned piece of work, and this paragraph will say so when it is done.
+- **Updates.** Taibu checks shortly after launch and every six hours. Windows downloads signed updates in the background. On Mac you choose when to download. Installation happens when you quit or choose to restart, never in the middle of your work. The updater refuses older versions.
+- **Third party components.** Taibu includes open source libraries. This help page is not a current dependency vulnerability scan; use an audit of the installed version to assess specific advisories.
 - **Not yet done, and said so.** Inside the application, the part that does the work trusts the part that draws the window when it is handed a file path. Those checks are being tightened so every path is confirmed to sit inside the open project or the app's own folder. It is the next security item after the components above.
 
 ## 11. Questions an IT team asks, with short answers
@@ -180,7 +180,7 @@ The download shows its progress in the panel and can run while the panel is clos
 
 **Can we restrict everyone to "Plan first"?** Each person chooses per agent. There is no central policy or MDM setting today.
 
-**Can we run it fully offline?** With a local Ollama model, yes: no model call leaves the computer. The licence check, the timestamp witness and the updater then simply do not run, and the log stays unwitnessed until the machine is online.
+**Can we run it offline?** A local Ollama model can answer and work with local files offline. Activation, downloads, licence renewal and online tools need a connection. Offline use depends on the cached licence still being valid. The activity log gets its next outside timestamp when the computer is back online.
 
 **Where is the audit trail and can we export it?** Section 7. Every line is on the computer; the Activity log page exports the visible rows as JSON.
 

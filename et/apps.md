@@ -29,7 +29,7 @@ Igal paanil on äpi reaalajas eelvaade. Klõpsa paani, et avada äpp Taibus.
 | **Kasutusel** | Väike kohalik server loeb äpi avamisel alati värsked andmed | Kasutad äppi ise ja vajad tänaseid andmeid |
 | **Hetktõmmis** | Üks HTML-fail, millesse andmed on salvestatud | Soovid selle saata kliendile või raamatupidajale |
 
-Paan kirjega **"Ei tööta"** tähistab reaalajas töötavat äppi, mille server on peatatud. Ava see ja vajuta **"Käivita server"**.
+Paan kirjega **"Ei tööta"** tähistab äppi, mille server on peatatud. Paani avamisel käivitub server automaatselt, kui äpil on salvestatud käivituskäsk. Kui käivitamine ei õnnestu, vali **"Käivita server"** ja vaata kuvatud veateadet.
 
 Lehe allosas oleva valikuga **"Lisa käsitsi"** saad lisada HTML-faili või juba töötava serveri ning soovi korral ka käivituskäsu.
 

@@ -74,7 +74,7 @@ Siin määrad, mida agent ei tohi kunagi teha, milleks peab ta luba küsima, mis
 
 ## Tegevuslogi
 
-Ülevaade sinu ja su agentide tegevusest: mida küsiti, milliseid tööriistu käitati ja milliseid faile muudeti. Logi jääb sellesse arvutisse. Seda ei saa välja lülitada ega muuta ning see näitab, kas logi on terviklik. **"Ekspordi kuvatav"** salvestab parajasti kuvatava vaate.
+Ülevaade sinu ja su agentide tegevusest: mida küsiti, milliseid tööriistu käitati ja milliseid faile muudeti. Logi jääb sellesse arvutisse ning seda ei saa äpist välja lülitada. Tervikluse kontroll tuvastab salvestatud kirjete muutmise. **"Ekspordi kuvatav"** salvestab parajasti kuvatava vaate.
 
 ## Litsents
 

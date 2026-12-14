@@ -31,7 +31,7 @@ Häälassistent vajab sinu AssemblyAI võtit. Lisa see jaotises **Seaded → Koh
 Need kuuluvad tiimipaketti. Vaata lehte [Litsents ja arveldamine](licence.md).
 
 **Rakendus on tühi**
-Selle server ei tööta. Ava äpp Äppide lehelt uuesti või palu selle loonud agendil server käivitada.
+Kontrolli, kas server töötab. Ava äpp Äppide lehelt uuesti, et selle salvestatud käivituskäsk tööle panna, või palu äpi loonud agendil veateadet uurida. Kui äpp töötab väljaspool Taibut, kuid vanemas Taibus jääb tühjaks, uuenda Taibu versioonile 2.1.0 või uuemale.
 
 ## Litsents
 
@@ -57,6 +57,6 @@ Tavalise riistvara puhul on see ootuspärane. Nõudlikumate tööde jaoks kasuta
 
 ## Sinu andmed ja varukoopiad
 
-Kõik asub sinu projektide kaustas. Taibu serveris ei säilitata midagi. Varukoopia tegemiseks kopeeri projekti kaust või kasuta projektivahetajas valikut **"Ekspordi (zip)"**. Uude arvutisse kolimiseks installi ja aktiveeri Taibu, seejärel vali **"Impordi (zip)…"**.
+Projektifailid asuvad projekti kaustas. Jagatud tiimisisust on krüptitud koopiad ka tiimi andmehoidlas. Failide varundamiseks kopeeri projekti kaust või vali projektivahetajas **"Ekspordi (zip)"**. Äpi üldseaded, logid ja seadme identiteet asuvad eraldi. Uues arvutis installi ja aktiveeri Taibu, vali **"Impordi (zip)…"** ning logi AI-mootorisse uuesti sisse.
 
 Arvutist väljapoole saadetavad andmed on loetletud lehel [Turvalisus](security.md).

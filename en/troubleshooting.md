@@ -31,7 +31,7 @@ The voice assistant needs your AssemblyAI key. Add it in **Settings → Customis
 They are part of the Team plan. See [Licence and billing](licence.md).
 
 **An app is blank**
-Its server is not running. Open the app again from Apps, or ask the agent that built it to start it.
+Check that its server is running. Open it again from Apps to start its saved command, or ask the agent that built it to read the error. If it runs outside Taibu but stays blank inside an older copy of Taibu, update to 2.1.0 or newer.
 
 ## Licence
 
@@ -57,6 +57,6 @@ Expected on ordinary hardware. Use Claude Code or Codex for demanding work.
 
 ## Your data and backups
 
-Everything is in your projects folder; nothing is stored on a Taibu server. To back up, copy the project folder or use **"Export (zip)"** in the project switcher. To move to a new computer, install Taibu, activate it, then **"Import (zip)…"**.
+Your project files are in the project folder. Shared team content also has encrypted copies in the team's storage. Copy the project folder or use **"Export (zip)"** in the project switcher to back up its files. App-level settings, logs and device identities are separate. On a new computer, install and activate Taibu, then use **"Import (zip)…"** and sign in to your engine again.
 
 What leaves your computer is listed in [Security](security.md).
