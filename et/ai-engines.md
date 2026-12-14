@@ -1,57 +1,62 @@
-# AI mootorid
+# AI-mootorid
 
-Taibu AI OS saab töötada kolme eri AI mootoriga. Vali sobiv mootor menüüst **Seaded → AI Engine**. Sinu projektid, failid ja oskused jäävad samaks, muutub ainult töö tegev AI.
+Taibu töötab kolme erineva AI-mootoriga. Vali sobiv jaotises **Seaded → Üldine → "AI-mootor"**. Sinu projektid, failid ja oskused jäävad samaks. Muutub ainult AI, mis töö ära teeb.
 
 ## Kolm mootorit
 
-| | Claude Code | OpenAI Codex | Local model (Ollama) |
+| | Claude Code | OpenAI Codex | Kohalik mudel (Ollama) |
 |---|---|---|---|
-| **Sul on vaja** | Claude tellimust, Pro või Max | ChatGPT tellimust, Plus, Pro või Team | Korralikku arvutit, muud mitte |
+| **Vajad** | Claude'i tellimust (Pro/Max) | ChatGPT tellimust (Plus/Pro/Team) | Piisavalt võimekat arvutit, ei midagi muud |
 | **Maksumus** | Sinu olemasolev tellimus | Sinu olemasolev tellimus | Tasuta, töötab sinu arvutis |
 | **Internet** | Vajalik | Vajalik | **Pole vajalik**, töötab täielikult võrguühenduseta |
-| **Kvaliteet** | Parim, täisfunktsionaalne kasutus | Väga hea | Sõltub mudelist ja sinu riistvarast, keeruka mitme sammuga töö puhul on tuntavalt nõrgem |
-| **Oskused (/onboard, /audit…)** | Algupärane tugi | Jah, Taibu kopeerib need kohta, kust Codex neid otsib | Jah, aga vaata allolevat hoiatust |
+| **Kvaliteet** | Parim, täielik kasutuskogemus | Väga hea | Oleneb mudelist ja sinu riistvarast, keeruliste ja mitmeetapiliste ülesannete puhul märgatavalt nõrgem |
+| **Oskused (/onboard, /audit…)** | Sisseehitatud | Jah, Taibu kopeerib need sinna, kust Codex neid otsib | Jah, kuid vaata allolevat hoiatust |
 | **Rutiinid** | Jah | Jah | Ei ole soovitatav |
-| **Tööriistade ühendamine (MCP)** | Jah | Jah, oma registriga | Jah, sama nagu Codexil |
-| **Gmail / Drive / Calendar** | Jah | **Ei**, need on Claude konto ühendused | **Ei** |
+| **Tööriistade ühendamine (MCP)** | Jah | Jah, oma register | Jah, sama mis Codexil |
+| **Gmail / Drive / Calendar** | Jah | **Ei**, need on Claude'i konto ühendused | **Ei** |
 
-**Soovitus:** kasuta täielikuks kasutuseks Claude Code'i. Vali Codex, kui maksad juba ChatGPT eest, aga mitte Claude'i eest. Kohalik mudel sobib siis, kui privaatsus või võrguühenduseta töö on tähtsam kui viimistletud tulemus.
+**Meie soovitus:** täieliku kasutuskogemuse jaoks vali Claude Code. Codex sobib siis, kui maksad juba ChatGPT eest, kuid mitte Claude'i eest. Kohalik mudel sobib siis, kui privaatsus või võrguühenduseta töö on tähtsam kui viimistlus.
 
-## Claude Code, vaikimisi
+## Claude Code (vaikimisi)
 
-1. Paigalda: `winget install Anthropic.Claude` , rakendus pakub seda ka esimesel käivitamisel
-2. Logi sisse oma Claude tellimusega, rakendus juhendab sind.
+1. Paigaldamine: sisselogimisaknas on paigaldusnupp. Esimesel käivitamisel paigaldab Taibu Claude Code'i sinu eest.
+2. Logi sisse oma Claude'i tellimusega. Rakendus juhendab sind.
 
 ## OpenAI Codex
 
-1. Paigalda: `npm install -g @openai/codex`
-2. Seaded → AI Engine → **OpenAI Codex** , rakendus avab `codex login`, logi brauseris sisse oma ChatGPT kontoga.
-3. Valmis. Sinu projektijuhised toimivad automaatselt, tööruum sisaldab faili `AGENTS.md`, mida Codex loeb.
+1. Ava Codexi sisselogimisaken. Esimesel käivitamisel klõpsa sisselogimisakna allservas nuppu **"Sul on hoopis ChatGPT? Kasuta OpenAI Codexit"**. Hiljem saad valida agendi mootoriks **OpenAI Codex**, kasutades sõnumikasti all olevat nuppu.
+2. Klõpsa **"Paigalda OpenAI Codex"**. Taibu laadib OpenAI programmi alla, umbes 200 MB, võrdleb seda OpenAI avaldatud kontrollsummaga ja paigutab selle sinu kasutajakausta. Node.js-i ega terminali pole vaja.
+3. Klõpsa **"Logi ChatGPT-ga sisse"** ja logi brauseris oma ChatGPT kontoga sisse (Plus, Pro või Team).
+4. Ongi kõik. Sinu projekti juhised töötavad automaatselt, sest tööruumis on fail `AGENTS.md`, mida Codex loeb.
 
-## Local model (Ollama)
+Kui Codex on arvutisse juba paigaldatud, näiteks npm-iga, kasutab Taibu olemasolevat paigaldust ja jätab 2. sammu vahele.
 
-Töötab täielikult sinu arvutis, sinu arvutist ei lahku midagi. Sobib tundlike andmete ja võrguühenduseta töö jaoks.
+Taibu käivitab Codexi toetatud valikuga, mis ei nõua koodihoidlat. Seetõttu töötab uus Taibu projekt ka siis, kui seda pole Git-hoidlana lähtestatud. AI kasutamiseks pole vaja käivitada käsku `git init`.
 
-1. Paigalda [Ollama](https://ollama.com) ja tõmba koodimudel, näiteks: `ollama pull gpt-oss:20b`
-2. Paigalda Codex CLI, see juhib kohalikku mudelit: `npm install -g @openai/codex`
-3. Seaded → AI Engine → **Local model (Ollama)**. Mudelivalija näitab kõiki mudeleid, mis Ollamal olemas on.
+## Kohalik mudel (Ollama)
 
-**Aus ootus:** kohalik mudel ei ole Claude ja vahe on suurem, kui esmapilgul paistab. Taibu annab kohalikule mudelile samad juhised, mälu ja oskused nagu igale teisele mootorile, seega piirang ei ole ühendustes, vaid mudelis endas. Väike mudel, umbes 4B, võib pikalt arutleda ja siis jätta tööriista üldse kasutamata, see tähendab, et ta ei saa muuta faile, käivitada käske ega kasutada ühendatud tööriista. Kasuta 20B või suuremat mudelit, kui tahad, et see päriselt tööd teeks, mitte ainult teksti kirjutaks, ja proovi enne päris töövoogu, kui sellele lõplikult kindlaks jääd.
+Töötab täielikult sinu arvutis. Midagi ei saadeta arvutist välja. Sobib hästi tundlike andmete ja võrguühenduseta töö jaoks.
 
-Ajastatud rutiinid kohaliku mudeliga ei ole samal põhjusel soovitatavad. Järelevalveta töö, mis ei suuda tööriistu kasutada, ei anna midagi kasulikku.
+1. Paigalda [Ollama](https://ollama.com) ja laadi alla programmeerimiseks mõeldud mudel, näiteks `ollama pull gpt-oss:20b`
+2. Paigalda kohalikku mudelit juhtiv Codex. Kohaliku mudeli sisselogimisaknas on nupp **"Paigalda OpenAI Codex"**.
+3. Seaded → Üldine → "AI-mootor" → **Kohalik mudel (Ollama)**. Mudelivalikus kuvatakse kõik Ollamasse paigaldatud mudelid.
 
-## Mis muutub, kui mootorit vahetad
+**Realistlikud ootused:** kohalik mudel ei ole Claude ja erinevus on suurem, kui esmapilgul paistab. Taibu annab kohalikule mudelile samad juhised, mälu ja oskused nagu teistele mootoritele. Piirang ei ole tehnilises lahenduses, vaid mudelis endas. Väike mudel, umbes 4B, võib pikalt arutleda, kuid ei pruugi lõpuks ühtegi tööriista käivitada. See tähendab, et mudel ei saa faile muuta, käske käivitada ega ühendatud tööriistu kasutada. Kui soovid, et mudel teeks päriselt tööd, mitte ei kirjutaks ainult teksti, kasuta vähemalt 20B mudelit. Enne lõplikku valikut katseta oma tegelikku töövoogu.
 
-Taibu hoiab kasutuskogemuse kõigi mootorite puhul võimalikult samana ja teeb vajalikud teisendused sinu eest:
+Samal põhjusel ei ole soovitatav kasutada kohaliku mudeliga ajastatud rutiine. Järelevalveta töö, mis ei saa tööriistu kasutada, ei anna kasulikku tulemust.
 
-- **Sinu juhised** lähevad Claude'ile otse ja teistele faili `AGENTS.md` kaudu, mida need automaatselt loevad.
-- **Sinu oskused** kopeeritakse kausta, kust iga mootor neid otsib. Claude loeb kausta `.claude/skills`, Codex ja kohalikud mudelid loevad kausta `.agents/skills`. Sina ei pea selle peale mõtlema.
-- **Kaldkriipskäsud** nagu `/onboard` töötavad kõikjal. Ainult Claude tunneb need ise ära, teistel mootoritel avab Taibu käsu enne saatmist lahti.
-- **Rutiinid** töötavad sinu valitud mootoriga. Rutiinide leht näitab, milline mootor on kasutusel, ja hoiatab, kui see pole valmis.
-- **Ühendatud tööriistad** on mootoripõhised. Claude ja Codex hoiavad kumbki oma loendit, seega ühes ühendatud tööriist ei ole teises automaatselt olemas.
+## Mis muutub mootori vahetamisel
 
-Kaks asja jäävad ausalt ainult Claude'ile: **Gmail, Google Drive ja Google Calendar**, sest need on sinu Anthropicu konto ühendused, mitte midagi, mida Taibu ise paigaldab, ja **lubade alampiir**, mis blokeerib ohtlikud käsud igas režiimis. Teiste mootorite puhul töötab ajastatud töö liivakastis, mis hoiab selle sinu projekti piires.
+Taibu hoiab kasutuskogemuse kõigi mootorite puhul ühesugusena ja teeb vajalikud kohandused sinu eest:
 
-## Mootorite vahetamine
+- **Sinu juhised** edastatakse Claude'ile otse ning teistele faili `AGENTS.md` kaudu, mida nad automaatselt loevad.
+- **Sinu oskused** kopeeritakse kausta, kust vastav mootor neid otsib. Claude loeb kausta `.claude/skills`, Codex ja kohalikud mudelid kausta `.agents/skills`. Sina ei pea sellele mõtlema.
+- **Kaldkriipsukäsud**, näiteks `/onboard`, töötavad kõikjal. Ainult Claude tunneb need ise ära. Teiste mootorite puhul teisendab Taibu käsu enne saatmist täielikuks juhiseks.
+- **Rutiinid** töötavad sinu valitud mootoriga. Lehel Rutiinid näed, millist mootorit kasutatakse, ja saad hoiatuse, kui see pole valmis.
+- **Ühendatud tööriistad** on mootoripõhised. Claude ja Codex hoiavad kumbki oma loendit, seega ei ole ühe mootoriga ühendatud tööriist automaatselt teisega ühendatud.
 
-Mootori vahetamine on kohe toimiv ja turvaline, see muudab ainult seda, milline AI vastab, mitte sinu andmeid. Iga vestlusseanss kuulub ühele mootorile. Pärast vahetamist alusta uut sõnumit ja uus mootor võtab projekti üle selle failidest, `CLAUDE.md` / `AGENTS.md`, `memory.md`, `context/`.
+Kaks asja töötavad ainult Claude'iga: **Gmail, Google Drive ja Google Calendar**, sest need on seotud sinu Anthropicu kontoga ega ole Taibu paigaldatud tööriistad, ning **õiguste alampiir**, mis blokeerib ohtlikud käsud igas režiimis. Teiste mootorite puhul töötab ajastatud töö liivakastis, mis ei lase sellel sinu projektist väljuda.
+
+## Mootori vahetamine
+
+Mootori vahetamine on kohene ja turvaline. See muudab vastuseid andvat AI-d, mitte sinu andmeid. Iga vestlusseanss kuulub ühele mootorile. Pärast mootori vahetamist saada uus sõnum. Uus mootor tutvub projektiga selle failide kaudu (CLAUDE.md / AGENTS.md, memory.md, context/).

@@ -1,29 +1,33 @@
 # Aufgaben
 
-Dinge, die dich brauchen, in einer Liste. Taibu fügt hier Einträge hinzu, wenn es auf etwas stößt, das nur du entscheiden kannst. Und du fügst deine eigenen hinzu.
+Alles, wofür es eine Person braucht, in einer Liste: Entscheidungen, Passwörter und Schlüssel, Anrufe und Überprüfungen. Taibu fügt Einträge hinzu, wenn etwas nur von dir erledigt werden kann. Dein Team kann dir Aufgaben zuweisen und du kannst eigene hinzufügen.
 
-**Das Aufgabenlisten-Symbol in der linken Leiste.** Die Zahl darauf zeigt, wie viele noch offen sind.
+Öffne **Aufgaben** in der Seitenleiste. Auf der Startseite findest du dieselbe Liste unter **"Nur du kannst das erledigen"**.
 
-## Etwas hinzufügen
+![Aufgaben mit „Dir zugewiesen“](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-todo.png)
 
-Tippe es oben in das Feld ein und drücke Enter. Mehr ist es nicht.
+## Wie füge ich eine Aufgabe hinzu?
 
-Klicke auf eine Aufgabe, um sie umzubenennen. Klicke den Kreis an, um sie zu erledigen. Erledigte Aufgaben klappen unter **Erledigt** ein und bleiben dort, falls du sie ansehen willst. Der Papierkorb erscheint beim Darüberfahren, und beim Entfernen bekommst du Rückgängig statt eines Bestätigungsfensters.
+Gib sie unter **"Füge etwas hinzu und drücke dann Enter"** ein und drücke Enter.
+
+Klicke auf eine Aufgabe, um sie umzubenennen. Hake sie mit **"Als erledigt markieren"** ab. Erledigte Einträge werden unter **"Fertig"** eingeklappt. Mit **"Wieder öffnen"** kannst du einen Eintrag erneut öffnen. **"Entfernen"** löscht ihn. Du kannst das Löschen rückgängig machen.
 
 ## Wenn Taibu etwas hinzufügt
 
-Agenten legen Arbeit hier ab, statt sie in einer Antwort zu verstecken, an der du vielleicht vorbeiscrollst. Sie tun das, wenn sie auf etwas stoßen, das sie nicht selbst abschließen können:
+Agenten tragen Dinge hier ein, statt sie in einer Antwort zu verstecken:
 
 - eine Entscheidung, die nur du treffen kannst
-- ein Passwort oder ein API-Schlüssel, den sie nicht erfinden dürfen
-- etwas, das deine Freigabe braucht, oder einen Anruf, den du machen musst
+- ein Passwort oder einen API-Schlüssel, den sie nicht erfinden dürfen
+- etwas, das deine Freigabe erfordert, oder einen Anruf, den du tätigen musst
 
-Diese Einträge haben links einen violetten Balken und einen Chip mit dem Namen des Agenten, der gefragt hat. So siehst du auf einen Blick, was von dir kommt und was von Taibu. Wenn der Agent Kontext hinterlassen hat, erscheint er unter dem Titel.
+Jeder Eintrag ist mit **"Von Taibu"** samt dem Agenten, der ihn erstellt hat, oder mit **"Du"** gekennzeichnet. Außerdem zeigt er den Kontext, den der Agent hinterlassen hat.
 
-## Was das nicht ist
+## Dir zugewiesen
 
-Es ist eine Liste, nicht mehr. Nichts auf dieser Seite führt etwas aus, sendet etwas oder startet einen Agenten. Wenn du eine Aufgabe abhakst, sagt das Taibu nicht, dass es sie erledigen soll. Und wenn du eine hinzufügst, auch nicht. Wenn du willst, dass etwas erledigt wird, frag in einem Chat.
+In einem Team zeigt **"Dir zugewiesen"** die Aufgaben an, die dir Kolleginnen und Kollegen zugewiesen haben, solange noch welche offen sind. Jede Aufgabe verfügt über **"Akzeptieren"**, **"Als erledigt markieren"** und **"Öffnen"**. Über **"Team-Aktivität"** gelangst du zur vollständigen Ansicht im Bereich Unternehmen. Weitere Informationen findest du unter [Unternehmen und dein Team](team.md).
 
-## Wo sie liegt
+## Was diese Liste nicht ist
 
-`.taibu/todos.json` in deinem Projekt. So hat jedes Projekt seine eigene Liste. Es ist eine normale Datei. Du kannst sie lesen, sichern oder von Hand bearbeiten.
+Nichts auf dieser Seite führt etwas aus, sendet etwas oder startet einen Agenten. Wenn du eine Aufgabe abhakst, wird Taibu nicht angewiesen, sie auszuführen. Wenn du möchtest, dass etwas erledigt wird, beauftrage einen Agenten.
+
+Die Liste befindet sich in deinem Projekt in der Datei `.taibu/todos.json`. Daher hat jedes Projekt eine eigene Liste.

@@ -1,86 +1,93 @@
-# Sinu andmed, mida Taibu sinu kohta kirjutab
+# Sinu andmed: mida Taibu sinu kohta salvestab
 
-Taibu hoiab seda, mida ta teab, tavalistes failides sinu projekti kaustas. Midagi ei ole peidetud andmebaasi ja midagi ei ole Taibu serveris. See leht on kaart, mis näitab, mida iga fail sisaldab, kuidas see kirjutatakse ja millised failid võivad üldse kolleegini jõuda.
+Taibu hoiab oma teadmisi tavalistes failides sinu projektikaustas. Taibu serveris ei ole neist loetavat koopiat. Meeskonnaga jagatavad andmed krüpteeritakse sinu arvutis ja salvestatakse sinu ettevõtte enda Supabase'i keskkonda või vanemate Team Classicu meeskondade puhul nende valitud edastuslahendusse. Võti on ainult meeskonna seadmetes. Sellelt lehelt saad ülevaate, mida iga fail sisaldab, kuidas sinna andmed jõuavad ja milliseid faile saab kolleegidega jagada.
 
-Ava vasakul failipuust ükskõik milline neist.
+Faili avamiseks vali see vasakul asuvast failipuust.
 
-## Sina ise
+## Sina isiklikult
 
-| File | How it gets written | What is in it |
+| Fail | Kuidas sinna andmed jõuavad | Mida see sisaldab |
 |---|---|---|
-| `intake.md` | Seadistusviisard ja hiljem **Seaded → "Minu andmed ja eesmärgid"** | Sinu seitse vastust: kes sa oled ja mida sa müüd, üks või kaks näidet sinu kirjutamisest, sinu kvartali prioriteedid, kuhu tulu jõuab, kus sa inimestega suhtled, kus su dokumendid asuvad ja mis su nädala ära sööb |
-| `context/persona.md` | Ainult oskus `/learn-me`, ja ainult pärast seda, kui oled iga muudatuse heaks kiitnud | Sinu digitaalne kaksik: sinu hääl ja stiilireeglid, mida sa püüad teha ja miks, kuidas sa otsustad, mis sulle meeldib ja mis sind ärritab, sind ümbritsevad inimesed |
+| `intake.md` | Seadistusviisardi kaudu ja hiljem lehel **Seaded → "Minu ettevõtte DNA"** ning kirjutamisnäidiste puhul jaotises **"Minu persona"** | Sinu seitse vastust: kes sa oled ja mida müüd, üks või kaks näidet sinu kirjutistest, kvartali prioriteedid, kuhu tulu laekub, kus inimestega suhtled, kus asuvad sinu dokumendid ja millele kulub su töönädal |
+| `context/persona.md` | **Seaded → "Minu persona"**: muudad ise või kasutad funktsiooni **"Õpi mu hiljutisest tööst"** ehk oskust `/learn-me`, kinnitades iga muudatuse | Sinu digitaalne kaksik: sinu hääle ja stiili reeglid, mida püüad saavutada ja miks, kuidas otsuseid teed, mis sulle meeldib ja mis sind häirib ning kes on inimesed sinu ümber |
 
-**Neid kumbagi ei jagata kunagi tiimiga.** Need on sünkroonimiskihis blokeeritud, seega jäävad need sinu arvutisse ka siis, kui keegi jagab kausta, kus need asuvad. Need on ka põhjus, miks Taibu kõlab nagu sina, mitte nagu tavaline assistent, seega tasub neid hoida täpsena.
+**Kumbagi neist ei jagata kunagi meeskonnaga.** Nende jagamine on sünkroonimiskihis blokeeritud, seega jäävad failid sinu arvutisse ka siis, kui keegi jagab kausta, kus need asuvad. Tänu neile kõlab Taibu nagu sina, mitte nagu üldine assistent. Seepärast tasub neid ajakohasena hoida.
 
-`persona.md` ei kirjutata kunagi sinu selja taga ümber. `/learn-me` pakub muudatusi päris tõendite põhjal, sinu tegelike mustandite ja paranduste põhjal, ning sina kinnitad need ükshaaval.
+Faili `persona.md` ei kirjutata kunagi sinu teadmata ümber. Taibu pakub muudatusi tegelike näidete, sinu tekstide ja paranduste põhjal. Sina kinnitad muudatused ükshaaval.
+
+![Seaded, Minu persona](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-persona.png)
 
 ## Sinu ettevõte
 
-| File | What belongs in it |
+| Fail | Mida see sisaldab |
 |---|---|
-| `company/offer.md` | Mida sa müüd, sinu hinnad, mis teeb sind erinevaks |
-| `company/icp.md` | Kellele sa müüd, mis probleem neil on, kust neid leida |
-| `company/strategy.md` | Kuhu äri liigub ja mis on praegu tähtis |
-| `company/sops/<process>.md` | Üks fail iga korduva protsessi kohta: kuidas me teeme X |
+| `company/offer.md` | Mida müüd, millised on hinnad ja mis sind teistest eristab |
+| `company/icp.md` | Kellele müüd, milline probleem neil on ja kust neid leida |
+| `company/strategy.md` | Kuhu ettevõte liigub ja mis on praegu oluline |
+| `company/sops/<process>.md` | Üks fail iga korduva protsessi kohta: kuidas me midagi teeme |
 
-Need täituvad töö käigus. Kui kirjeldad, kuidas midagi tehakse, määrad hinna, defineerid kliendi või paned paika suuna, kirjutab Taibu selle õigesse faili ja ütleb sulle ühe lausega, mida ta salvestas.
+Need on kaardid lehel **Seaded → "Minu ettevõtte DNA"** ja jaotised lehel **Ettevõte → "Tööjuhend"**. Need täienevad töö käigus.
 
-See jaotus on oluline: **`company/` on see, mida ettevõte teab, ja seda saab tiimiga jagada. `context/persona.md` ja `intake.md` on see, kes sina oled, ja neid ei saa jagada.** See ongi kogu põhjus, miks need on eraldi kaustades.
+![Seaded, Minu ettevõtte DNA](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-business-dna.png)
 
-## Otsused, viited, ühendused
+ Kirjelda, kuidas midagi tehakse, määra hind, määratle klient või sea suund. Taibu kirjutab teabe õigesse faili ja annab ühe reaga teada, mida salvestas.
 
-| File or folder | What it is |
+See jaotus on oluline: **`company/` sisaldab ettevõtte teadmisi, mida saab meeskonnaga jagada. `context/persona.md` ja `intake.md` kirjeldavad sind ning neid ei saa jagada.** Just sellepärast asuvad need eraldi kaustades.
+
+## Otsused, viitematerjalid ja ühendused
+
+| Fail või kaust | Mis see on |
 |---|---|
-| `decisions/log.md` | Kuupäevaga otsused koos põhjusega iga otsuse taga. Kui sa midagi otsustad, pakub Taibu selle logisse lisamist |
-| `references/` | Raamistikud, häälenäited ja juhend iga tööriista kohta, mille ühendad. `references/voice.md` on register, kuhu Taibu kirjutab |
-| `connections.md` | Register kõigi süsteemide kohta, millest Taibu teab, olenemata sellest, kas need on ühendatud või mitte. **Käivita `/audit`, et näha tegelikku olekut** |
-| `.env` | Sinu API võtmed. Neid ei jagata kunagi, neid ei näidata vestluses ja need täidetakse käsitsi kirjutamise asemel kaudu **Seaded → "Võtmed"** |
+| `decisions/log.md` | Kuupäevaga otsused koos nende põhjendustega. Kui teed otsuse, pakub Taibu võimalust see logisse lisada |
+| `references/` | Raamistikud, stiilinäidised ja juhend iga ühendatud tööriista kohta. `references/voice.md` määrab registri, milles Taibu kirjutab |
+| `connections.md` | Kõigi Taibule teadaolevate süsteemide loend olenemata sellest, kas need on ühendatud. **Tegeliku oleku vaatamiseks käivita `/audit`** |
+| `.env` | Sinu API-võtmed. Neid ei jagata ega näidata vestluses. Võtmed lisatakse lehel **Seaded → "Võtmed"**, mitte käsitsi |
 
 ## Sinu juhised
 
-`CLAUDE.md` projekti juurkaustas on püsijuhiste fail, kuidas Taibu peaks sinuga töötama, kus asjad asuvad ja milliseid reegleid ta peab järgima. See laaditakse iga vestluse alguses. `AGENTS.md` on sama asi OpenAI Codexi mootori jaoks.
+Projekti juurkaustas olev `CLAUDE.md` on püsijuhiste fail. Seal on kirjas, kuidas Taibu peaks sinuga töötama, kus miski asub ja milliseid reegleid järgima. Fail laaditakse iga vestluse alguses. OpenAI Codexi mootori jaoks täidab sama ülesannet `AGENTS.md`.
 
-Sa saad seda muuta. Kui avastad, et kordad vestluses sama juhist, pane see sinna ja siis kehtib see edaspidi.
+Saad seda faili ise muuta. Kui pead mõnda juhist vestluses korduvalt andma, lisa see hoopis sinna. Edaspidi kehtib see automaatselt.
 
-Kui töötad tiimis, ilmuvad sinu administraatori jagatud reeglid sellesse faili märgitud ploki sisse. Kõik väljaspool seda plokki jääb sinu omaks.
+Kui kuulud meeskonda, kuvatakse administraatori jagatud reeglid selles failis märgistatud ploki sees. Kõik plokist väljapoole jääv on endiselt sinu oma.
 
 ## Mälu
 
-Kolmel mälukihil, `memory.md`, `memory/facts/` ja `memory/journal/`, on oma eraldi leht. Vaata **Mida Taibu mäletab**.
+Kolmel mälukihil, `memory.md`, `memory/facts/` ja `memory/journal/`, on oma leht. Vaata **Mida Taibu mäletab**.
 
 ## Tegevuslogi
 
-Taibu peab arvestust selle üle, mis rakenduses toimub: mida sa palusid, iga tööriist, mida agent käivitas ja millega, ning failid, mida rakendus kirjutas, ümber nimetas või kustutas. See on olemas selleks, et kui keegi kunagi küsib, mis juhtus, oleks olemas sirge vastus, mitte mälestus.
+Taibu peab arvestust rakenduses toimuva üle: mida palusid teha, milliseid tööriistu iga agent käivitas ja milliste parameetritega ning milliseid faile rakendus kirjutas, ümber nimetas või kustutas. Nii saab toimunu kohta alati anda täpse vastuse ega pea mälule lootma.
 
-Kolm asja teevad selle väärtuslikuks:
+Tegevuslogi on kasulik kolmel põhjusel:
 
-* **See on alati sees.** Sina ei saa seda välja lülitada ja Taibu ka mitte. Kirje, mida saab enne millegi tegemist välja lülitada, ei ole päris kirje.
-* **Seda ei saa muuta.** Iga kirje on seotud eelmisega, seega iga kirje muutmine või eemaldamine rikub kõik selle järel. **Seaded → Activity log** näitab, kas see on terve, ja nimetab esimese vigase kirje, kui midagi on puututud.
-* **Seda kinnitab sõltumatu osapool.** Aeg ajalt saadab Taibu logi kontrollsumma, ja mitte midagi muud, sõltumatule ajatembeldamise teenusele. See tõestab, et logi eksisteeris täpselt sellises olekus just sel ajal. Sinu päringud, failid ja teed ei lahku kunagi masinast, ainult 32 märgiga kontrollsumma.
+- **See on alati sisse lülitatud.** Sina ei saa seda välja lülitada ja Taibu samuti mitte. Logi, mille saab enne millegi tegemist välja lülitada, ei ole usaldusväärne logi.
+- **Seda ei saa muuta.** Iga kirje on seotud eelmisega, seega rikub ühe kirje muutmine või eemaldamine kõik sellele järgnevad kirjed. Leht **Seaded → Tegevuslogi** näitab, kas logi on terviklik. Kui midagi on muudetud, näitab see esimest rikutud kirjet.
+- **Seda kinnitab sõltumatu osapool.** Taibu saadab aeg-ajalt logi kontrollsumma ja mitte midagi muud sõltumatule ajatempliteenusele. See tõendab, et logi oli sel ajahetkel täpselt sellisel kujul olemas. Sinu päringud, failid ja teed ei lahku arvutist. Saadetakse ainult 32 märgist koosnev kontrollsumma.
 
-Paroolid ja API võtmed eemaldatakse enne, kui midagi kirja pannakse.
+Paroolid ja API-võtmed eemaldatakse enne andmete logisse kirjutamist.
 
-**Kus see asub:** Taibu enda kaustas sinu arvutis, mitte sinu projektis, seega tiimiga jagamine ei puuduta seda kunagi ja tehisaru ei saa sinna kirjutada.
+**Kus see asub:** Taibu enda kaustas sinu arvutis, mitte sinu projektis. Seetõttu ei mõjuta meeskonnaga jagamine seda kunagi ja AI ei saa sinna kirjutada.
 
-**Kes saab seda lugeda:** sina. Seda ei laadita kunagi üles ja MGR Tech Solutions ei saa seda kunagi kätte. Kui sul on kunagi vaja tõestada, mis juhtus, näitad selle ette sina ja igaüks saab seda kontrollida Taibuga kaasas oleva kontrollijaga.
+**Kes saab seda lugeda:** sina. Seda ei laadita kunagi üles ja MGR Tech Solutions ei saa seda kunagi. Kui pead tõendama, mis juhtus, esitad logi. Igaüks saab selle ehtsust kontrollida Taibuga kaasas oleva kontrollitööriista abil.
 
-**Mida see ei tee:** see salvestab, mida küsiti ja mida tehti, mitte kõike seda, mida tehisaru vastu ütles. Ja miski sinu enda arvutis ei saa takistada administraatori õigustega inimest kogu kausta kustutamast. See tagab, et kirjet, mis on alles, ei ole vaikselt muudetud.
+**Mida see ei tee:** see salvestab, mida paluti ja mida tehti, mitte kõike, mida AI vastas. Samuti ei saa miski sinu arvutis takistada administraatoriõigustega kasutajal kogu kausta kustutamast. Logi tagab, et alles olevat logi ei ole märkamatult muudetud.
 
-## Töö, mida rakendus haldab
+## Rakenduse hallatavad tööandmed
 
-Kaust `.taibu/` on rakenduse enda arvestus: sinu vestlused, mustandid, mis ootavad väljundkaustas, aruanded, mille sinu rutiinid lõid, ning sinu tiimi võtmed ja sünkroonimise olek. Sul ei ole vaja seda avada ja kõige parem on see rahule jätta.
+Kaust `.taibu/` sisaldab rakenduse enda tööandmeid: sinu vestlusi, kinnitamist ootavaid mustandeid, rutiinide loodud aruandeid ning meeskonna võtmeid ja sünkroonimisolekut. Sul ei ole vaja seda avada. Kõige parem on see muutmata jätta.
 
 ## Mis võib sinu arvutist lahkuda
 
-| Data | Leaves? |
+| Andmed | Kas lahkuvad? |
 |---|---|
 | `intake.md`, `context/persona.md`, `.env` | **Mitte kunagi** |
-| Mälu ilma ulatuseta | **Mitte kunagi**, ja ulatuseta on vaikimisi |
-| `company/`, `references/`, `decisions/`, oskused, ulatusega mälu | Ainult siis, kui sinu administraator on selle kausta jaganud ulatusega, kuhu sina kuulud, ja ainult krüpteeritult |
-| Sinu töö, MGR Tech Solutionsile | **Mitte kunagi.** Ühtegi faili, päringut ega vastust ei laadita kunagi üles |
-| Sinu litsentsivõti, anonüümne masina ID ja sinu e post | Saadetakse aktiveerimisel ja iga kord, kui rakendus käivitub, et kontrollida litsentsi kehtivust |
-| Tegevuslogi kontrollsumma | Saadetakse sõltumatule ajatembeldamise teenusele. 32 märki, ilma sisuta |
-| Päringud sinu tehisaru mootorile | Need lähevad sellele teenusepakkujale, kelle sa valisid, Anthropicule või OpenAIle, sinu enda konto ja nende tingimuste alusel |
+| Ulatuseta mälu | **Mitte kunagi**, ulatuse puudumine on vaikeseade |
+| `company/`, `references/`, `decisions/`, oskused, määratud ulatusega mälu | Ainult juhul, kui administraator on seda kausta jaganud ulatusega, kuhu kuulud, ja ainult krüpteeritult |
+| Taibu Cloudi meeskonna edastuslahendus | Krüpteeritud teed ja objektid ning juhuslik meeskonna ID, seadme sõrmejälg, mahud ja ajatemplid. Ei mingeid loetavaid nimesid, ulatusi, õigusi, aruandeid ega jagatud failide sisu |
+| Loetavad tööandmed MGR Tech Solutionsile | **Mitte kunagi.** Taibu Cloud ei saa salvestatud objekte dekrüpteerida |
+| Sinu litsentsivõti, anonüümne seadme ID ja e-posti aadress | Saadetakse aktiveerimisel ja iga kord, kui rakendus käivitub, et kontrollida litsentsi kehtivust |
+| Tegevuslogi kontrollsumma | Saadetakse sõltumatule ajatempliteenusele. 32 märki, sisu ei saadeta |
+| Päringud sinu AI-mootorile | Saadetakse sinu valitud teenusepakkujale, Anthropicule või OpenAI-le, sinu enda konto ja nende tingimuste alusel |
 
-Kõik ülaltoodu on lihttekstifail. Sa saad selle avada suvalises redaktoris, teha varukoopia, panna giti või kustutada. Kui lõpetad Taibu kasutamise, jäävad sinu teadmised täpselt sinna, kus need on.
+Kõik eespool nimetatu on lihttekstifailides. Saad neid avada mis tahes redaktoris, varundada, giti lisada või kustutada. Kui lõpetad Taibu kasutamise, jäävad sinu teadmised täpselt sinna, kus need on.

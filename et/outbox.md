@@ -1,32 +1,41 @@
-# Kinnituste postkast
+# Kinnitused
 
-**Saabunud kausta ikoon → "Väljundkaust"**. Midagi ei lähe välja enne, kui sina selle kinnitad.
+Midagi ei saadeta ilma sinu kinnituseta. Iga e-kiri, postitus või sõnum, mille agent või rutiin koostab, jõuab mustandina jaotisse **Kinnitused** ja jääb sinu otsust ootama.
 
-Iga e-kiri, postitus või sõnum, mille Taibu valmis teeb, jõuab siia mustandina. Merevaigukollane number külgribal näitab, mitu tükki ootab.
+## Kust ma mustandid leian?
 
-## Läbivaatamine
+- Külgribal jaotisest **Kinnitused**. Selle juures olev täpp näitab, et mõni mustand ootab kinnitamist.
+- Jaotisest **Kodu → "Ootavad su kinnitust"**, kus iga mustandi juures on nupp **"Kinnita"**.
+- Mustandi koostanud agendi sõnumikasti kohalt, tähisega **"Vajab sinu kinnitust"** ning nuppudega **"Kinnita"** ja **"Mitte praegu"**.
 
-Parempoolne paneel näitab, milline rutiin või oskus selle lõi, kes on saaja ja mis on sisu. Sisu on ainult loetav, kuni ütled, kuidas seda muuta tahad. Nii on sul alati selge, kumba sa parajasti teed.
+![Kinnitustes ootav mustand](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-approvals.png)
 
-- **Muuda ise** paneb kursori teksti sisse. Muuda, mida soovid, siis vajuta **Salvesta muudatused**. Kuni sa ei salvesta, on mustand märgitud olekuga "Muudetud, veel salvestamata" ja **Loobu muudatustest** taastab algse versiooni.
-- **Muuda agendiga** annab mustandi agendile täielikuks ümberkirjutuseks.
+## Kuidas mustandit üle vaadata?
 
-![Kinnitust ootav mustand](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/et/19-outbox.png)
+Vali mustand. Näed selle saajat, teemat, teksti ning seda, milline agent või rutiin selle koostas. Seejärel:
 
 | Nupp | Mida see teeb |
 |---|---|
-| **Kinnita ja saada** | Märgib selle kinnitatuks ja siis edastab selle |
-| **Muuda ise** | Muudab teksti muudetavaks. **Salvesta muudatused** kirjutab muudatused tagasi |
-| **Muuda agendiga** | Avab mustandi agendis täielikuks ümberkirjutuseks |
-| **Jäta vahele** | Viib sind järgmise mustandi juurde. See **ei** lükka praegust tagasi, see jääb ootama |
-| **Prügikast** | VisKab mustandi ära, koos tagasivõtmise võimalusega |
+| **"Kinnita"** | Saadab mustandi selles märgitud kanali kaudu sinu nimel |
+| **"Muuda"** | **"Muudan ise"** võimaldab teksti muuta ja seejärel valida **"Salvesta muudatused"**. **"Palu agendil seda muuta"** saadab mustandi agendile ümberkirjutamiseks tagasi |
+| **"Kustuta"** | Kustutab mustandi. Toimingu saad tagasi võtta |
 
-## Mida tähendab "saadetud"
+**"Kinnita kõik"** kinnitab korraga kõik ootel mustandid. Vaata need enne üle.
 
-Mõni ühendus oskab ainult mustandi luua, mitte saata. Tavaline näide on Gmaili konto ühendus. See saab panna kirja sinu Gmaili mustandite kausta, aga ei saa seda saata.
+Kui muudad mustandit enne saatmist, säilitab Taibu mõlemad versioonid. Nende erinevuste põhjal õpib Taibu, kuidas sa tegelikult kirjutad. Vaata [Sinu andmed](your-data.md).
 
-Taibule on antud selge juhis mitte kunagi väita, et ta saatis midagi, mille ta tegelikult ainult mustandina lõi. Vaata esimesel korral oma saadetud kirjade kausta üle, kui kasutad uut kanalit. Siis tead, millist käitumist oodata.
+## Kontrollimist ootavad rutiinikäivitused
 
-## Miks saad seda usaldada
+Rutiin, mis alles teenib sinu usaldust, kuvab oma tulemuse jaotises **"Kontrollimist ootavad rutiinikäivitused"**. Vaata tulemus üle ja märgi see õigeks või valeks. Vaata [Rutiinid](routines.md).
 
-See reegel kehtib kolmes kohas: rutiinid ei tohi saata, kinnitatud olekut haldab rakendus, mitte AI, ja rakendus ise ei suhtle kunagi otse väliste teenustega. AI ei saa sinu eest kinnitada.
+## Tiimi tegevused ja agendi nupud
+
+Kui agent pakub sinu tiimile mõne tegevuse, näiteks ülesande määramist, kirje jagamist või tiimiäpis muudatuse tegemist, ilmub kaart **"Tiimi tegevus ootab sinu kinnitust"** nuppudega **"Kinnita"** ja **"Mitte praegu"**. Midagi ei juhtu enne, kui vajutad nuppu Kinnita. Kui vajutad tiimiäpis nuppu, mis palub agendil mõne kirjega töötada, kuvatakse esmalt teade **"Kas saata see sinu agendile?"** koos täpse sisuga, mis agendile saadetakse.
+
+## Mida tähendab "saadetud"?
+
+Mõni ühendus saab luua ainult mustandi, kuid ei saa seda saata. Levinud näide on Gmaili konto ühendus, mis lisab sõnumi sinu Gmaili mustandite hulka. Selline mustand märgitakse tähisega **"Seal mustandina, saatmata"**. Kui kasutad uut kanalit esimest korda, kontrolli saadetud kirjade kausta.
+
+## Miks võid seda usaldada?
+
+Rutiinid ei tohi midagi saata. Kinnitatud olekut haldab äpp, mitte AI. Kui agent püüab mustandit saadetuks märkida, keeldub äpp sellest. AI ei saa sinu eest midagi kinnitada.

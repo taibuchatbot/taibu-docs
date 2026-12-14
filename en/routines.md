@@ -1,14 +1,14 @@
 # Routines and briefs
 
-A **routine** is a prompt that runs on a schedule: a morning brief, a weekly audit, an evening journal.
+A routine is work that runs on a schedule, even while you do something else: a morning brief at 08:00, a weekly audit, a Friday check of what you learned.
 
-**Calendar-clock icon → "Routines"**. The green number on the icon is how many routines are switched on.
+Open **Routines** under **"More"** in the rail (or pin it with a right-click on the rail). Home shows your routines and the latest briefs too.
 
-![The routine list, with one routine open](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/17b-routines-list.png)
+![The Routines page](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-routines.png)
 
-## Creating one
+## How do I add a routine?
 
-**"Add routine"**, then start from a recipe or write your own:
+Press **"Add a routine"** (or **"Add"**), then start from a recipe or write your own:
 
 | Recipe | Runs |
 |---|---|
@@ -18,26 +18,34 @@ A **routine** is a prompt that runs on a schedule: a morning brief, a weekly aud
 | Competitor watch | Mondays 08:00 |
 | Evening journal | Daily 18:00 |
 | Memory tidy-up | Sundays 20:00 |
+| Learn how I write | Fridays 16:00 |
 
-Set a name, what to do, and a schedule. Leave "If the app was closed, run once on next launch" ticked so a missed run still happens.
+Give it a name, what to do and when. Leave catch-up on, so a run missed while the app was closed happens once when you open it.
 
-## How scheduling really works
+You can also just ask an agent or the voice assistant: "every weekday at 08:30, give me a brief of new leads". It adds the routine and tells you when it runs.
 
-**Routines only run while Taibu is open.** There is no background service and nothing runs in the cloud. Close the app and nothing fires until you open it again.
+## How scheduling works
 
-- Times use your computer's clock and timezone
-- Catch-up runs the most recent missed occurrence only, never a backlog
-- One routine runs at a time, across all your projects
-- Routines run for every project you have registered, not only the open one
+**Routines run only while Taibu is open**, on your own computer, by its local clock. Nothing runs in the cloud.
+
+- Catch-up runs only the most recent missed time, never a backlog.
+- One routine runs at a time, across all your projects.
+- Routines run for every project on your list, not only the open one.
 
 ## What a routine may do
 
-During an unattended run, Taibu treats every outside system as **read-only**. It will not send an email, post anything, or buy anything. If a task needs sending, it writes a draft into the Outbox and mentions it in the summary.
+Routines never send anything on their own. During a run, every outside system is read only: no emails, posts or purchases. Anything that needs sending becomes a draft in [Approvals](outbox.md), and the brief mentions it.
+
+A routine earns trust over time. While it is new, its runs are checked against what it really did and wait under **"Routine runs to review"** in Approvals.
 
 ## Briefs
 
-A brief is what a routine produced. Find them on Home and on the Routines page; unread ones are bold with an amber dot. Click to read.
+A brief is what a routine produced. Unread briefs are marked on Home and on the Routines page. Click one to read it.
 
-When a routine finishes while you are working, a banner slides in and you get a desktop notification.
+![A brief open](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-brief.png)
 
-"Clear history" empties the list; the brief files stay on disk.
+Each routine has **"Previous runs"**, **"Run now"** and **"Open in a window"**. **"Delete this run"** or **"Clear all"** removes old runs from the list.
+
+## Sharing routines with your team
+
+In a team, the admin can share a routine. Colleagues see it under **"From"** your team name and choose **"Turn on"** to run it on their computer. See [Company and your team](team.md).

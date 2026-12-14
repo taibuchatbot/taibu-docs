@@ -1,32 +1,41 @@
-# Der Postausgang
+# Freigaben
 
-**Postfach-Symbol → "Postausgang"**. Nichts geht raus, bis du es freigibst.
+Nichts wird versendet, bevor du zustimmst. Jede E-Mail, jeder Beitrag und jede Nachricht, die ein Agent oder eine Routine vorbereitet, landet als Entwurf unter **Freigaben** und wartet auf dich.
 
-Jede E-Mail, jeder Beitrag oder jede Nachricht, die Taibu vorbereitet, landet hier als Entwurf. Die gelbe Zahl in der Leiste zeigt dir, wie viele warten.
+## Wo finde ich Entwürfe?
 
-## Prüfen
+- **Freigaben** in der Seitenleiste. Ein Punkt daneben bedeutet, dass Entwürfe warten.
+- **Start → "Wartet auf dein OK"**, mit **"Freigeben"** bei jedem Entwurf.
+- Oberhalb des Nachrichtenfelds des Agenten, der den Entwurf erstellt hat, als **"Braucht dein OK"** mit **"Freigeben"** und **"Nicht jetzt"**.
 
-Im rechten Bereich siehst du, welche Routine oder welcher Skill den Entwurf erstellt hat, den Empfänger und den Inhalt. Den Inhalt kannst du erst direkt ändern, wenn du sagst, wie du ihn ändern willst. So weißt du immer, was du gerade tust:
+![Ein Entwurf, der unter Freigaben wartet](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-approvals.png)
 
-- **Selbst bearbeiten** setzt den Cursor in den Text. Ändere, was du willst, dann **Änderungen speichern**. Bis du speicherst, ist der Entwurf mit "Bearbeitet, noch nicht gespeichert" markiert, und **Änderungen verwerfen** setzt ihn zurück.
-- **Mit Agent bearbeiten** übergibt den Entwurf an einen Agenten für eine komplette Neufassung.
+## Wie prüfe ich einen Entwurf?
 
-![Ein Entwurf wartet auf Freigabe](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/19-outbox.png)
+Wähle einen Entwurf aus, um Empfänger, Betreff und Text zu sehen sowie den Agenten oder die Routine, von dem oder der er stammt. Dann hast du folgende Möglichkeiten:
 
-| Schaltfläche | Was sie macht |
+| Schaltfläche | Funktion |
 |---|---|
-| **Freigeben und senden** | Markiert den Entwurf als freigegeben und stellt ihn dann zu |
-| **Selbst bearbeiten** | Macht den Text bearbeitbar. **Änderungen speichern** schreibt ihn zurück |
-| **Mit Agent bearbeiten** | Öffnet den Entwurf in einem Agenten für eine komplette Neufassung |
-| **Überspringen** | Bringt dich zum nächsten Entwurf. Damit lehnst du diesen nicht ab. Er bleibt wartend |
-| **In den Papierkorb** | Verwirft den Entwurf, mit einer Rückgängig-Option |
+| **"Freigeben"** | Sendet den Entwurf in deinem Namen über den darin angegebenen Kanal |
+| **"Bearbeiten"** | Mit **"Selbst bearbeiten"** kannst du den Text bearbeiten und anschließend **"Änderungen speichern"** wählen. **"Den Agenten bitten, es zu ändern"** gibt den Entwurf zur Überarbeitung an einen Agenten zurück |
+| **"Verwerfen"** | Löscht den Entwurf, mit der Möglichkeit, dies rückgängig zu machen |
 
-## Was "gesendet" bedeutet
+Mit **"Alle freigeben"** gibst du alle wartenden Entwürfe auf einmal frei. Sieh sie dir vorher an.
 
-Manche Verbindungen können nur einen Entwurf erstellen, aber nicht senden. Der Gmail-Konto-Connector ist das häufigste Beispiel: Er kann die Nachricht in deinen Gmail-Entwürfe-Ordner legen, aber nicht senden.
+Wenn du einen Entwurf vor dem Senden änderst, behält Taibu beide Versionen. Anhand des Unterschieds lernt Taibu, wie du tatsächlich schreibst. Weitere Informationen findest du unter [Deine Daten](your-data.md).
 
-Taibu ist angewiesen, nie zu behaupten, etwas gesendet zu haben, wenn es nur einen Entwurf erstellt hat. Prüfe beim ersten Mal deinen Ordner für gesendete Nachrichten, wenn du einen neuen Kanal nutzt. Dann weißt du, welches Verhalten du bekommst.
+## Routinenläufe zur Prüfung
 
-## Warum du ihm vertrauen kannst
+Eine Routine, die sich dein Vertrauen noch erarbeiten muss, zeigt ihr Ergebnis unter **"Routinenläufe zur Prüfung"** an. Prüfe es und markiere es als richtig oder falsch. Weitere Informationen findest du unter [Routinen](routines.md).
 
-Die Regel wird an drei Stellen durchgesetzt: Routinen dürfen nicht senden, die App statt der KI verwaltet den Freigabe-Status, und die App spricht nie selbst mit externen Diensten. Die KI kann nicht in deinem Namen freigeben.
+## Team-Aktionen und Agenten-Schaltflächen
+
+Wenn ein Agent etwas für dein Team vorschlägt, etwa eine Zuweisung, das Teilen eines Elements oder eine Änderung in einer Team-App, erscheint eine Karte mit **"Team-Aktion zur Freigabe"** sowie **"Freigeben"** und **"Nicht jetzt"**. Nichts geschieht, bis du auf Freigeben klickst. Eine Schaltfläche in einer Team-App, mit der du deinen Agenten bittest, eine Zeile zu bearbeiten, zeigt zuerst **"An deinen Agenten senden?"** und genau das, was gesendet wird.
+
+## Was „gesendet“ bedeutet
+
+Manche Verbindungen können nur einen Entwurf erstellen, ihn aber nicht senden. Der Gmail-Konto-Connector ist ein typisches Beispiel: Er legt die Nachricht in deinen Gmail-Entwürfen ab. Ein solcher Entwurf ist mit **"Dort als Entwurf, nicht gesendet"** gekennzeichnet. Prüfe bei der ersten Nutzung eines neuen Kanals deinen Ordner mit gesendeten Nachrichten.
+
+## Warum du darauf vertrauen kannst
+
+Routinen dürfen nichts versenden. Die App, nicht die KI, verwaltet den Freigabestatus. Wenn ein Agent versucht, einen Entwurf als gesendet zu markieren, wird dies abgelehnt. Die KI kann nichts in deinem Namen freigeben.

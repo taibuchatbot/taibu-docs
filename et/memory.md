@@ -1,65 +1,65 @@
 # Mida Taibu mäletab
 
-Taibu mäletab sinu tööd kuude kaupa. Kõik on sinu projektis lihtfailidena, mida saad lugeda, muuta või kustutada.
+Taibu mäletab sinu tööd ka kuude pärast. Kõik talletatakse sinu projektis tavaliste failidena, mida saad lugeda, muuta või kustutada.
 
-**Hammasratta ikoon → Seaded → "Mälu"**
+Ava **Seaded → "Mälu"**. Võid ka küsida mis tahes agendilt „mida sa mäletad … kohta“.
 
-![The memory panel](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/et/15-memory.png)
+![Mälupaneel](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-memory.png)
 
-## Kolm kihti ja failid nende taga
+## Kolm kihti ja nende failid
 
 | Kiht | Kus see asub | Mis see on |
 |---|---|---|
-| **Koondatud tõde** | `memory.md` | Lühike, hoolikalt valitud kokkuvõte sellest, mis on sinu ja su töö juures kõige olulisem. See hoitakse meelega lühike, sest see laaditakse igasse vestlusesse |
-| **Struktureeritud mälestused** | `memory/facts/<name>.md`, üks fail iga fakti kohta | Igas failis on üks püsiv fakt, näiteks otsus, parandus, eelistus, hind, klient või tööriist, mida kasutad. Aegunud faktid liiguvad kausta `memory/facts/archived/` |
-| **Ajajoon** | `memory/journal/<year-month>.md`, lisaks `memory/today.md` | Lisanduv logi kuu kaupa ja lühike kokkuvõte tänasest tööst. Midagi ei visata ära |
+| **Koondteave** | `memory.md` | Lühike ja hoolikalt koostatud kokkuvõte kõige olulisemast sinu ja su töö kohta. Seda hoitakse teadlikult lühikesena, sest fail laaditakse igasse vestlusse |
+| **Struktureeritud mälukirjed** | `memory/facts/<name>.md`, iga fakti kohta üks fail | Igas failis on üks püsiv fakt: otsus, parandus, eelistus, hind, klient või kasutatav tööriist. Asendatud faktid teisaldatakse kausta `memory/facts/archived/` |
+| **Ajajoon** | `memory/journal/<year-month>.md`, lisaks `memory/today.md` | Kuude kaupa logi, kuhu saab ainult kirjeid lisada, ning lühike kokkuvõte tänasest tööst. Midagi ei kustutata |
 
-On veel üks fail, `memory/recall.mjs`, see on väike otsinguprogramm, mida Taibu käivitab sinu struktureeritud mälestuste peal siis, kui küsid midagi vana kohta.
+Lisaks on veel fail `memory/recall.mjs`. See on väike otsinguprogramm, millega Taibu otsib struktureeritud mälukirjetest varasemat teavet.
 
-## Kuidas mälestused kirja pannakse
+## Kuidas mälukirjed tekivad
 
-Selleks on kolm viisi ja kõik kolm jõuavad samadesse failidesse.
+Selleks on kolm viisi. Kõigil juhtudel jõuab teave samadesse failidesse:
 
-1. **Automaatselt, pärast iga vahetust.** Rakendus vaatab, mis just juhtus, ja salvestab kõik, mis tundub püsiva faktina.
-2. **Taibu poolt töö käigus.** Kui teed otsuse, parandad midagi, väljendad eelistust või mainid midagi oma töökorralduse kohta, kirjutab Taibu fakti kohe üles, mitte ei oota automaatset läbivaatust.
-3. **Sinu poolt.** Kõik Mälu paneelis on muudetav ja "Muuda tekstina" avab ümberkirjutamiseks toorfaili `memory.md`.
+1. **Automaatselt pärast iga vestlusvooru.** Rakendus vaatab äsja toimunu üle ja salvestab kõik, mis näib püsiva faktina.
+2. **Taibu abil töö käigus.** Kui teed otsuse, parandad varasemat teavet, ütled välja eelistuse või mainid midagi oma seadistuse kohta, salvestab Taibu fakti kohe ega oota automaatset ülevaatust.
+3. **Sinu enda lisatuna.** Kõike mälupaneelil saab muuta. „Muuda tekstina“ avab faili `memory.md` algkujul, et saaksid selle ümber kirjutada.
 
-Struktureeritud mälestus ei ole lihtsalt üks lause. Iga selline kirje talletab **millal see õpiti, milline agent selle õppis, millisest vestlusest see pärineb, kes seda ütles, sinu täpsed sõnad, failid mida tasub kontrollida, kui oluline see on ja kas see kehtib endiselt**. Just see teeb kuude pärast antud vastuse kontrollitavaks, mitte oletuseks.
+Struktureeritud mälukirje ei ole lihtsalt lause. Igas kirjes on kirjas **millal teave saadi, milline agent selle talletas, millisest vestlusest see pärineb, kes seda ütles, sinu täpne sõnastus, kontrollimist väärivad failid, teabe olulisus ja see, kas teave endiselt kehtib**. Nii saad ka mitu kuud hiljem kontrollitava vastuse, mitte oletuse.
 
 ## Mida Taibu loeb ja millal
 
-Seda tasub teada, sest see selgitab, miks Taibu teab mõnda asja kohe ja mõne puhul peab otsima.
+Seda tasub teada. Nii saad aru, miks Taibu teab mõnikord midagi kohe, kuid peab teinekord vastust otsima.
 
-**Laaditakse igasse sõnumisse, alati:**
+**Laaditakse alati iga sõnumi juurde:**
 
-- `memory.md`, koondatud tõde
-- kokkuvõte sinu kõige uuematest ja olulisematest struktureeritud mälestustest
+- `memory.md`, mis sisaldab koondteavet
+- kokkuvõte sinu kõige uuematest ja olulisematest struktureeritud mälukirjetest
 - `memory/today.md`
 
-**Avatakse ainult vajaduse korral:** täielikud faktifailid, kuude kaupa peetud päevik ja kõik muu sinu projektis. Vanem või täpsem kontekst tuuakse välja meenutuse kaudu, mitte ei hoita kogu aeg kaasas.
+**Avatakse ainult vajaduse korral:** täielikud faktifailid, kuude kaupa peetav päevik ja kõik muu sinu projektis. Vanem või täpsem teave otsitakse vajaduse korral mälust, mitte ei laadita iga kord kaasa.
 
-Seepärast hoitakse koondatud tõde lühike. See on osa, mida Taibu ei pea kunagi eraldi üles otsima, seega peaks seal olema see, mis on sinu kohta üldiselt tõsi, mitte iga üksik detail, mida oled kunagi maininud.
+Seetõttu hoitakse koondteave lühikesena. Taibu ei pea seda kunagi eraldi otsima. See peaks sisaldama sinu kohta üldiselt kehtivat teavet, mitte iga üksikasja, mida oled kunagi maininud.
 
-## Meenutus
+## Mälust otsimine
 
-Küsi millegi kohta, mis juhtus kuid tagasi, just nende sõnadega mis pähe tulevad. Taibu otsib oma struktureeritud mälestustest ja vastab **viidetega**: milline fail, mis kuupäev, kes seda ütles ja milliseid täpseid sõnu kasutasid.
+Küsi millegi kohta, mis toimus mitu kuud tagasi. Sõnasta küsimus nii, nagu parajasti meelde tuleb. Taibu otsib struktureeritud mälukirjetest ja vastab **koos viidetega**: milline fail, mis kuupäev, kes seda ütles ja millist täpset sõnastust kasutasid.
 
-Kui ta ei leia midagi, ütleb ta seda otse ega paku. Sama moodi saad otsida ka ise Mälu paneeli ülaservas olevast kastist.
+Kui Taibu midagi ei leia, ütleb ta seda ega hakka oletama. Samamoodi saad ise otsida mälupaneeli ülaosas olevast otsingukastist.
 
-Meenutus loeb faktifaile. Kui sinu teadmine on läinud ainult faili `memory.md`, siis ei ole tal midagi otsida ja Taibu ütleb seda.
+Mälust otsimisel vaadatakse läbi faktifailid. Kui teave on talletatud ainult failis `memory.md`, pole otsingul midagi läbi vaadata ja Taibu ütleb seda.
 
 ## Impordi oma ajalugu
 
-Esimesel korral vajuta **"Impordi varasemad vestlused"**. Taibu muudab sinu olemasoleva vestlusajaloo otsitavaks mäluks, nii et alustad kõigega, mida oled talle juba rääkinud.
+Esimesel korral vajuta **"Impordi varasemad vestlused"**. Taibu muudab sinu olemasoleva vestlusajaloo otsitavaks mäluks. Nii saad alustada kogu teabega, mille oled talle juba andnud.
 
-## Kuidas hoida kõik korras
+## Mälu korrashoid
 
-Lisa rutiin **"Memory tidy-up"** ja Taibu korrastab kord nädalas, ühendab duplikaadid, arhiveerib aegunud faktid ja viib korduvad teemad koondatud tõe sisse. Olulisi ja kinnitatud fakte ei eemaldata kunagi automaatselt.
+Lisa rutiin **"Mälu korrastamine"** ja Taibu korrastab mälu kord nädalas: liidab duplikaadid, arhiivib aegunud faktid ning koondab korduvad teemad koondteabesse. Olulisi ja kinnitatud fakte ei eemaldata kunagi automaatselt.
 
 ## Privaatsus
 
-Mälu on lokaalne. See on sinu projektikaustas tavaliste failidena ja midagi ei saadeta Taibu serverisse.
+Mälu on kohalik. See koosneb sinu projektikaustas olevatest tavalistest failidest. Taibu serverisse ei saadeta midagi.
 
-Mälestus, millel **puudub ulatus, on privaatne** ja ei lahku kunagi sinu arvutist. See on vaikimisi seadistus. Jagatakse ainult neid mälestusi, millele on selgelt antud tiimi ulatus, ja ka siis krüptitakse need enne väljasaatmist. Vaata jaotist **Tiimina töötamine**, et mõista, kuidas ulatused töötavad.
+Mälukirje, millel **puudub ulatus, on privaatne** ega lahku kunagi sinu arvutist. See on vaikeseade. Üksikule faktile meeskonna ulatuse määramine kehtib ainult meeskondadele, mis kasutavad endiselt Team Classicut. Team 2.0 puhul asuvad sinu jagatud ettevõtteteadmised jaotistes Company ja Playbook ning mälukausta ennast jagada ei saa. Vaata [Ettevõte ja sinu meeskond](team.md).
 
-Kahte faili ei jagata tiimiga kunagi, ükskõik kuidas jagamine on seadistatud, sinu sisseelamise vastused failis `intake.md` ja sinu isiklik profiil failis `context/persona.md`. Ülejäänu kohta, mida Taibu sinu kohta kirjutab, vaata jaotist **Sinu andmed**.
+Kaht faili ei jagata meeskonnaga kunagi, olenemata jagamise seadistusest: sinu liitumisel antud vastuseid (`intake.md`) ja sinu isiklikku profiili (`context/persona.md`). Ülejäänud teabe kohta, mida Taibu sinu kohta salvestab, vaata lehte [Sinu andmed](your-data.md).

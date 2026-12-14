@@ -1,44 +1,44 @@
-# /roast, prüfe eine Idee, bevor du sie baust
+# /roast: Teste eine Idee, bevor du sie umsetzt
 
-Claude stimmt dir oft standardmäßig zu. `/roast` macht das Gegenteil. Es holt einen Rat aus fünf Rollen zusammen, der deine Idee von allen Seiten zerlegt und dann neu aufbaut. Am Ende gibt der Richter ein ehrliches Urteil: **GO / RESHAPE / KILL**. Dazu kommt der günstigste Test, mit dem du die Idee prüfst, bevor du baust.
+Claude stimmt dir standardmäßig zu. `/roast` macht das Gegenteil. Der Befehl beruft einen Rat aus fünf Rollen ein, der deine Idee aus jedem Blickwinkel auseinandernimmt und anschließend verbessert. Am Ende fällt der Richter ein ehrliches Urteil: **GO / RESHAPE / KILL**, und nennt dir außerdem den günstigsten Test, mit dem du die Idee vor der Umsetzung validieren kannst.
 
-Nutze es **bevor** du Zeit und Geld für das Falsche ausgibst.
+Verwende den Befehl, **bevor** du Zeit und Geld in die falsche Idee investierst.
 
-## Wann du es nutzen solltest
+## Wann du den Befehl verwenden solltest
 
-- Bevor du ein neues Produkt, einen Service oder eine Funktion baust
-- Wenn du eine neue Geschäftsrichtung oder ein neues Preismodell abwägst
-- Wenn du zu sehr an einer Idee hängst, um ihre Schwächen klar zu sehen
-- Wenn du eine ehrliche zweite Meinung willst, nicht Bestätigung
+- Bevor du ein neues Produkt, eine neue Dienstleistung oder eine neue Funktion entwickelst
+- Wenn du eine neue geschäftliche Ausrichtung oder ein neues Preismodell abwägst
+- Wenn du zu sehr an einer Idee hängst, um ihre Schwachstellen zu erkennen
+- Wenn du eine ehrliche zweite Meinung und nicht nur Bestätigung möchtest
 
-## Wann du es NICHT nutzen solltest
+## Wann du den Befehl NICHT verwenden solltest
 
-- Wenn die Idee schon validiert ist und du nur noch umsetzt
-- Für kleine, leicht rückgängig zu machende Entscheidungen. Dann ist Ausprobieren oft einfacher
+- Wenn die Idee bereits validiert ist und du sie nur noch umsetzen musst
+- Bei kleinen, leicht rückgängig zu machenden Entscheidungen (ausprobieren ist einfacher)
 
-## So nutzt du es
+## So verwendest du den Befehl
 
-Schreib im Chat:
+Gib im Chat Folgendes ein:
 
 ```
 /roast
 ```
 
-Beschreibe dann deine Idee in ein oder zwei Sätzen. Claude stellt ein paar Rückfragen, zum Beispiel für wen die Idee ist, wie sie Geld verdient, worin dein Vorteil liegt und welche Grenzen du hast. Danach holt Claude den Rat zusammen.
+Beschreibe deine Idee anschließend in ein oder zwei Sätzen. Claude stellt dir einige klärende Fragen, etwa für wen die Idee gedacht ist, wie sie Geld einbringt, was dein Wettbewerbsvorteil ist und welche Einschränkungen es gibt. Danach beruft Claude den Rat ein.
 
 ## Wer im Rat sitzt
 
-1. **Der Gegenredner**: Geht davon aus, dass die Idee scheitert. Findet die tödlichen Schwächen und den schnellsten Weg zum Aus.
-2. **Der Ausbau-Denker**: Baut das stärkste Argument dafür. Findet die 10x-Version und Chancen daneben.
-3. **Der Logiker**: Denkt von den Grundlagen aus. Funktionieren Mechanismus und Zahlen überhaupt?
-4. **Der Forscher**: Bringt Belege aus der Praxis. Wettbewerber, Marktgröße und was ähnliche Produkte kosten.
-5. **Der Käufer**: Spielt genau deinen Zielkunden. Würde er wirklich zahlen? Was ist sein echter Einwand?
+1. **Der Gegenredner**: Geht davon aus, dass die Idee scheitert. Findet die entscheidenden Schwachstellen und zeigt, woran sie am schnellsten scheitern wird.
+2. **Der Visionär**: Liefert die stärksten Argumente für die Idee. Findet die 10x-Version und angrenzende Chancen.
+3. **Der Logiker**: Denkt von Grundprinzipien ausgehend: Funktionieren der Mechanismus und die Zahlen überhaupt?
+4. **Der Marktforscher**: Liefert Belege aus der Praxis: Wettbewerber, Marktgröße und Preise vergleichbarer Produkte.
+5. **Der Käufer**: Schlüpft in die Rolle deiner konkreten Zielkundschaft. Würde sie tatsächlich dafür bezahlen? Was ist ihr wirklicher Einwand?
 
-## Was du bekommst
+## Was du erhältst
 
-- **Ein klares Urteil**: GO, RESHAPE oder KILL, mit Begründung
-- **Das größte Risiko** und **die größte Chance**
-- **Eine Geld-Einschätzung**: grober Preis und Zeit bis zum ersten Euro
-- **Der günstigste 48-Stunden-Test**: das kleinste Ding, mit dem du die riskanteste Annahme prüfst, bevor du baust
+- **Ein klares Urteil**: GO, RESHAPE oder KILL, inklusive Begründung
+- **Das größte Risiko** und **das größte Potenzial**
+- **Eine finanzielle Einschätzung**: ungefährer Preis und Zeit bis zum ersten Umsatz
+- **Den günstigsten 48-Stunden-Test**: die kleinste Maßnahme, mit der du die riskanteste Annahme vor der Umsetzung validieren kannst
 
-Der wertvollste Teil ist dieser günstige Test. So findest du heraus, ob du richtigliegst, ohne das ganze Ding zu bauen.
+Der wertvollste Teil ist dieser günstige Test. So findest du heraus, ob du richtigliegst, ohne gleich die gesamte Idee umsetzen zu müssen.

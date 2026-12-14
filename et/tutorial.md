@@ -1,41 +1,46 @@
 # Kuidas Taibu töötab
 
-## Vaade
+## Paigutus
 
-Vasakul olev lilla riba on sinu navigeerimine:
+![Taibu aken](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-layout.png)
 
-| Ikoon | Avab |
+**Vasakul olev riba** on navigeerimiseks:
+
+| Valik | Avab |
 |---|---|
-| Maja | Kodu |
-| Vestlusmullid | Vestlused, sinu agendid |
-| Ruudustik | Äpid |
-| Kalendrikell | Rutiinid |
-| Märkeloend | Teha, asjad, mida saad teha ainult sina |
-| Postkast | Kinnituste postkast, mustandid ootavad sind |
-| Pusletükk | Oskused |
-| Inimesed | Tiim |
-| Pistik | Ühendused |
-| Küsimärk | Abi |
-| Hammasratas | Seaded, sealhulgas Minu andmed ja eesmärgid, Võtmed ja Mida Taibu mäletab |
+| **Kodu** | Mis vajab täna sinu tähelepanu |
+| **Agendid** | Sinu agendid ja nende vestlused |
+| **Kinnitused** | Mustandid, mis ootavad enne väljasaatmist sinu kinnitust |
+| **Teha** | Ülesanded, mida saad teha ainult sina, ja tiimi määratud ülesanded |
+| **Ettevõte** | Tiimi tegevused, Playbook, oskused ja automatiseerimine, tiimi seaded |
+| **Veel** (…) | Rakendused ja rutiinid |
+| **Abi** ja **Seaded** | Allosas, nende all on sinu menüü (**"Sina"**) |
 
-Selle kõrval on külgriba projektivahetaja, failiotsingu ja failipuuga. Ülejäänud ala on sinu tööruum.
+Tee ribal paremklõps ja vali **"Kuva ribal"**, et lisada Äpid või Rutiinid otse ribale. Algse vaate taastamiseks vali **"Taasta vaikeseaded"**.
 
-![Kolm veergu](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/et/10-layout.png)
+**Akna ülaservas oleval tiitliribal** on vasakult paremale:
 
-## Tsükkel
+- **Projektivahetaja.** Ava see projektide vahetamiseks, lisamiseks või haldamiseks.
+- **Failide nupp** (kaustaikoon või Ctrl+B). Avab [failide](files.md) paneeli.
+- **Agentide vahekaardid.** Igal avatud agendil on oma kompaktne vahekaart. Juhtagendi abilised on tema vahekaardil koondatud väikese arvu alla. Tõstetud käsi tähendab, et agent ootab sinu kinnitust või vastust.
+- **Kelluke.** Siin kuvatakse tiimi määratud ülesanded ja teavitused. Kelluke on nähtav, kui projekt kuulub tiimi. Roheline number näitab, mitu teadet on sul veel vaatamata.
+- **Kilp.** Näitab selle projekti turvarežiimi olekut. Punane kaldkriips tähendab, et turvarežiim on välja lülitatud. Vaata lehte [Turvalisus](security.md).
 
-1. **Anna eesmärk** tavalises keeles.
-2. **Taibu teeb sellest sammud** ja hakkab tööle, luues ja muutes päris faile.
-3. **Kõik, mis läheb välja**, jõuab enne sinu kinnitamist Kinnituste postkasti.
-4. **See, mida ta õpib**, läheb mällu, et sa ei peaks sama asja kaks korda selgitama.
-5. **Kõik, mida kordad**, muutub rutiiniks, mis jookseb ajakava järgi.
+Ülejäänud aknas kuvatakse leht, millel parajasti oled. [Kiirjuurdepääs](quick-access.md) võimaldab hoida lemmikagente avatuna mis tahes lehe kõrval.
 
-## Head harjumused
+## Töötsükkel
 
-**Üks agent ühe eesmärgi jaoks.** Hoia eri tööd eri agendi vahekaartidel. Nii püsib kontekst puhas ja vastused täpsed.
+1. **Kirjelda eesmärki** tavakeeles.
+2. **Taibu kavandab sammud.** Kui töö muudab faile või saadab midagi välja, näitab Taibu neid enne pakutud tegevuskavana.
+3. **Sina kinnitad** tegevuskava ja Taibu teeb töö sinu projekti päris failides.
+4. **Kõik, mis saadetakse väljapoole**, ootab jaotises Kinnitused sinu nõusolekut.
+5. **Õpitu** salvestatakse mällu, et sa ei peaks sama asja kaks korda selgitama.
+6. **Korduvast tegevusest** saab teha rutiini, äpi või oskuse. Taibu pakub neid vestluse kõrval.
 
-**Ütle talle, kui ta eksib.** Parandused lähevad mällu ja jäävad sinna.
+## Head töövõtted
 
-**Lase tal küsida.** Kui päring on ebaselge, küsib Taibu, mitte ei paku. Vastamine võtab sekundeid ja hoiab vale tulemuse ära.
-
-**Vaata Kinnituste postkasti.** Ilma sinuta ei saada midagi välja, seega mustandid ootavad seal, kuni sa need üle vaatad.
+- **Üks agent iga rolli jaoks.** Kasuta eri tööde jaoks eri agente. Nii püsib iga agendi kontekst selge ja vastused täpsed.
+- **Ütle, kui agent eksib.** Parandused salvestatakse mällu ja Taibu arvestab nendega edaspidi.
+- **Lase agendil küsida.** Kui sinu soov on ebaselge, küsib Taibu täpsustusi ega hakka oletama.
+- **Kontrolli Kinnitusi.** Ilma sinu nõusolekuta ei saadeta midagi välja.
+- **Küsi Taibult Taibu kohta.** Iga agent saab neid abilehti lugeda, selgitada, kuidas miski töötab, või avada sulle õige lehe.

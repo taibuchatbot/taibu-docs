@@ -1,32 +1,41 @@
-# The Outbox
+# Approvals
 
-**Inbox icon → "Outbox"** — nothing goes out until you say so.
+Nothing goes out until you say so. Every email, post or message an agent or routine prepares lands in **Approvals** as a draft, and waits for you.
 
-Every email, post or message Taibu prepares lands here as a draft. The amber number on the rail tells you how many are waiting.
+## Where do I find drafts?
 
-## Reviewing
+- **Approvals** in the rail. A dot on it means drafts are waiting.
+- **Home → "Waiting for your OK"**, with **"Approve"** on each draft.
+- Above the message box of the agent that wrote it, as **"Needs your OK"** with **"Approve"** and **"Not now"**.
 
-The right pane shows which routine or skill produced it, the recipient, and the body. The body is read-only until you say how you want to change it, so you always know which you are doing:
+![A draft waiting in Approvals](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-approvals.png)
 
-- **Edit myself** puts the cursor in the text. Change what you like, then **Save changes**. Until you save, the draft is marked "Edited, not saved yet", and **Discard changes** puts it back.
-- **Edit with agent** hands the draft to an agent for a full rewrite.
+## How do I review a draft?
 
-![A draft waiting for approval](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/19-outbox.png)
+Pick a draft to see who it goes to, the subject, the text and which agent or routine wrote it. Then:
 
 | Button | What it does |
 |---|---|
-| **Approve & send** | Marks it approved, then delivers it |
-| **Edit myself** | Makes the text editable. **Save changes** writes it back |
-| **Edit with agent** | Opens the draft in an agent for a full rewrite |
-| **Skip** | Moves you to the next draft. It does **not** reject this one, which stays waiting |
-| **Trash** | Discards the draft, with an Undo option |
+| **"Approve"** | Sends it through the channel the draft names, as you |
+| **"Edit"** | **"Edit it myself"** makes the text editable, then **"Save changes"**. **"Ask the agent to change it"** hands it back to an agent for a rewrite |
+| **"Discard"** | Throws the draft away, with an undo |
+
+**"Approve all"** approves every waiting draft at once. Look them over first.
+
+When you change a draft before sending, Taibu keeps both versions. The difference teaches it how you really write (see [Your data](your-data.md)).
+
+## Routine runs to review
+
+A routine that is still earning your trust shows its result under **"Routine runs to review"**. Check it and mark it right or wrong. See [Routines](routines.md).
+
+## Team actions and agent buttons
+
+When an agent proposes something for your team (an assignment, sharing an item, a change in a team app), a card **"Team action for your approval"** appears with **"Approve"** and **"Not now"**. Nothing happens until you press Approve. A button in a team app that asks your agent to work on a row first shows **"Send this to your agent?"** with exactly what will be sent.
 
 ## What "sent" means
 
-Some connections can only create a draft, not send. The Gmail account connector is the common example: it can put the message in your Gmail drafts folder but cannot send it.
-
-Taibu is instructed never to claim it sent something it only drafted. Check your sent folder the first time you use a new channel, so you know which behaviour you are getting.
+Some connections can only create a draft, not send. The Gmail account connector is the common example: it puts the message in your Gmail drafts. Such a draft is marked **"Drafted there, not sent"**. Check your sent folder the first time you use a new channel.
 
 ## Why you can trust it
 
-The rule is enforced in three places: routines are forbidden from sending, the app rather than the AI owns the approved state, and the app never talks to outside services itself. The AI cannot approve on your behalf.
+Routines may not send anything. The app, not the AI, owns the approved state, and an agent is refused when it tries to mark a draft as sent. The AI cannot approve on your behalf.

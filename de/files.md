@@ -1,33 +1,40 @@
-# Dateien, Ansicht und das Terminal
+# Dateien, Anzeige und Terminal
 
-Deine Dateien links, was du geöffnet hast in der Mitte, und unten eine echte Shell, wenn du sie brauchst. Eine App kann neben dem Chat stehen, damit du die Zahlen im Blick behältst, während du arbeitest.
+Jedes Projekt ist ein gewöhnlicher Ordner auf deinem Computer. Die Datei-Seitenleiste zeigt seinen Inhalt an, öffnet Dateien in der passenden Ansicht und ermöglicht dir, Ordner mit deinem Team zu teilen.
 
-![Der Dateibaum, eine geöffnete App neben dem Chat und das Terminal](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/30-files-apps-terminal.png)
+![Die Datei-Seitenleiste](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-files.png)
 
-## Der Dateibaum
+## Wie öffne ich die Datei-Seitenleiste?
 
-Die Seitenleiste zeigt dein Projekt. Klicke auf eine Datei, um sie als Tab zu öffnen. Mit Rechtsklick öffnest du Umbenennen, Löschen und Pfad kopieren. Ziehe Dateien auf Ordner, um sie zu verschieben.
+Klicke in der Titelleiste neben dem Projektwechsler auf die Ordnerschaltfläche oder drücke Ctrl+B. Die Seitenleiste wird neben der Seite geöffnet. Mit **"Dateien schließen"**, dem **×** oben in der Seitenleiste, schließt du sie. Taibu merkt sich, ob du sie geöffnet lässt.
 
-**Wichtige Taibu-Dateien sind geschützt**: Deine Anweisungen, Erinnerungen, dein Profil und deine Einstellungen kannst du nicht umbenennen, verschieben oder löschen. Alles, was du erstellst, kannst du komplett bearbeiten.
+Über **"Dateien und Ordner durchsuchen…"** oben findest du Dateien anhand ihres Namens. Mit den Schaltflächen neben **"Dateien"** kannst du eine Datei oder einen Ordner erstellen, die Liste aktualisieren und technische Dateien anzeigen, die normalerweise ausgeblendet sind.
 
-Mit dem Auge schaltest du „Alle Dateien anzeigen“ um. So siehst du technische Dateien, die sonst ausgeblendet bleiben. Ziehe Dateien von deinem Desktop hinein, um sie ins Projekt zu kopieren.
+## Mit Dateien arbeiten
 
-![Eine geöffnete Datei neben dem Chat](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/22b-split.png)
+- Klicke auf eine Datei, um sie zu öffnen.
+- Klicke mit der rechten Maustaste auf eine Datei oder einen Ordner, um **"Umbenennen"**, **"Löschen"**, **"Pfad kopieren"** oder **"Datei zu Favoriten hinzufügen"** auszuwählen. Favorisierte Dateien bleiben oben unter **"Favoriten"**.
+- Ziehe Dateien auf Ordner, um sie zu verschieben. Ziehe Dateien von deinem Desktop in die Seitenleiste, um sie in das Projekt zu kopieren.
+- Taibus eigene Dateien, also deine Anweisungen, Erinnerungen, dein Profil und deine Einstellungen, können hier nicht umbenannt, verschoben oder gelöscht werden.
 
-## Viewer
+## Ansichten
 
-| Typ | Verhalten |
+| Typ | So wird die Datei geöffnet |
 |---|---|
-| **HTML** | Öffnet als gerenderte Vorschau. Schalte „Code“ ein, um zu bearbeiten |
-| **CSV / TSV** | Öffnet als Tabelle. Schalte „Text“ ein, um die Rohdatei zu sehen |
-| **Bilder, Video, Audio, PDF** | Öffnen in einem Viewer oder Player |
-| **Markdown und Dokumente** | Öffnen als formatiertes Dokument: Überschriften, Fettdruck, Listen, Checkboxen und Tabellen werden beim Tippen gerendert, und Tabellen bearbeitest du Zelle für Zelle. Die Datei auf der Festplatte bleibt Klartext |
-| **Word und Excel** | Öffnen in einem Leser |
-| **Skills** | Öffnen in einem Formular-Editor. Schalte „Raw“ ein, um die Quelle zu sehen |
-| Alles andere | Ein einfacher Editor. Ctrl+S speichert |
+| **HTML** | Als gerenderte Vorschau. Wechsle zu **"Code"**, um sie zu bearbeiten |
+| **CSV und TSV** | Als Tabelle. Wechsle zu **"Text"**, um die Rohdatei anzuzeigen |
+| **Bilder, Videos, Audio, PDF** | In einer Anzeige oder einem Player |
+| **Markdown und Dokumente** | Als formatiertes Dokument, das du direkt bearbeiten kannst. Die Datei bleibt reiner Text |
+| **Word und Excel** | In einer Leseansicht |
+| **Fähigkeiten** | In einem Formulareditor. Wechsle zu **"Quelltext"**, um den Quelltext anzuzeigen |
+| Alle anderen Dateien | In einem einfachen Editor. Ctrl+S speichert |
 
-**„Daneben öffnen“** auf jedem Tab legt ihn neben einen anderen. **Ctrl+F** durchsucht die Datei, die du gerade ansiehst. Du kannst zum nächsten oder vorherigen Treffer springen.
+Mit Ctrl+F durchsuchst du die geöffnete Datei.
+
+## Einen Ordner mit deinem Team teilen
+
+Klicke in einem Team mit der rechten Maustaste auf einen Ordner und wähle **"Mit dem Team teilen…"**. Bei einem Ordner, der mit dir geteilt wurde, siehst du, wer ihn geteilt hat. Wenn du die Berechtigung **"Darf verwenden"** hast, ist er schreibgeschützt. Das gilt auch für Unternehmensdateien, die das Team mit dir teilt: Der Editor zeigt **"Geteilt von"**, den Namen des Absenders, **"schreibgeschützt"** und den Zeitpunkt der letzten Synchronisierung an. Weitere Informationen findest du unter [Geteilte Ordner](shared-folders.md).
 
 ## Terminal
 
-Unten in der Chat-Ansicht öffnet „Terminal (advanced)“ eine echte Shell in deinem Projektordner. Die meisten brauchen das nie.
+Unten auf der Agenten-Seite öffnet **"Terminal (für Fortgeschrittene)"** eine echte Shell in deinem Projektordner. Die meisten Personen benötigen sie nie.

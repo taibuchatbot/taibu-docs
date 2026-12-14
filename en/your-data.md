@@ -1,6 +1,6 @@
 # Your data: what Taibu writes about you
 
-Taibu keeps what it knows in ordinary files inside your project folder. Nothing is hidden in a database and nothing sits on a Taibu server. This page is the map: what each file holds, how it gets written, and which ones can ever reach a colleague.
+Taibu keeps what it knows in ordinary files inside your project folder. Taibu has no readable server copy. What you share with a team is encrypted on your computer and stored in your company's own Supabase (or, for older Team Classic teams, the transport they chose), and only team devices hold the key. This page is the map: what each file holds, how it gets written, and which ones can ever reach a colleague.
 
 Open any of them from the file tree on the left.
 
@@ -8,12 +8,14 @@ Open any of them from the file tree on the left.
 
 | File | How it gets written | What is in it |
 |---|---|---|
-| `intake.md` | The setup wizard, and **Settings → "My data and goals"** afterwards | Your seven answers: who you are and what you sell, one or two samples of your writing, your priorities for the quarter, where revenue lands, where you talk to people, where your documents live, and what eats your week |
-| `context/persona.md` | Only the `/learn-me` skill, and only after you approve each change | Your digital twin: your voice and style rules, what you are trying to do and why, how you decide, what you like and what irritates you, the people around you |
+| `intake.md` | The setup wizard, and **Settings → "My business DNA"** (writing samples: **"My persona"**) afterwards | Your seven answers: who you are and what you sell, one or two samples of your writing, your priorities for the quarter, where revenue lands, where you talk to people, where your documents live, and what eats your week |
+| `context/persona.md` | **Settings → "My persona"**: edited by you, or by **"Learn from my recent work"** (the `/learn-me` skill) after you approve each change | Your digital twin: your voice and style rules, what you are trying to do and why, how you decide, what you like and what irritates you, the people around you |
 
 **Neither of these is ever shared with a team.** They are blocked at the sync layer, so they stay on your computer even if someone shares the folder they live in. They are also why Taibu sounds like you rather than like a generic assistant, so they are worth keeping accurate.
 
-`persona.md` is never rewritten behind your back. `/learn-me` proposes changes from real evidence, your actual drafts and your corrections, and you approve them one by one.
+`persona.md` is never rewritten behind your back. Taibu proposes changes from real evidence, your actual drafts and your corrections, and you approve them one by one.
+
+![Settings, My persona](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-persona.png)
 
 ## Your company
 
@@ -24,7 +26,11 @@ Open any of them from the file tree on the left.
 | `company/strategy.md` | Where the business is going and what matters right now |
 | `company/sops/<process>.md` | One file per repeatable process: how we do X |
 
-These fill up as you work. Describe how something is done, set a price, define a customer or set a direction, and Taibu writes it to the right file and tells you in one line what it recorded.
+These are the cards in **Settings → "My business DNA"** and the sections of **Company → "Playbook"**. They fill up as you work.
+
+![Settings, My business DNA](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-business-dna.png)
+
+ Describe how something is done, set a price, define a customer or set a direction, and Taibu writes it to the right file and tells you in one line what it recorded.
 
 The split matters: **`company/` is what the company knows, and it can be shared with a team. `context/persona.md` and `intake.md` are who you are, and they cannot.** That is the whole reason they are separate folders.
 
@@ -69,7 +75,7 @@ Passwords and API keys are removed before anything is written.
 
 ## Work the app manages
 
-The `.taibu/` folder is the app's own bookkeeping: your chats, the drafts waiting in the Outbox, the reports your routines produced, and your team keys and sync state. You do not need to open it, and it is best left alone.
+The `.taibu/` folder is the app's own bookkeeping: your chats, the drafts waiting in Approvals, the reports your routines produced, and your team keys and sync state. You do not need to open it, and it is best left alone.
 
 ## What can leave your computer
 
@@ -78,7 +84,8 @@ The `.taibu/` folder is the app's own bookkeeping: your chats, the drafts waitin
 | `intake.md`, `context/persona.md`, `.env` | **Never** |
 | Memory with no scope | **Never**, and no scope is the default |
 | `company/`, `references/`, `decisions/`, skills, scoped memory | Only if your admin has shared that folder with a scope you are in, and only encrypted |
-| Your work, to MGR Tech Solutions | **Never.** No file, prompt or reply is ever uploaded |
+| Taibu Cloud team transport | Encrypted paths and encrypted objects, plus a random team ID, device fingerprint, sizes and timestamps. No readable names, scopes, grants, reports or shared file contents |
+| Readable work, to MGR Tech Solutions | **Never.** Taibu Cloud cannot decrypt the objects it stores |
 | Your licence key, an anonymous machine id and your email | Sent when you activate and each time the app starts, to check the licence is valid |
 | A checksum of the activity log | Sent to an independent timestamping service. 32 characters, no content |
 | Requests to your AI engine | Go to whoever you chose, Anthropic or OpenAI, under your own account and their terms |

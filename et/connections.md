@@ -1,29 +1,27 @@
 # Ühendused ja võtmed
 
-**Pistiku ikoon → "Ühendused"**. Need on süsteemid, millele sinu AI pääseb ligi. Ühenda tööriist ühe korra ja iga oskus ning rutiin saab seda kasutada.
+Ühenda tööriist ühe korra. Seejärel saavad seda kasutada kõik agendid, oskused, rutiinid ja äpid. Ava **Seaded → "Ühendused"**.
 
-Roheline tähendab valmis, kollane tähendab osaliselt seadistatud, hall tähendab ühendamata.
+![Ühendused](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-connections.png)
 
-![Ühenduste leht](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/et/20-connections.png)
+Iga tööriista juures kuvatakse **"Ühendatud"** või **"Saadaval"**. **"Testi"** teeb ühenduse kontrollimiseks ühe väikese päringu, mis ainult loeb andmeid. **"Juhend"** avab seadistusjuhendi.
 
-## Kolm tüüpi
+## Kolm tüüpi ühendusi
 
-**API-võtmega tööriistad** (Stripe, HubSpot, QuickBooks, Meta Ads, Google Ads ja kohalikult Merit Aktiva, Montonio, Pipedrive). Vajuta "Ühenda" ja Taibu selgitab, milliseid võtmeid sul vaja on, kust need leiad, ning juhendab sind nende lisamisel.
+- **API-võtmega tööriistad** (näiteks Stripe, HubSpot, QuickBooks, Meta Ads, Google Ads ning mõnel turul Merit Aktiva, Montonio või Pipedrive). Vajuta **"Ühenda"**. Taibu selgitab, milliseid võtmeid vajad ja kust need saada, ning aitab need sammhaaval lisada.
+- **Otseühendused** (näiteks Notion, Slack, GitHub või brauser). Vajuta **"Ühenda"** ja Taibu aitab sul ühenduse sammhaaval seadistada.
+- **Claude'i konto ühendused** (Gmail, Google Drive, Google Calendar). Need lülitatakse sisse Claude'i enda ühenduste seadetes ja toimivad kõigis projektides. Need on saadaval ainult Claude Code'i mootoris.
 
-**Reaalaja ühendused** (Notion, Slack, ClickUp, GitHub, Browser). Vajuta "Ühenda" ja Taibu seab selle sinuga samm-sammult üles.
+Pakutavad tööriistad erinevad turuti, sest eri turgudel kasutatakse erinevaid raamatupidamis- ja CRM-tööriistu.
 
-**Claude'i konto ühendajad** (Gmail, Google Drive, Google Calendar). Need lülitad sisse Claude'i enda ühendajate seadetes. Need on seotud sinu kontoga, mitte ühe projektiga. Kui ühendad need seal ära, töötavad need igal pool.
-
-Pakutavad tööriistad erinevad keele järgi, sest kasulikud raamatupidamis- ja CRM-tööriistad on turuti erinevad.
-
-"Testi" teeb ühe väikese kirjutuskaitstud päringu, et kinnitada, kas ühendus töötab.
+Kui vahetad mootorit, saad nupuga **"Kopeeri siia"** kopeerida ühendused, mille oled teise mootori jaoks juba seadistanud.
 
 ## Võtmed
 
-**Hammasratta ikoon → Seaded → "Võtmed"**
+Ava **Seaded → "Võtmed"**. Sisesta võtme nimi (näiteks STRIPE_SECRET_KEY) ja väärtus ning vajuta **"Lisa"**. **"Näita"** kuvab väärtuse, **"Eemalda"** kustutab selle.
 
-Lisa võti selle nimega, näiteks STRIPE_SECRET_KEY, ja väärtusega, siis vajuta "Lisa". Silma nupp näitab väärtust, prügikast kustutab selle. Muudatused salvestuvad, kui klikid mujale või vajutad Enter.
+![Seaded, võtmed](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-keys.png)
 
-![Võtmete sakk](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/et/21-keys.png)
+**Ära kunagi kleebi API-võtit vestlusesse.** Taibu suunab sind alati sellele vahekaardile. Võtmed salvestatakse iga projekti jaoks eraldi sinu arvutis olevasse lihttekstifaili ja neid ei kuvata vestluses. Ära lisa seda kausta avalikesse repositooriumidesse ega jagatud ketastele.
 
-**Ära kleebi API-võtit kunagi vestlusesse.** Taibu suunab sind selle asemel alati siia paneeli. Võtmeid hoitakse projekti kaupa sinu kettal lihtsas failis, seega kohtle seda kausta nagu paroolifaili: hoia see avalikest repositooriumidest ja jagatud ketastest eemal.
+AssemblyAI häälassistendi võtit hallatakse jaotises **Seaded → Kohanda → "Häälassistent"**.

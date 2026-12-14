@@ -1,29 +1,27 @@
 # Verbindungen und Schlüssel
 
-**Stecker-Symbol → "Verbindungen"**. Das sind die Systeme, auf die deine KI zugreifen kann. Verbinde ein Tool einmal, dann können alle Skills und Routinen es nutzen.
+Verbinde ein Tool einmal, dann können alle Agenten, Skills, Routinen und Apps darauf zugreifen. Öffne **Einstellungen → "Verbindungen"**.
 
-Grün bedeutet bereit, Gelb bedeutet teilweise eingerichtet, Grau bedeutet nicht verbunden.
+![Verbindungen](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-connections.png)
 
-![Die Seite „Verbindungen“](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/20-connections.png)
+Jedes Tool zeigt **"Verbunden"** oder **"Verfügbar"** an. Mit **"Testen"** wird ein kleiner, reiner Leseaufruf ausgeführt, um die Verbindung zu überprüfen. **"Leitfaden"** öffnet die Einrichtungsanleitung.
 
-## Drei Arten
+## Drei Arten von Verbindungen
 
-**Tools mit API-Schlüssel**. Dazu gehören Stripe, HubSpot, QuickBooks, Meta Ads, Google Ads und lokal Merit Aktiva, Montonio, Pipedrive. Klicke auf "Verbinden". Taibu erklärt dir, welche Schlüssel du brauchst, wo du sie bekommst, und führt dich durch das Hinzufügen.
+- **Tools mit API-Schlüssel** (zum Beispiel Stripe, HubSpot, QuickBooks, Meta Ads, Google Ads und in manchen Märkten Merit Aktiva, Montonio oder Pipedrive). Klicke auf **"Verbinden"**. Taibu erklärt dir, welche Schlüssel du benötigst und wo du sie findest, und führt dich durch das Hinzufügen.
+- **Direktverbindungen** (zum Beispiel Notion, Slack, GitHub oder ein Browser). Klicke auf **"Verbinden"**. Taibu richtet die Verbindung Schritt für Schritt gemeinsam mit dir ein.
+- **Konnektoren für das Claude-Konto** (Gmail, Google Drive, Google Calendar). Diese werden in den Konnektoreinstellungen von Claude aktiviert und funktionieren in jedem Projekt. Sie sind nur mit der Claude Code-Engine verfügbar.
 
-**Live-Verbindungen**. Dazu gehören Notion, Slack, ClickUp, GitHub, Browser. Klicke auf "Verbinden". Taibu richtet es dann Schritt für Schritt mit dir ein.
+Die angebotenen Tools unterscheiden sich je nach Markt, da jeweils andere Buchhaltungs- und CRM-Tools relevant sind.
 
-**Claude-Konto-Connectoren**. Dazu gehören Gmail, Google Drive, Google Calendar. Du aktivierst sie in Claudes eigenen Connector-Einstellungen. Sie sind an dein Konto gebunden, nicht an ein einzelnes Projekt. Wenn sie dort verbunden sind, funktionieren sie überall.
-
-Welche Tools angeboten werden, hängt von der Sprache ab. Nützliche Buchhaltungs- und CRM-Tools unterscheiden sich je nach Markt.
-
-"Test" macht einen kleinen Leseaufruf ohne Änderungen. So prüft Taibu, ob eine Verbindung funktioniert.
+Wenn du die Engine wechselst, kopiert **"Hierher kopieren"** die Verbindungen, die du bereits für die andere Engine eingerichtet hast.
 
 ## Schlüssel
 
-**Zahnrad-Symbol → Einstellungen → "Schlüssel"**
+Öffne **Einstellungen → "Schlüssel"**. Gib den Namen eines Schlüssels (zum Beispiel STRIPE_SECRET_KEY) und seinen Wert ein und klicke dann auf **"Hinzufügen"**. **"Anzeigen"** zeigt einen Wert an, **"Entfernen"** löscht ihn.
 
-Füge einen Schlüssel mit Namen, zum Beispiel STRIPE_SECRET_KEY, und Wert hinzu. Klicke dann auf "Hinzufügen". Die Augen-Schaltfläche zeigt einen Wert an. Der Papierkorb entfernt ihn. Änderungen speichert Taibu, wenn du wegklickst oder Enter drückst.
+![Einstellungen, Schlüssel](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-keys.png)
 
-![Der Tab „Schlüssel“](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/21-keys.png)
+**Füge niemals einen API-Schlüssel in einen Chat ein.** Taibu verweist dich stattdessen immer auf diesen Tab. Schlüssel werden für jedes Projekt in einer Klartextdatei auf deinem Gerät gespeichert und niemals im Chat angezeigt. Bewahre diesen Ordner nicht in öffentlichen Repositorys oder geteilten Laufwerken auf.
 
-**Füge niemals einen API-Schlüssel in den Chat ein.** Taibu schickt dich stattdessen immer zu diesem Bereich. Schlüssel werden pro Projekt in einer einfachen Datei auf deiner Festplatte gespeichert. Behandle den Ordner deshalb wie eine Passwortdatei. Lege ihn nicht in öffentliche Repositories oder geteilte Laufwerke.
+Der AssemblyAI-Schlüssel für den Sprachassistenten wird unter **Einstellungen → Anpassen → "Sprachassistent"** verwaltet.

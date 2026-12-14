@@ -1,65 +1,61 @@
-# Alusta siit
+# Alustamine
 
-Taibu AI OS on sinu isiklik AI operatsioonisüsteem. See juhend aitab sul esimese tunniga tulemusse jõuda.
+Taibu on sinu arvutis töötav ettevõtte operatsioonisüsteem. Annad sellele tavakeeles eesmärgid, Taibu jagab need sammudeks ja teeb töö sinu projektifailides ära. Enne millegi arvutist välja saatmist küsib Taibu sinult luba.
 
-## Mis see on?
+![Taibu avalehel](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-home.png)
 
-Taibu AI OS ühendab Claude AI-d sinu projekti failide, tööriistade ja mõtteviisiga. Sa ei kasuta AI-d lihtsalt küsimuste esitamiseks — sa ehitad endale isikliku operaatori, kes tunneb sinu äri.
+## Mida vajad
 
-## Esimesed sammud
+- **Taibu litsentsivõtit.** Saad selle e-postiga pärast prooviperioodi alustamist või paketi ostmist.
+- **AI-mootorit.** Selleks sobib Claude Code koos Claude Pro, Max või Team paketiga või Anthropic API arveldusega. Samuti võid kasutada OpenAI Codexit koos ChatGPT paketiga. Taibu paigaldab mootori sinu eest.
+- **Windowsiga arvutit või Maci.**
 
-### 1. Logi Claude sisse
+Claude või ChatGPT pakett ei kuulu Taibu litsentsi hulka. Selle eest maksad otse ettevõttele Anthropic või OpenAI.
 
-Esmakäivitusel avaneb sisselogimise juhend. Vali, kas kasutad Claude tellimust (Pro/Max/Team) või API-arveldust, ja järgi samme. Olek näed igal ajal **Seaded → CLAUDE OLEK**.
+## Esmakordne käivitamine
 
-### 2. Loo oma esimene projekt
+1. **Aktiveeri** Taibu oma litsentsivõtmega.
 
-Klõpsa vasakul üleval **projektivalija** nupul ("Vali projekt") ja siis **"Lisa projekt…"**. Sisesta projekti nimi (nt kliendi nimi). Taibu kopeerib kogu template struktuuri automaatselt.
+   ![Aktiveerimiskaart](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-activate.png)
 
-### 3. Käivita /onboard
+2. **Vali keel.** See määrab äpi ja kõigi uute projektide keele.
 
-Kirjuta vestlusaknasse:
+   ![Keelevalik](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-language.png)
 
-```
-/onboard
-```
+3. **Vali kaust**, kuhu projektid salvestatakse.
+4. **Paigalda mootor ja logi sisse.** Vajuta paigaldusnuppu ning logi brauseris sisse oma Claude või ChatGPT kontoga. Taibu tuvastab sisselogimise mõne sekundiga. Kas kasutad Claude'i asemel ChatGPT-d? Teise mootori saad valida sisselogimisakna allosast.
+5. **Loo esimene projekt.**
 
-Claude küsib sinult 7 küsimust — kes sa oled, mida teed, millised tööriistad sul on. Vastused salvestatakse `context/` kausta ja muudavad iga järgmise vestluse palju täpsemaks.
+Kui brauser sisselogimisel ei avane, ava samas aknas **"Kui midagi ei tööta…"**. Sealt leiad juhised, mida saad kopeerida.
 
-### 4. Räägi Claude'iga
+## Projektid
 
-Vestlusaken töötab nagu Claude.ai, aga Claude näeb su projekti faile ja saab neid otse muuta. Küsi midagi konkreetset:
+**Said juba Team 2.0 kutse?** Ava esimese projekti loomise lehel **"Liitu minu ettevõtte tiimiga"** ja kleebi kutse. Projekti ei pea enne ise looma. Taibu loob liitumisel sinu arvutisse tiimi projekti. Seejärel kinnitab tiimi haldur sinu liitumistaotluse.
 
-- *"Vaata intake.md ja ütle, mida puudu jääb"*
-- *"Loo mulle e-mail uuele kliendile, kes tegeleb kinnisvara haldusega"*
-- *"Mis automatiseeringuid saaks minu töövoos teha?"*
+Projekt on ühe tervikliku töö jaoks mõeldud kaust, näiteks sinu ettevõtte või ühe kliendi jaoks. Seal on sinu agendid ja vestlused, mälu, oskused, võtmed, rutiinid, äpid ja failid. Projekti vahetades vahetub kõik.
 
-### 5. Ühenda oma tööriistad
+Enamikule piisab ühest projektist. Loo uus projekt siis, kui tööd tuleb hoida eraldi.
 
-Vestluskasti kõrval on **+** nupp. Sealt valid populaarseima ühenduse — Google Drive, Gmail, Notion, Slack jne — ja Claude juhendab sind seadistamisel. Nii saab Claude su päris andmetega töötada.
+**Kuidas projekti lisada?** Ava vasakus ülanurgas projektivahetaja ja vali **"Lisa projekt…"**.
 
-Faili saab vestlusse lisada **kirjaklambri** ikooniga (pildid, dokumendid). GitHubi ühendamiseks vaata **Seaded → GITHUB**.
+![Projekti lisamine](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-new-project.png)
 
-### 6. Muuda faile otse
+Saad valida, kuidas projektiga alustada:
 
-Klõpsa vasakul failipuus mõnda faili (nt `CLAUDE.md` või `intake.md`). Fail avaneb redigeeritava tekstina. **Ctrl+S** salvestab. HTML-faili saab vaadata ka eelvaatena, pildid avanevad pildina.
+- **"Seadistame koos"** on märgitud valikuna **"Soovitatud"** ja juba valitud. Taibu esitab sinu vastuste põhjal mõned küsimused, saab vaadata sinu veebisaiti ning loob lõpuks kaks kuni neli abilist. Igaüks neist saab esimese ülesande. Selleks kulub umbes kümme minutit. Taibu töötab palju paremini, kui tunneb sinu ettevõtet.
+- **"Alusta kohe"** jätab küsimused vahele ja Taibu õpib sinu ettevõtet tundma töö käigus. Seda valikut pakutakse alates teisest projektist. Esimene projekt algab alati intervjuuga.
+- **"Too midagi teisest projektist üle"** võimaldab valida ükshaaval, mida olemasolevast projektist kopeerida. Kopeeritakse ainult sinu märgitud asjad.
 
-### 7. Käivita /audit nädala pärast
+Uue projekti keel võetakse seadest **Seaded → Üldine → "Äpi keel"**. Projektivahetajas projektile kursori viimisel kuvatakse valikud **"Nimeta ümber"**, **"Klooni"**, **"Ekspordi (zip)"** ja **"Eemalda loendist"**. Projekti eemaldamisel kaob see ainult loendist. Failid jäävad sinu kettale alles.
 
-```
-/audit
-```
+## Pärast seadistamist
 
-Claude vaatab läbi, mis on tehtud ja mis puudu. Hea tava: kord nädalas.
+- Teave, mille Taibu sinu ettevõtte kohta õppis, asub lehel **Seaded → "Minu ettevõtte DNA"**. See, kuidas sa kirjutad ja otsuseid teed, asub lehel **Seaded → "Minu persona"**. Mõlemat saad igal ajal muuta. Vaata [Sinu andmed](your-data.md).
+- **Abi → "Vaata tutvustust"** näitab sulle uuesti põhilehti.
+- Kui sa ise ettevõtet ei juhi, vaid liitud kolleegi meeskonnaga, saad liitumisel juurdepääsu ettevõtte teadmistele. Vaata [Ettevõte ja sinu meeskond](team.md).
 
----
+## Järgmiseks
 
-## Kiired viited
-
-| Käsk | Mis teeb |
-|------|----------|
-| `/onboard` | Seadistab projekti (täidab context kaustad) |
-| `/audit` | Lünkade aruanne — mis puudu |
-| `/level-up` | Iganädalane 3M-i intervjuu |
-| `/roast` | Testib idee 5 persona nõukoguga |
-| `/clear` | Tühjendab vestluse (alustab uue sessiooni) |
+- [Kuidas Taibu töötab](tutorial.md): ülesehitus ja töövoog.
+- [Avaleht](home.md): mis vajab täna sinu tähelepanu.
+- [Agendid ja vestlus](chat-and-agents.md): Taibule tööülesannete andmine.

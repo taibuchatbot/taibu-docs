@@ -1,21 +1,22 @@
-# Skills
+# Fähigkeiten
 
-Ein **Skill** ist eine verpackte Fähigkeit: ein Audit ausführen, eine App bauen, eine Idee testen, Kaltakquise schreiben.
+Eine Fähigkeit ist eine gebündelte Funktion, die deine Agenten nutzen können, etwa um ein Audit durchzuführen, eine App zu entwickeln, eine Idee einem Stresstest zu unterziehen, Akquise-Texte zu verfassen oder Werbegrafiken zu erstellen.
 
-**Puzzle-Symbol → "Skills"** zeigt sie als "Integriert" und "Deine Skills" an.
+Öffne **Einstellungen → "Fähigkeiten"**. Dort findest du die Bereiche **"Integriert"** und **"Deine Skills"**. Jede Fähigkeit hat einen Schalter. Wenn du sie deaktivierst, können Agenten sie in diesem Projekt nicht mehr verwenden. Mit **"Bearbeiten"** öffnest du die Fähigkeit und kannst ihr Verhalten anpassen.
 
-Jeder hat einen Schalter. Wenn du einen ausschaltest, entfernt Taibu ihn in diesem Projekt aus dem Repertoire der KI. **"Bearbeiten"** öffnet den Skill, damit du sein Verhalten ändern kannst.
+![Die Seite „Fähigkeiten“](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-skills.png)
 
-![Die Skills-Seite](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/16-skills.png)
+## Wie verwende ich eine Fähigkeit?
 
-## Einen ausführen
+- Frag einfach danach. Die Agenten wählen die passende Fähigkeit für die Aufgabe aus.
+- Oder gib den entsprechenden Slash-Befehl in das Nachrichtenfeld ein, zum Beispiel /roast oder /audit.
+- Beim Erstellen eines Agenten kannst du ihm eine eigene Auswahl an Fähigkeiten zuweisen.
 
-- Composer → **"Actions"** → einen auswählen. Er öffnet sich in einem eigenen neuen Agenten
-- Start → **"Quick actions"**
-- Den Slash-Befehl eingeben, zum Beispiel /audit
+## Wie bekomme ich weitere Fähigkeiten?
 
-## Mehr holen
+- Bitte Taibu, eine Aufgabe, die du häufig erledigst, in eine Fähigkeit umzuwandeln. Wenn Taibu bemerkt, dass du etwas wiederholt ausführst, schlägt es dir dies auch neben dem Chat vor.
+- Gib **/find-skills** ein und beschreibe, was du benötigst. Taibu durchsucht das Skills-Ökosystem und installiert passende Fähigkeiten.
 
-Gib **/find-skills** ein und beschreibe in einfachen Worten, was du brauchst. Taibu durchsucht das Skill-Ökosystem und installiert, was passt.
+## Fähigkeiten mit deinem Team teilen
 
-Neue Skills kommen auch mit App-Updates. Wenn das passiert, zeigt Start "{n} neue Skills verfügbar" mit einem **"Review"**-Button. Nichts wird installiert, bis du bestätigst. Einen Skill, den du selbst bearbeitet hast, überschreibt Taibu nie.
+Fähigkeiten, die du selbst erstellt hast, werden unter **Unternehmen → "Skills und Automatisierung"** angezeigt. Jede davon hat eine eigene Schaltfläche **"Teilen"**. Taibu stellt sie deinen Kolleginnen und Kollegen anschließend automatisch zur Verfügung. Weitere Informationen findest du unter [Unternehmen und dein Team](team.md).

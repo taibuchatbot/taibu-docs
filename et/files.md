@@ -1,33 +1,40 @@
-# Failid, vaatamine ja terminal
+# Failid, nende vaatamine ja terminal
 
-Sinu failid on vasakul, see, mille avasid, on keskel, ja all on päris shell juhuks, kui seda vajad. Äpp saab olla vestluse kõrval, et saaksid töö tegemise ajal numbritel silma peal hoida.
+Iga projekt on tavaline kaust sinu arvutis. Failide paneel näitab selle sisu, avab failid sobivas vaaturis ja laseb kaustu tiimiga jagada.
 
-![Failipuu, vestluse kõrval avatud äpp ja terminal](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/et/30-files-apps-terminal.png)
+![Failide paneel](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-files.png)
 
-## Failipuu
+## Kuidas avada failide paneel?
 
-Külgriba näitab sinu projekti. Klõpsa failil, et avada see vahekaardina. Paremklõpsuga saad valida Nimeta ümber, Kustuta ja Kopeeri tee. Lohista fail kausta peale, et see sinna liigutada.
+Vajuta tiitliribal projektivaliku kõrval olevat kaustanuppu või klahvikombinatsiooni Ctrl+B. Paneel avaneb lehe kõrval. Selle sulgemiseks vajuta ülaosas nuppu **"Sulge failid"** ehk **×**. Taibu jätab meelde, kas hoiad paneeli avatuna.
 
-**Taibu põhifailid on kaitstud**: sinu juhiseid, mälu, profiili ja seadeid ei saa ümber nimetada, liigutada ega kustutada. Kõik, mille ise lood, on täielikult muudetav.
+Ülaosas oleva väljaga **"Otsi faile ja kaustu…"** saad faile nime järgi otsida. Valiku **"Failid"** kõrval olevate nuppudega saad luua faili või kausta, loendit värskendada ning kuvada tehnilisi faile, mis on tavaliselt peidetud.
 
-Silma nupp lülitab sisse valiku "Näita kõiki faile", mis toob nähtavale tehnilised failid, mis muidu eest ära hoitakse. Lohista failid oma töölaualt sisse, et need projekti kopeerida.
+## Failidega töötamine
 
-![Vestluse kõrval avatud fail](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/et/22b-split.png)
+- Faili avamiseks klõpsa sellel.
+- Paremklõpsa failil või kaustal, et valida **"Nimeta ümber"**, **"Kustuta"**, **"Kopeeri failitee"** või **"Märgi see fail tärniga"**. Tärniga märgitud failid püsivad loendi ülaosas jaotises **"Tärniga märgitud"**.
+- Failide teisaldamiseks lohista need kaustadesse. Töölaualt projekti kopeerimiseks lohista failid failide paneelile.
+- Taibu enda faile, näiteks sinu juhiseid, mälu, profiili ja seadeid, ei saa siin ümber nimetada, teisaldada ega kustutada.
 
-## Vaatajad
+## Vaaturid
 
-| Tüüp | Käitumine |
+| Tüüp | Kuidas see avaneb |
 |---|---|
-| **HTML** | Avaneb renderdatud eelvaatena, muuda faili lülitiga "Code" |
-| **CSV / TSV** | Avaneb tabelina, algfaili näed lülitiga "Text" |
-| **Pildid, video, heli, PDF** | Avanevad vaatajas või mängijas |
-| **Markdown ja dokumendid** | Avanevad vormindatud dokumendina: pealkirjad, rasvane kiri, loendid, märkeruudud ja tabelid renderduvad kirjutamise ajal ning tabeleid muudad lahter haaval. Kettal olev fail jääb tavaliseks tekstiks |
-| **Word ja Excel** | Avanevad lugejas |
-| **Oskused** | Avanevad vormiredaktoris, lähtefaili näed lülitiga "Raw" |
-| Kõik muu | Tavaline redaktor. Ctrl+S salvestab |
+| **HTML** | Renderdatud eelvaatena, muutmiseks vali **"Kood"** |
+| **CSV ja TSV** | Tabelina, faili lihttekstina vaatamiseks vali **"Tekst"** |
+| **Pildid, video, heli, PDF** | Vaaturis või pleieris |
+| **Markdown ja dokumendid** | Vormindatud dokumendina, mida saad otse muuta, fail ise jääb lihttekstiks |
+| **Word ja Excel** | Lugemisvaates |
+| **Oskused** | Vormiredaktoris, lähtekoodi vaatamiseks vali **"Lähtekood"** |
+| Kõik muu | Lihttekstiredaktoris. Ctrl+S salvestab |
 
-**"Ava kõrval"** paneb mis tahes vahekaardi teise kõrvale. **Ctrl+F** otsib failist, mida parasjagu vaatad, ja liigub vastete vahel edasi-tagasi.
+Ctrl+F otsib avatud failist.
+
+## Kausta jagamine tiimiga
+
+Kui kuulud tiimi, paremklõpsa kaustal ja vali **"Jaga tiimiga…"**. Sinuga jagatud kausta juures kuvatakse, kes seda jagas. Kui sulle on antud õigus **"Saab kasutada"**, on kaust kirjutuskaitstud. Sama kehtib ettevõtte failide kohta, mida tiim sinuga jagab. Redaktoris kuvatakse **"Jagas"** koos saatja nimega, märge **"Kirjutuskaitstud"** ja viimase sünkroonimise aeg. Vaata jaotist [Jagatud kaustad](shared-folders.md).
 
 ## Terminal
 
-Vestluse vaate allosas avab "Terminal (edasijõudnutele)" sinu projekti kaustas päris shelli. Enamik inimesi ei vaja seda kunagi.
+Agentide lehe allosas avab **"Terminal (edasijõudnutele)"** sinu projektikaustas päris käsukesta. Enamikul pole seda kunagi vaja.

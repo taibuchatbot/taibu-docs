@@ -1,53 +1,61 @@
 # Erste Schritte
 
-Taibu AI OS macht aus einem KI-Assistenten ein Betriebssystem für dein Unternehmen. Du gibst Ziele in normaler Sprache ein. Taibu macht daraus Schritte und erledigt die Arbeit.
+Taibu ist ein Betriebssystem für dein Unternehmen, das auf deinem eigenen Computer läuft. Du gibst Ziele in Alltagssprache vor. Taibu macht daraus einzelne Schritte, erledigt die Arbeit in deinen Projektdateien und fragt nach, bevor etwas deinen Computer verlässt.
 
-![Taibu auf dem Start-Bildschirm](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/01-hero.png)
+![Taibu auf der Startseite](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-home.png)
 
 ## Was du brauchst
 
-- **Einen Lizenzschlüssel** für Taibu. Du hast ihn beim Kauf per E-Mail bekommen
-- **Claude Code**, die Engine, die die Arbeit erledigt. Die App installiert sie für dich
-- **Ein Claude-Konto**: Claude Pro, Max oder Team, oder Anthropic API billing
+- **Einen Taibu-Lizenzschlüssel.** Du erhältst ihn per E-Mail, nachdem du eine Testversion gestartet oder einen Tarif gekauft hast.
+- **Eine KI-Engine.** Claude Code (mit einem Claude Pro-, Max- oder Team-Tarif oder einer API-Abrechnung bei Anthropic) oder OpenAI Codex (mit einem ChatGPT-Tarif). Taibu installiert die Engine für dich.
+- **Windows oder einen Mac.**
 
-Dein Claude-Abo ist getrennt von deiner Taibu-Lizenz.
+Dein Claude- oder ChatGPT-Tarif ist von deiner Taibu-Lizenz getrennt und wird direkt bei Anthropic oder OpenAI bezahlt.
 
 ## Erster Start
 
-1. **Aktiviere** mit deinem Lizenzschlüssel.
-2. **Wähle deine Sprache.** Damit legst du auch die Sprache für jedes neue Projekt fest.
+1. **Aktivieren** mit deinem Lizenzschlüssel.
 
-![Die Sprachauswahl](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/04-language.png)
-3. **Wähle einen Ordner**, in dem deine Projekte gespeichert werden.
+   ![Die Aktivierungskarte](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-activate.png)
 
-![Auswählen, wo Projekte gespeichert werden](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/05-folder-warning.png)
-4. **Installiere Claude Code und melde dich an.** Klicke auf "Install Claude Code", dann auf "I have a Claude subscription", und schließe den Vorgang im Browser ab. Taibu erkennt das nach ein paar Sekunden.
+2. **Wähle deine Sprache.** Sie bestimmt die Sprache der App und aller neuen Projekte.
+
+   ![Die Sprachauswahl](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-language.png)
+
+3. **Wähle den Ordner aus**, in dem deine Projekte gespeichert werden.
+4. **Installiere die Engine und melde dich an.** Klicke auf die Installationsschaltfläche und melde dich dann im Browser mit deinem Claude- oder ChatGPT-Konto an. Taibu erkennt die Anmeldung innerhalb weniger Sekunden. Du verwendest ChatGPT statt Claude? Im Anmeldefenster kannst du unten die andere Engine auswählen.
 5. **Erstelle dein erstes Projekt.**
 
-Wenn sich der Browser bei der Anmeldung nicht öffnet, klappe "If something doesn't work…" auf. Dort findest du Schritte zum Kopieren und Einfügen.
+Wenn sich der Browser bei der Anmeldung nicht öffnet, öffne im selben Fenster **"Wenn etwas nicht klappt…"**. Dort findest du Schritte, die du kopieren kannst.
 
 ## Projekte
 
-Ein Projekt ist ein Ordner für einen Arbeitsbereich: dein Unternehmen oder einen Kunden. Es enthält deine Chats, Erinnerungen, Skills, Schlüssel, Routinen und Dateien. Wenn du das Projekt wechselst, wechselst du alles davon.
+**Du hast schon eine Einladung für Team 2.0?** Öffne auf der Seite für dein erstes Projekt **"Dem Team meines Unternehmens beitreten"** und füge die Einladung ein. Du musst vorher kein Projekt erstellen. Taibu legt beim Beitritt das lokale Teamprojekt an. Danach bestätigt der Admin deine Beitrittsanfrage.
 
-Die meisten brauchen nur eins. Erstelle mehr, wenn die Arbeit wirklich getrennt bleiben soll.
+Ein Projekt ist ein Ordner für einen zusammengehörigen Arbeitsbereich, also für dein Unternehmen oder einen einzelnen Kunden. Er enthält deine Agenten und Chats, Erinnerungen, Skills, Schlüssel, Routinen, Apps und Dateien. Wenn du das Projekt wechselst, wechselst du all diese Inhalte.
 
-**Seitenleiste → "Projects" → "Add project…"**. Aktiviere "Use my profile from …", um deine persönlichen Antworten zu übernehmen. Dann musst du sie nicht noch einmal eingeben.
+Die meisten brauchen nur ein Projekt. Erstelle ein weiteres, wenn Arbeitsbereiche getrennt bleiben müssen.
 
-![Ein Projekt hinzufügen](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/07-new-project.png)
+**Wie füge ich ein Projekt hinzu?** Öffne die Projektauswahl oben links und wähle dann **"Projekt hinzufügen…"**.
 
-Neue Projekte übernehmen ihre Sprache aus den Einstellungen, nicht aus dem Erstellen-Dialog. Stelle die App-Sprache zuerst um, wenn du ein Projekt in einer anderen Sprache willst.
+![Ein Projekt hinzufügen](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-new-project.png)
 
-Wenn du mit der Maus auf ein Projekt zeigst, siehst du "Clone", "Export (zip)" und "Remove from list". Beim Entfernen verschwindet es nur aus Taibu. Die Dateien bleiben auf der Festplatte.
+Du entscheidest, wie das Projekt beginnt:
 
-## Dein Profil einrichten
+- **"Gemeinsam einrichten"** ist als **"Empfohlen"** gekennzeichnet und bereits ausgewählt. Taibu stellt einige Fragen, die auf deinen Antworten aufbauen, kann sich deine Website ansehen und richtet abschließend zwei bis vier Helfer ein, die jeweils eine erste Aufgabe erhalten. Das dauert etwa zehn Minuten. Taibu arbeitet deutlich besser, sobald es dein Unternehmen kennt.
+- **"Jetzt starten"** überspringt die Fragen. Taibu lernt deine Angaben stattdessen während der Arbeit kennen. Diese Option wird ab deinem zweiten Projekt angeboten. Dein erstes Projekt beginnt immer mit dem Interview.
+- Mit **"Etwas aus einem anderen Projekt übernehmen"** kannst du einzeln auswählen, was aus einem vorhandenen Projekt kopiert werden soll. Es wird nur übernommen, was du auswählst.
 
-Wenn du zum ersten Mal ein neues Projekt öffnest, startet Taibu eine kurze Einführung. Danach fragt Taibu nach dir: deinem Namen, deiner Arbeit, deinen Prioritäten und einem Beispiel für deinen Schreibstil.
+Ein neues Projekt übernimmt seine Sprache aus **Einstellungen → Allgemein → "App-Sprache"**. Bewege den Mauszeiger in der Projektauswahl über ein Projekt, um **"Umbenennen"**, **"Klonen"**, **"Exportieren (zip)"** und **"Aus Liste entfernen"** anzuzeigen. Wenn du ein Projekt entfernst, wird es nur aus der Liste genommen. Die Dateien bleiben auf deinem Datenträger gespeichert.
 
-Das Schreibbeispiel ist wichtiger, als viele denken. Füge etwas ein, das du wirklich selbst geschrieben hast, ohne es zu bearbeiten. So lernt Taibu deinen Stil.
+## Nach der Einrichtung
 
-![Das Profilformular bei den Schreibbeispielen](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/09-profile.png)
+- Was Taibu über dein Unternehmen gelernt hat, findest du unter **Einstellungen → "Meine Unternehmens-DNA"**. Wie du schreibst und Entscheidungen triffst, steht unter **Einstellungen → "Meine Persona"**. Beides kannst du jederzeit bearbeiten. Weitere Informationen findest du unter [Deine Daten](your-data.md).
+- Unter **Hilfe → "Tour starten"** kannst du dir die wichtigsten Seiten noch einmal zeigen lassen.
+- Wenn du dem Team eines Kollegen beitrittst, statt das Unternehmen selbst zu führen, werden die Unternehmensinformationen beim Beitritt übernommen. Weitere Informationen findest du unter [Unternehmen und dein Team](team.md).
 
-"Skip for now" kommt nicht wieder. Wenn du es überspringst, bearbeitest du später alles in **Einstellungen → My data and goals**.
+## Nächste Schritte
 
-Wenn du einem Team beitrittst, statt das Unternehmen selbst zu führen, zeigt Taibu dir eine kürzere Einrichtung. Dein Firmenwissen kommt dann, sobald du dem Team beitrittst.
+- [So funktioniert Taibu](tutorial.md): der Aufbau und der Arbeitsablauf.
+- [Startseite](home.md): was heute deine Aufmerksamkeit braucht.
+- [Agenten und Chat](chat-and-agents.md): So gibst du Taibu Aufgaben.

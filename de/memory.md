@@ -1,65 +1,65 @@
 # Woran sich Taibu erinnert
 
-Taibu merkt sich deine Arbeit über Monate. Alles sind normale Dateien in deinem Projekt. Du kannst sie lesen, bearbeiten oder löschen.
+Taibu merkt sich deine Arbeit über Monate hinweg. Alles wird als einfache Dateien in deinem Projekt gespeichert, die du lesen, bearbeiten oder löschen kannst.
 
-**Zahnrad-Symbol → Einstellungen → "Memory"**
+Öffne **Einstellungen → "Gedächtnis"**. Du kannst auch einen beliebigen Agenten fragen: „Woran erinnerst du dich zu …?“
 
-![Der Speicherbereich](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/15-memory.png)
+![Der Gedächtnisbereich](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-memory.png)
 
-## Drei Ebenen und die Dateien dahinter
+## Drei Ebenen und die zugehörigen Dateien
 
-| Ebene | Speicherort | Was es ist |
+| Ebene | Speicherort | Inhalt |
 |---|---|---|
-| **Zusammengefasste Wahrheit** | `memory.md` | Eine kurze, gepflegte Zusammenfassung der wichtigsten Punkte über dich und deine Arbeit. Bewusst kurz gehalten, weil sie in jede einzelne Unterhaltung geladen wird |
-| **Strukturierte Erinnerungen** | `memory/facts/<name>.md`, eine Datei pro Fakt | Ein dauerhafter Fakt pro Datei: eine Entscheidung, eine Korrektur, eine Vorliebe, ein Preis, ein Kunde, ein Tool, das du nutzt. Ersetzte Fakten wandern nach `memory/facts/archived/` |
-| **Zeitverlauf** | `memory/journal/<year-month>.md`, plus `memory/today.md` | Ein Protokoll, das nur ergänzt wird, Monat für Monat, plus eine kurze Zusammenfassung deiner heutigen Arbeit. Nichts wird weggeworfen |
+| **Konsolidierter Wissensstand** | `memory.md` | Eine kurze, sorgfältig zusammengestellte Zusammenfassung dessen, was über dich und deine Arbeit besonders wichtig ist. Sie wird bewusst kurz gehalten, weil sie in jede einzelne Unterhaltung geladen wird |
+| **Strukturierte Erinnerungen** | `memory/facts/<name>.md`, eine Datei pro Fakt | Ein dauerhafter Fakt pro Datei: eine Entscheidung, eine Korrektur, eine Präferenz, ein Preis, ein Kunde oder ein von dir verwendetes Tool. Ersetzte Fakten werden nach `memory/facts/archived/` verschoben |
+| **Chronik** | `memory/journal/<year-month>.md`, plus `memory/today.md` | Ein nur ergänzbares Protokoll, Monat für Monat, sowie eine kurze Zusammenfassung der heutigen Arbeit. Nichts wird verworfen |
 
-Es gibt noch eine weitere Datei: `memory/recall.mjs`, das kleine Suchprogramm, das Taibu über deine strukturierten Erinnerungen laufen lässt, wenn du nach etwas Älterem fragst.
+Es gibt noch eine weitere Datei: `memory/recall.mjs`. Das ist das kleine Suchprogramm, das Taibu über deine strukturierten Erinnerungen laufen lässt, wenn du nach etwas länger Zurückliegendem fragst.
 
-## Wie Erinnerungen geschrieben werden
+## So werden Erinnerungen gespeichert
 
-Drei Wege. Alle drei landen in denselben Dateien:
+Dafür gibt es drei Möglichkeiten. Alle drei führen zu denselben Dateien:
 
-1. **Automatisch, nach jedem Austausch.** Die App schaut auf das, was gerade passiert ist, und speichert alles, was wie ein dauerhafter Fakt klingt.
-2. **Durch Taibu, während du arbeitest.** Wenn du eine Entscheidung triffst, etwas korrigierst, eine Vorliebe nennst oder etwas über dein Setup erwähnst, schreibt es den Fakt sofort auf, statt auf den automatischen Durchlauf zu warten.
-3. **Durch dich.** Alles im Speicherbereich ist bearbeitbar, und "Edit as text" öffnet die rohe `memory.md` zum Umschreiben.
+1. **Automatisch nach jedem Austausch.** Die App prüft, was gerade passiert ist, und erfasst alles, was wie ein dauerhaft relevanter Fakt wirkt.
+2. **Durch Taibu während deiner Arbeit.** Wenn du eine Entscheidung triffst oder korrigierst, eine Präferenz nennst oder etwas zu deiner Konfiguration erwähnst, speichert Taibu den Fakt sofort, statt auf den automatischen Durchlauf zu warten.
+3. **Durch dich.** Alles im Gedächtnisbereich kann bearbeitet werden. Mit „Als Text bearbeiten“ öffnest du die unverarbeitete Datei `memory.md`, um sie zu überarbeiten.
 
-Eine strukturierte Erinnerung ist nicht nur ein Satz. Jede hält fest, **wann sie gelernt wurde, welcher Agent sie gelernt hat, aus welcher Unterhaltung sie stammt, wer sie gesagt hat, deine genauen Worte, die Dateien, die man prüfen sollte, wie wichtig sie ist und ob sie noch aktuell ist**. Genau das macht eine Antwort Monate später prüfbar statt geraten.
+Eine strukturierte Erinnerung besteht nicht nur aus einem Satz. Für jede Erinnerung wird festgehalten, **wann sie erfasst wurde, welcher Agent sie erfasst hat, aus welcher Unterhaltung sie stammt, wer sie geäußert hat, wie deine genauen Worte lauteten, welche Dateien geprüft werden sollten, wie wichtig sie ist und ob sie noch aktuell ist**. Dadurch lässt sich eine Antwort auch Monate später überprüfen, statt nur eine Vermutung zu sein.
 
-## Was Taibu liest, und wann
+## Was Taibu wann liest
 
-Dieser Teil ist wichtig, weil er erklärt, warum Taibu manches sofort weiß und manches erst nachschlagen muss.
+Dieser Punkt ist wichtig, denn er erklärt, warum Taibu manche Dinge sofort weiß und nach anderen erst suchen muss.
 
-**Immer in jede Nachricht geladen:**
+**Wird immer in jede Nachricht geladen:**
 
-- `memory.md`, die zusammengefasste Wahrheit
+- `memory.md`, der konsolidierte Wissensstand
 - eine Übersicht deiner neuesten und wichtigsten strukturierten Erinnerungen
 - `memory/today.md`
 
-**Nur bei Bedarf geöffnet:** die vollständigen Fakt-Dateien, das Monatsprotokoll und alles andere in deinem Projekt. Älterer oder speziellerer Kontext wird über Recall geholt, nicht ständig mitgetragen.
+**Wird nur bei Bedarf geöffnet:** die vollständigen Faktendateien, die monatliche Chronik und alle anderen Inhalte in deinem Projekt. Ältere oder spezifischere Zusammenhänge werden über die Erinnerungssuche abgerufen und nicht ständig mitgeführt.
 
-Darum bleibt die zusammengefasste Wahrheit kurz. Das ist der Teil, den Taibu nie nachschlagen muss. Dort sollte stehen, was grundsätzlich über dich stimmt, nicht jedes Detail, das du je erwähnt hast.
+Deshalb wird der konsolidierte Wissensstand kurz gehalten. Taibu muss diesen Teil nie erst nachschlagen. Er sollte daher enthalten, was allgemein über dich zutrifft, und nicht jedes Detail, das du jemals erwähnt hast.
 
-## Recall
+## Erinnerungssuche
 
-Frag nach etwas von vor Monaten, in den Worten, die dir gerade einfallen. Taibu durchsucht seine strukturierten Erinnerungen und antwortet **mit Belegen**: welche Datei, welches Datum, wer es gesagt hat und die genauen Worte, die du benutzt hast.
+Frage in beliebigen Worten nach etwas, das Monate zurückliegt. Taibu durchsucht seine strukturierten Erinnerungen und antwortet **mit Quellenangaben**: Datei, Datum, Urheber der Aussage und deine genauen Worte.
 
-Wenn es nichts findet, sagt es dir das, statt zu raten. Du kannst auf dieselbe Weise auch selbst suchen, oben im Feld im Speicherbereich.
+Wenn Taibu nichts findet, teilt es dir das mit, statt zu raten. Du kannst dieselbe Suche auch selbst über das Feld oben im Gedächtnisbereich durchführen.
 
-Recall liest die Fakt-Dateien. Wenn dein Wissen nur in `memory.md` gelandet ist, kann es dort nichts durchsuchen, und Taibu sagt dir das.
+Die Erinnerungssuche liest die Faktendateien. Wenn dein Wissen bisher nur in `memory.md` gespeichert wurde, kann sie nichts durchsuchen. Taibu weist dich in diesem Fall darauf hin.
 
 ## Deinen Verlauf importieren
 
-Beim ersten Mal drückst du **"Import past conversations"**. Taibu wandelt deinen vorhandenen Chatverlauf in durchsuchbare Erinnerungen um. So startest du mit allem, was du ihm schon gesagt hast.
+Klicke beim ersten Mal auf **"Frühere Unterhaltungen importieren"**. Taibu wandelt deinen vorhandenen Chatverlauf in durchsuchbare Erinnerungen um. So beginnst du mit allem, was du Taibu bereits mitgeteilt hast.
 
 ## Ordnung halten
 
-Füge die Routine **"Memory tidy-up"** hinzu, und Taibu konsolidiert jede Woche: doppelte Einträge zusammenführen, veraltete Fakten archivieren, wiederkehrende Themen in die zusammengefasste Wahrheit übernehmen. Wichtige und bestätigte Fakten werden nie automatisch entfernt.
+Füge die Routine **"Speicher aufräumen"** hinzu. Taibu konsolidiert deine Erinnerungen dann wöchentlich: Es führt Duplikate zusammen, archiviert veraltete Fakten und übernimmt wiederkehrende Themen in den konsolidierten Wissensstand. Wichtige und bestätigte Fakten werden nie automatisch entfernt.
 
 ## Datenschutz
 
-Memory ist lokal. Es sind normale Dateien in deinem Projektordner. Nichts geht an einen Taibu-Server.
+Das Gedächtnis wird lokal gespeichert. Es besteht aus gewöhnlichen Dateien in deinem Projektordner. Nichts davon wird an einen Taibu-Server gesendet.
 
-Eine Erinnerung **ohne Geltungsbereich ist privat** und verlässt nie deinen Computer. Das ist der Standard. Nur Erinnerungen mit ausdrücklich gesetztem Team-Geltungsbereich werden überhaupt geteilt, und selbst dann werden sie verschlüsselt, bevor sie deinen Computer verlassen. Unter **Im Team arbeiten** steht, wie Geltungsbereiche funktionieren.
+Eine Erinnerung **ohne Geltungsbereich ist privat** und verlässt deinen Computer nie. Das ist die Standardeinstellung. Wenn du einem einzelnen Fakt einen Team-Geltungsbereich zuweist, gilt dies nur für Teams, die noch Team Classic verwenden. In Team 2.0 wird das von dir geteilte Unternehmenswissen unter „Unternehmen“ und „Playbook“ gespeichert. Der Gedächtnisordner selbst kann nicht geteilt werden. Weitere Informationen findest du unter [Unternehmen und dein Team](team.md).
 
-Zwei Dateien werden nie mit einem Team geteilt, egal wie das Teilen eingestellt ist: deine Antworten beim Onboarding (`intake.md`) und dein persönliches Profil (`context/persona.md`). Unter **Deine Daten** steht der Rest von dem, was Taibu über dich schreibt.
+Zwei Dateien werden unabhängig von den Freigabeeinstellungen nie mit einem Team geteilt: deine Antworten aus dem Onboarding (`intake.md`) und dein persönliches Profil (`context/persona.md`). Weitere Informationen zu den übrigen Daten, die Taibu über dich speichert, findest du unter [Deine Daten](your-data.md).

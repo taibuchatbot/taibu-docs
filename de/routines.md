@@ -1,43 +1,51 @@
 # Routinen und Briefings
 
-Eine **Routine** ist ein Prompt, der nach Zeitplan läuft: ein Morgenbriefing, ein wöchentliches Audit, ein Abendjournal.
+Eine Routine ist eine Aufgabe, die nach einem Zeitplan ausgeführt wird, auch während du etwas anderes erledigst: ein Morgenbriefing um 08:00, eine wöchentliche Prüfung oder eine Überprüfung am Freitag, was du gelernt hast.
 
-**Kalender-Uhr-Symbol → "Routinen"**. Die grüne Zahl auf dem Symbol zeigt, wie viele Routinen eingeschaltet sind.
+Öffne **Routinen** unter **„Mehr“** in der Seitenleiste. Du kannst sie auch mit einem Rechtsklick auf die Seitenleiste anheften. Auf der Startseite werden ebenfalls deine Routinen und die neuesten Briefings angezeigt.
 
-![Die Routinenliste mit einer geöffneten Routine](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/de/17b-routines-list.png)
+![Die Seite „Routinen“](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-routines.png)
 
-## Eine erstellen
+## Wie füge ich eine Routine hinzu?
 
-**"Routine hinzufügen"**, dann starte mit einer Vorlage oder schreibe deine eigene:
+Klicke auf **„Routine hinzufügen“** oder **„Hinzufügen“**. Wähle dann eine Vorlage aus oder erstelle deine eigene Routine:
 
-| Vorlage | Läuft |
+| Vorlage | Ausführung |
 |---|---|
 | Morgenbriefing | Täglich 08:00 |
-| Wöchentliches Audit | Montags 09:00 |
+| Wöchentliche Prüfung | Montags 09:00 |
 | Unbeantwortete Leads | Täglich 09:00 |
-| Konkurrenz beobachten | Montags 08:00 |
+| Mitbewerber beobachten | Montags 08:00 |
 | Abendjournal | Täglich 18:00 |
-| Speicher aufräumen | Sonntags 20:00 |
+| Erinnerungen aufräumen | Sonntags 20:00 |
+| Meinen Schreibstil lernen | Freitags 16:00 |
 
-Lege einen Namen fest, was zu tun ist und einen Zeitplan. Lass "Wenn die App geschlossen war, beim nächsten Start einmal ausführen" angehakt, damit ein verpasster Lauf trotzdem passiert.
+Gib einen Namen ein und lege fest, was wann erledigt werden soll. Lass das Nachholen aktiviert, damit ein Durchlauf, der bei geschlossener App verpasst wurde, einmalig ausgeführt wird, wenn du die App öffnest.
 
-## So funktioniert die Planung wirklich
+Du kannst auch einfach einen Agenten oder den Sprachassistenten bitten: „Erstelle mir jeden Wochentag um 08:30 ein Briefing zu neuen Leads.“ Die Routine wird hinzugefügt und du erfährst, wann sie ausgeführt wird.
 
-**Routinen laufen nur, wenn Taibu geöffnet ist.** Es gibt keinen Hintergrunddienst und nichts läuft in der Cloud. Schließe die App und nichts startet, bis du sie wieder öffnest.
+## So funktioniert die Zeitplanung
 
-- Zeiten nutzen die Uhr und Zeitzone deines Computers
-- Nachholen führt nur den letzten verpassten Zeitpunkt aus, nie einen Rückstand
-- Es läuft immer nur eine Routine gleichzeitig, über alle deine Projekte hinweg
-- Routinen laufen für alle Projekte, die du registriert hast, nicht nur für das offene
+**Routinen werden nur ausgeführt, während Taibu geöffnet ist**, und zwar auf deinem eigenen Computer nach dessen lokaler Uhrzeit. In der Cloud wird nichts ausgeführt.
+
+- Beim Nachholen wird nur der letzte verpasste Zeitpunkt ausgeführt, niemals der gesamte Rückstand.
+- Projektübergreifend wird immer nur eine Routine gleichzeitig ausgeführt.
+- Routinen werden für jedes Projekt in deiner Liste ausgeführt, nicht nur für das gerade geöffnete.
 
 ## Was eine Routine tun darf
 
-Während eines unbeaufsichtigten Laufs behandelt Taibu jedes externe System als **schreibgeschützt**. Es sendet keine E-Mail, veröffentlicht nichts und kauft nichts. Wenn eine Aufgabe etwas senden müsste, schreibt Taibu einen Entwurf in den Postausgang und erwähnt ihn in der Zusammenfassung.
+Routinen versenden niemals selbstständig etwas. Während eines Durchlaufs ist der Zugriff auf alle externen Systeme schreibgeschützt: Es werden keine E-Mails oder Beiträge versendet und keine Käufe getätigt. Alles, was versendet werden muss, wird als Entwurf unter [Freigaben](outbox.md) abgelegt und im Briefing erwähnt.
+
+Eine Routine gewinnt mit der Zeit an Vertrauen. Solange sie neu ist, werden ihre Durchläufe mit den tatsächlich ausgeführten Aktionen abgeglichen und warten unter **„Routinenläufe zur Prüfung“** in den Freigaben.
 
 ## Briefings
 
-Ein Briefing ist das, was eine Routine erstellt hat. Du findest Briefings auf Start und auf der Seite Routinen. Ungelesene sind fett und haben einen orangefarbenen Punkt. Klicke zum Lesen.
+Ein Briefing ist das Ergebnis einer Routine. Ungelesene Briefings werden auf der Startseite und auf der Seite „Routinen“ gekennzeichnet. Klicke auf ein Briefing, um es zu lesen.
 
-Wenn eine Routine endet, während du arbeitest, erscheint ein Banner und du bekommst eine Desktop-Benachrichtigung.
+![Ein geöffnetes Briefing](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-brief.png)
 
-"Verlauf löschen" leert die Liste. Die Briefing-Dateien bleiben auf der Festplatte.
+Jede Routine bietet die Optionen **„Frühere Läufe“**, **„Jetzt ausführen“** und **„In einem Fenster öffnen“**. Mit **„Diesen Durchlauf löschen“** oder **„Alle löschen“** entfernst du alte Durchläufe aus der Liste.
+
+## Routinen mit deinem Team teilen
+
+In einem Team kann der Administrator eine Routine teilen. Kollegen sehen sie unter **„Von“** mit dem Namen deines Teams und wählen **„Einschalten“**, um sie auf ihrem Computer auszuführen. Weitere Informationen findest du unter [Unternehmen und dein Team](team.md).

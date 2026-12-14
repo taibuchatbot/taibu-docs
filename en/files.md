@@ -1,33 +1,40 @@
 # Files, viewing and the terminal
 
-Your files on the left, whatever you opened in the middle, and a real shell along the bottom when you need one. An app can sit beside the chat, so you can watch the numbers while you work.
+Every project is an ordinary folder on your computer. The Files drawer shows it, opens files in the right viewer and lets you share folders with your team.
 
-![The file tree, an app open beside the chat, and the terminal](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/30-files-apps-terminal.png)
+![The Files drawer](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-files.png)
 
-## The file tree
+## How do I open the Files drawer?
 
-The sidebar shows your project. Click a file to open it as a tab. Right-click for Rename, Delete and Copy path. Drag files onto folders to move them.
+Press the folder button in the title bar, next to the project switcher, or Ctrl+B. The drawer opens beside the page. **"Close files"** (the **×** at its top) closes it. Taibu remembers whether you keep it open.
 
-**Core Taibu files are protected**: your instructions, memory, profile and settings cannot be renamed, moved or deleted. Everything you create is fully editable.
+**"Search files and folders…"** at the top finds a file by name. The buttons beside **"Files"** create a file or folder, refresh the list and show technical files that are normally hidden.
 
-The eye button toggles "Show all files", revealing technical files normally kept out of the way. Drag files in from your desktop to copy them into the project.
+## Working with files
 
-![A file open beside the chat](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/22b-split.png)
+- Click a file to open it.
+- Right-click a file or folder for **"Rename"**, **"Delete"**, **"Copy path"** and **"Star this file"**. Starred files stay at the top under **"Starred"**.
+- Drag files onto folders to move them. Drag files in from your desktop to copy them into the project.
+- Taibu's own files (your instructions, memory, profile and settings) cannot be renamed, moved or deleted from here.
 
 ## Viewers
 
-| Type | Behaviour |
+| Type | How it opens |
 |---|---|
-| **HTML** | Opens as a rendered preview; toggle "Code" to edit |
-| **CSV / TSV** | Opens as a table; toggle "Text" for the raw file |
-| **Images, video, audio, PDF** | Open in a viewer or player |
-| **Markdown and documents** | Open as a formatted document: headings, bold, lists, checkboxes and tables render as you type, and tables are edited cell by cell. The file on disk stays plain text |
-| **Word and Excel** | Open in a reader |
-| **Skills** | Open in a form editor; toggle "Raw" for the source |
+| **HTML** | A rendered preview; switch to **"Code"** to edit |
+| **CSV and TSV** | A table; switch to **"Text"** for the raw file |
+| **Images, video, audio, PDF** | A viewer or player |
+| **Markdown and documents** | A formatted document you can edit directly; the file stays plain text |
+| **Word and Excel** | A reader |
+| **Skills** | A form editor; switch to **"Raw"** for the source |
 | Everything else | A plain editor. Ctrl+S saves |
 
-**"Open beside"** on any tab puts it side by side with another. **Ctrl+F** searches the file you are looking at, with next and previous through the matches.
+Ctrl+F searches the open file.
+
+## Sharing a folder with your team
+
+In a team, right-click a folder and choose **"Share with the team…"**. A folder shared with you shows who shared it, and is read only when you have **"Can use"**. The same goes for company files the team shares with you: the editor shows **"Shared by"** the sender's name, **"read only"**, and when it last synced. See [Shared folders](shared-folders.md).
 
 ## Terminal
 
-At the bottom of the chat view, "Terminal (advanced)" opens a real shell in your project folder. Most people never need it.
+At the bottom of the Agents page, **"Terminal (advanced)"** opens a real shell in your project folder. Most people never need it.

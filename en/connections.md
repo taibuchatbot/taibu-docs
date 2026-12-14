@@ -1,29 +1,27 @@
 # Connections and keys
 
-**Plug icon → "Connections"** — the systems your AI can reach. Connect a tool once and every skill and routine can use it.
+Connect a tool once and every agent, skill, routine and app can use it. Open **Settings → "Connections"**.
 
-Green means ready, amber means partly set up, grey means not connected.
+![Connections](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-connections.png)
 
-![The Connections page](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/20-connections.png)
+Each tool shows **"Connected"** or **"Available"**. **"Test"** makes one small read only call to confirm a connection works, and **"Guide"** opens its setup guide.
 
-## Three kinds
+## Three kinds of connection
 
-**API-key tools** (Stripe, HubSpot, QuickBooks, Meta Ads, Google Ads, and locally Merit Aktiva, Montonio, Pipedrive). Press "Connect" and Taibu explains which keys you need, where to get them, and walks you through adding them.
+- **API key tools** (for example Stripe, HubSpot, QuickBooks, Meta Ads, Google Ads, and in some markets Merit Aktiva, Montonio or Pipedrive). Press **"Connect"** and Taibu explains which keys you need, where to get them and walks you through adding them.
+- **Live connections** (for example Notion, Slack, GitHub or a browser). Press **"Connect"** and Taibu sets it up with you step by step.
+- **Claude account connectors** (Gmail, Google Drive, Google Calendar). These are switched on in Claude's own connector settings and work in every project. They are available on the Claude Code engine only.
 
-**Live connections** (Notion, Slack, ClickUp, GitHub, Browser). Press "Connect" and Taibu sets it up with you step by step.
+The tools on offer differ by market, because the useful accounting and CRM tools differ.
 
-**Claude account connectors** (Gmail, Google Drive, Google Calendar). These are switched on in Claude's own connector settings, tied to your account rather than one project. Once connected there, they work everywhere.
-
-The tools on offer differ by language, because the useful accounting and CRM tools differ by market.
-
-"Test" makes one small read-only call to confirm a connection works.
+If you switch engines, **"Copy them here"** copies connections you already set up for the other engine.
 
 ## Keys
 
-**Gear icon → Settings → "Keys"**
+Open **Settings → "Keys"**. Add a key with its name (like STRIPE_SECRET_KEY) and its value, then **"Add"**. **"Show"** reveals a value, **"Remove"** deletes it.
 
-Add a key with its name (like STRIPE_SECRET_KEY) and value, then "Add". The eye button reveals a value; the trash removes it. Edits save when you click away or press Enter.
+![Settings, Keys](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-keys.png)
 
-![The Keys tab](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/21-keys.png)
+**Never paste an API key into a chat.** Taibu always sends you to this tab instead. Keys are saved per project in a plain file on your disk and never shown in the chat. Keep that folder out of public repositories and shared drives.
 
-**Never paste an API key into the chat.** Taibu always sends you to this panel instead. Keys are stored per project in a plain file on your disk, so treat that folder like a password file: keep it out of public repositories and shared drives.
+The AssemblyAI key for the voice assistant is managed in **Settings → Customise → "Voice assistant"**.

@@ -1,21 +1,22 @@
 # Skills
 
-A **skill** is a packaged ability: run an audit, build an app, pressure-test an idea, write outreach.
+A skill is a packaged ability your agents can use: run an audit, build an app, pressure-test an idea, write outreach, make ad visuals.
 
-**Puzzle icon → "Skills"** lists them as "Built-in" and "Your skills".
+Open **Settings → "Skills"**. It lists **"Built-in"** skills and **"Your skills"**, each with a switch. Switching one off removes it from what agents can use in this project. **"Edit"** opens the skill so you can change how it behaves.
 
-Each has a toggle. Turning one off removes it from the AI's repertoire in this project. "Edit" opens the skill so you can change how it behaves.
+![The Skills page](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-skills.png)
 
-![The Skills page](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/16-skills.png)
+## How do I use a skill?
 
-## Running one
+- Just ask. Agents pick the right skill for the job.
+- Or type its slash command in the message box, for example /roast or /audit.
+- An agent can be given its own set of skills when it is created.
 
-- Composer → **"Actions"** → pick one. It opens in its own new agent
-- Home → **"Quick actions"**
-- Type the slash command, for example /audit
+## How do I get more?
 
-## Getting more
+- Ask Taibu to turn something you do often into a skill. Taibu also suggests this beside the chat when it notices you repeat something.
+- Type **/find-skills** and describe what you need. It searches the skills ecosystem and installs what fits.
 
-Type **/find-skills** and describe what you need in plain words. It searches the skills ecosystem and installs what fits.
+## Sharing skills with your team
 
-New skills also arrive with app updates. When they do, Home shows "{n} new skills available" with a "Review" button. Nothing installs until you confirm, and a skill you edited yourself is never overwritten.
+Skills you made yourself appear in **Company → "Skills and automation"**, each with its own **"Share"**. Colleagues' Taibu then uses them automatically. See [Company and your team](team.md).

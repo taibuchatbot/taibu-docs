@@ -1,67 +1,91 @@
-# Chat and agents
+# Agents and chat
 
-An **agent** is one chat tab dedicated to one goal. Separate goals into separate agents and each stays focused.
+An agent is one AI helper with one role, such as Copywriter, Researcher or Bookkeeper. Each agent has its own chat, its own engine and model, and its own permissions. Give separate jobs to separate agents and each stays focused.
 
-- **+** on the tab bar starts a new agent
-- **Double-click or right-click** a tab to rename it
-- Switch away and it keeps working; the answer waits for you
-- Closing an agent with real content moves it to "Recently closed" on Home, where you can reopen it
+## The Agents page
 
-The **Agents** panel lists every agent you have started, under **Active** and **Closed**. An open one offers **Close**, which keeps the agent and its conversation. A closed one offers **Open** and delete.
+Open **Agents** in the rail. Your agents are listed on the left with their state (**"Working"**, **"Waiting for your OK"**, **"Done"**, **"Idle"**) and model. The chat of the selected agent is on the right. A raised hand next to an agent, here, on its tab in the title bar and in [Quick access](quick-access.md), means it waits for your approval or answer.
 
-![Four agents, one per goal](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/11-agents.png)
+![The Agents page with a lead and its helpers](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-agents.png)
 
-## The composer
+**How do I start a new agent?** Press **+** (**"New agent or team"**) and pick:
+
+- **"Agent"**: one role that stands alone.
+- **"Agent team"**: a lead that hands work to helpers.
+
+Name it by its role. Under **"AI vendor"** and **"Model"**, **"Auto: Taibu picks"** reads the name and what it is for and picks among the engines signed in on this computer. You can also just ask an agent in chat to set up a helper for you.
+
+**Other things you can do** from an agent's **"More actions"** menu (…) in the list: **"Rename"**, **"Agent settings"**, **"Share this agent"** with your team, and **"Remove"**. Removing asks **"Archive it or delete it?"**: **"Archive"** keeps its chat and settings so you can bring it back, **"Delete"** removes it for good.
+
+Switch to another agent or page and the agent keeps working. Its answer waits for you, and a dot on its tab tells you it finished.
+
+## Agent teams and leads
+
+A lead agent can hand whole tasks to its helpers, wait for their answers and bring the results together. You see each helper as its own agent and can open its chat at any time.
+
+- **Drag an agent onto another** in the list to make it that agent's helper. Drop it on the empty area to make it stand alone again.
+- The team diagram (the branch icon at the top of the list) shows who leads whom. Click an agent to edit it, drag to change its lead, press **+** to add a helper.
+- In the title bar, a lead's tab folds its helpers into a small count.
+
+## The message box
 
 Type and press Enter. Shift+Enter makes a new line.
 
+![The message box with an attachment and the mode picker](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-composer.png)
+
 | Control | What it does |
 |---|---|
-| **+** | Connect a tool |
-| **Actions** | Run a skill, in its own new agent |
-| **Settings pill** | Engine, model, effort and permissions for this agent |
-| **Paperclip** | Attach a file as context |
-| **Send / Stop** | Send, or interrupt what is running |
+| **Paperclip** | **"Attach files or connect a tool"**. You can also drop files on the chat. |
+| **Mode picker** | The agent's permissions: **"Plan first"**, **"File edits only"** or **"Fully automatic"**. |
+| **Model** | The model this agent uses. |
+| **Mic** | Dictation. Speech is turned into text on this computer and never leaves it. See [Voice and screen control](voice-assistant.md). |
+| **Send / Stop** | Send, or stop what is running. |
 
-Typing **/** opens commands: /clear, /compact, /help, /model, /status. Skills are slash commands too, like /roast.
+Type while the agent is working and your message waits in a **"Queue"**. It goes when the agent finishes, and you can change, reorder or remove it before then.
 
-![The slash command menu](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/12b-slash.png)
-
-## Reading the answers
-
-Answers arrive as normal text with clickable links. Along the way you may see:
-
-- **Proposed route** cards for plans, with "Approve route" and "Adjust"
-- **Tool cards** showing what it did: edited a file, ran a command. Filenames are clickable
-- **Images and video** inline, and documents as clickable chips
-- A **"{n} background steps"** chip folding away routine work. Click the chip to unfold that one answer. To see them everywhere, tick **"Show technical details in chat"** in Settings
-
-![An answer with a plan and tool cards](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/13-answer.png)
+Typing **/** opens commands: /clear, /compact, /help, /model, /status. Skills can be started as slash commands too, like /roast.
 
 ## Permissions
 
-Set per agent in the settings pill:
-
-| Mode | What it does |
+| Mode | What the agent may do |
 |---|---|
-| **Fully automatic** | Edits files and runs commands without asking. This is the default |
-| **File edits only** | Changes files, runs no commands |
-| **Plan first** | Reads and plans only. Changes nothing |
+| **"Plan first"** | Drafts a plan, makes no changes and runs no commands. |
+| **"File edits only"** | Edits files in the project, does not run commands. New agents start here. |
+| **"Fully automatic"** | Edits files and runs commands without asking. |
 
-A safety floor applies in every mode, including fully automatic. Taibu refuses to delete your drive or home folder, use sudo, shut the machine down, force-push over git history, or publish packages. The AI cannot talk its way around these.
+A safety floor applies in every mode: Taibu refuses commands such as deleting your drive, `sudo` or force pushing over git history. See [Security](security.md).
 
-**Effort** controls how hard it thinks: Auto, Fast, Balanced, Deep.
+## Plans and choices
 
-![Engine, model, effort and permissions for this agent](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/14-agent-settings.png)
+When the work will change files, run code or send something, the agent first shows a **"Proposed route"** card. **"Approve route"** lets it go ahead, **"Adjust"** lets you say what to change. Nothing runs without your OK. After a planning turn in "Plan first", **"Run plan"** carries out the plan.
 
-## Plans
+When the agent needs a decision, it shows choice buttons. Press one instead of typing.
 
-When Taibu proposes a multi-step plan you get a "Proposed route" card. "Approve route" tells it to proceed; "Adjust" lets you say what to change.
+![A plan card and choice buttons](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-chat-plan.png)
 
-In "Plan first" mode a "Run plan" button also appears after a planning turn.
+Drafts the agent writes show above the message box as **"Needs your OK"** with **"Approve"** and **"Not now"**, and wait in [Approvals](outbox.md).
 
-Approving a plan switches that agent to Fully automatic for the rest of the session. Any message you type while a plan is pending counts as approval too. Re-pick "Plan first" to go back to planning.
+## Reading the answers
 
-## Stopping
+- **Step cards** show what the agent did: edited a file, ran a command. File names are clickable.
+- **"{n} background steps"** folds routine work away. Click it to unfold. To see every step, switch on technical details in **Settings → Customise**.
+- **Charts and tables** use the full width of the chat. Code blocks have a copy button.
+- **Pictures** an agent takes or opens (a website screenshot, an image file) show under the step. Click to open full size.
 
-**Stop** interrupts the turn and keeps whatever was already written. **/clear** wipes the conversation and starts fresh; your files are untouched.
+## Agent settings
+
+Open **"More actions"** → **"Agent settings"** in the agent list to change its name, what it is for, its AI vendor and model.
+
+![Agent settings](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-agent-settings.png)
+
+## Suggestions beside the chat
+
+When Taibu notices a chance to save you work, a card appears beside the chat under **"Taibu suggests"**: make it a routine, build an app, write a script instead, make it a skill, connect a tool or remember a preference. Pressing the card puts the request in the message box for you to send. Nothing runs by itself. **"Not now"** puts that kind away for a week. Turn suggestions off in **Settings → Customise → "Suggestions"**.
+
+## Side by side
+
+The old split view, with two chats side by side, is gone. To talk to an agent while you look at another page, use [Quick access](quick-access.md).
+
+## Stopping and starting over
+
+**Stop** interrupts the turn and keeps what was already written. **/clear** starts the conversation fresh; your files stay as they are.

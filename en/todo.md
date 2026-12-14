@@ -1,29 +1,33 @@
 # To-do
 
-Things that need you, in one list. Taibu adds items here when it runs into something only you can decide, and you add your own.
+Things that need a person, in one list: decisions, passwords and keys, calls, checks. Taibu adds items when it runs into something only you can do, your team can assign you work, and you add your own.
 
-**The tick-list icon in the left rail.** The number on it is how many are still open.
+Open **To-do** in the rail. Home shows the same list under **"Only you can do these"**.
 
-## Adding something
+![To-do with Assigned to you](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-todo.png)
 
-Type it in the box at the top and press Enter. That is the whole thing.
+## How do I add a to-do?
 
-Click any task to rename it. Tick the circle to finish it. Finished work folds away under **Done**, still there if you want to look. The bin appears when you hover, and removing something offers you an undo rather than a confirmation box.
+Type it in **"Add something to do, then press Enter"** and press Enter.
+
+Click a to-do to rename it. Tick it off with **"Mark as done"**. Done items fold away under **"Done"**, and **"Put it back"** reopens one. **"Remove"** deletes it, with an undo.
 
 ## When Taibu adds something
 
-Agents put work here instead of burying it in a reply you might scroll past. They do it when they hit something they cannot finish themselves:
+Agents put things here instead of burying them in a reply:
 
 - a decision only you can make
 - a password or API key they must not invent
-- something needing your approval, or a call you need to make
+- something that needs your approval, or a call you need to make
 
-Those items carry a violet bar down the left and a chip naming which agent asked, so you can tell at a glance what came from you and what came from Taibu. If the agent left context, it appears under the title.
+Each item is labelled **"From Taibu"** (with the agent that asked) or **"You"**, and shows any context the agent left.
 
-## What this is not
+## Assigned to you
 
-It is a list, nothing more. Nothing on the page runs anything, sends anything, or starts an agent. Ticking a task off does not tell Taibu to do it, and adding one does not either. If you want work done, ask in a conversation.
+In a team, **"Assigned to you"** shows the assignments colleagues gave you, while any are open. Each has **"Accept"**, **"Mark done"** and **"Open"**. **"Team activity"** takes you to the full view in Company. See [Company and your team](team.md).
 
-## Where it lives
+## What this list is not
 
-`.taibu/todos.json` in your project, so each project has its own list. It is an ordinary file: you can read it, back it up, or edit it by hand.
+Nothing on the page runs anything, sends anything or starts an agent. Ticking a to-do off does not tell Taibu to do it. If you want work done, ask an agent.
+
+The list is the file `.taibu/todos.json` in your project, so each project has its own.

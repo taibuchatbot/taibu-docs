@@ -1,42 +1,47 @@
 # AI engines
 
-Taibu AI OS can run on three different AI engines. Pick yours in **Settings → AI Engine**. Your projects, files, and skills stay the same — only the AI that does the work changes.
+Taibu can run on three different AI engines. Pick yours in **Settings → General → "AI engine"**. Your projects, files, and skills stay the same. Only the AI that does the work changes.
 
 ## The three engines
 
 | | Claude Code | OpenAI Codex | Local model (Ollama) |
 |---|---|---|---|
 | **You need** | Claude subscription (Pro/Max) | ChatGPT subscription (Plus/Pro/Team) | A decent computer, nothing else |
-| **Cost** | Your existing subscription | Your existing subscription | Free — runs on your machine |
-| **Internet** | Required | Required | **Not required** — fully offline |
-| **Quality** | Best — full experience | Very good | Depends on the model and your hardware — noticeably weaker on complex, multi-step work |
-| **Skills (/onboard, /audit…)** | Native | Yes — Taibu copies them where Codex looks | Yes, but see the warning below |
+| **Cost** | Your existing subscription | Your existing subscription | Free, runs on your machine |
+| **Internet** | Required | Required | **Not required**, fully offline |
+| **Quality** | Best, the full experience | Very good | Depends on the model and your hardware, noticeably weaker on complex, multi-step work |
+| **Skills (/onboard, /audit…)** | Native | Yes, Taibu copies them where Codex looks | Yes, but see the warning below |
 | **Routines** | Yes | Yes | Not recommended |
 | **Connecting tools (MCP)** | Yes | Yes, its own registry | Yes, same as Codex |
-| **Gmail / Drive / Calendar** | Yes | **No** — those are Claude account connectors | **No** |
+| **Gmail / Drive / Calendar** | Yes | **No**, those are Claude account connectors | **No** |
 
 **Our recommendation:** Claude Code for the full experience. Codex if you already pay for ChatGPT and not for Claude. Local models when privacy or offline work matters more than polish.
 
 ## Claude Code (default)
 
-1. Install: `winget install Anthropic.Claude` (the app also offers this on first run)
-2. Sign in with your Claude subscription — the app guides you.
+1. Install: the sign-in window has an install button, and Taibu installs Claude Code for you on first run.
+2. Sign in with your Claude subscription. The app guides you.
 
 ## OpenAI Codex
 
-1. Install: `npm install -g @openai/codex`
-2. Settings → AI Engine → **OpenAI Codex** — the app opens `codex login`; sign in with your ChatGPT account in the browser.
-3. That's it. Your project instructions work automatically (the workspace ships an `AGENTS.md` that Codex reads).
+1. Open the sign-in window for Codex. On first run, click **"Have ChatGPT instead? Use OpenAI Codex"** at the bottom of the sign-in window. Later, pick **OpenAI Codex** as an agent's engine with the button under the message box.
+2. Click **"Install OpenAI Codex"**. Taibu downloads the program from OpenAI (about 200 MB), checks it against OpenAI's published checksum and puts it in your user folder. You need no Node.js and no terminal.
+3. Click **"Sign in with ChatGPT"** and sign in with your ChatGPT account (Plus, Pro, or Team) in the browser.
+4. That's it. Your project instructions work automatically (the workspace ships an `AGENTS.md` that Codex reads).
+
+If Codex is already on the computer, for example installed with npm, Taibu uses that one and skips step 2.
+
+Taibu starts Codex with its supported non-repository option, so a new Taibu project works even when it has not been initialized as a Git repository. You do not need to run `git init` just to use the AI.
 
 ## Local model (Ollama)
 
-Runs entirely on your machine — nothing leaves your computer. Good for sensitive data and offline work.
+Runs entirely on your machine: nothing leaves your computer. Good for sensitive data and offline work.
 
 1. Install [Ollama](https://ollama.com) and pull a coding model, e.g.: `ollama pull gpt-oss:20b`
-2. Install Codex CLI (it drives the local model): `npm install -g @openai/codex`
-3. Settings → AI Engine → **Local model (Ollama)**. The model picker lists whatever models Ollama has.
+2. Install Codex, which drives the local model: the sign-in window for the local model has an **"Install OpenAI Codex"** button.
+3. Settings → General → "AI engine" → **Local model (Ollama)**. The model picker lists whatever models Ollama has.
 
-**Honest expectations:** a local model is not Claude, and the gap is bigger than it looks. Taibu gives a local model the same instructions, memory and skills as any other engine, so the plumbing is not the limit — the model is. A small model (around 4B) reasons at length and then fails to call a tool at all, which means it cannot edit files, run commands or use a connected tool. Use 20B or larger if you want it to actually do work rather than just write text, and try your real workflow before committing to it.
+**Honest expectations:** a local model is not Claude, and the gap is bigger than it looks. Taibu gives a local model the same instructions, memory and skills as any other engine, so the plumbing is not the limit, the model is. A small model (around 4B) reasons at length and then fails to call a tool at all, which means it cannot edit files, run commands or use a connected tool. Use 20B or larger if you want it to actually do work rather than just write text, and try your real workflow before committing to it.
 
 Scheduled routines on a local model are not recommended for the same reason: an unattended run that cannot use tools produces nothing useful.
 
@@ -54,4 +59,4 @@ Two things stay Claude-only, honestly: **Gmail, Google Drive and Google Calendar
 
 ## Switching engines
 
-Switching is instant and safe — it changes which AI answers, not your data. Each chat session belongs to one engine; after switching, start a fresh message and the new engine picks up the project from its files (CLAUDE.md / AGENTS.md, memory.md, context/).
+Switching is instant and safe: it changes which AI answers, not your data. Each chat session belongs to one engine; after switching, start a fresh message and the new engine picks up the project from its files (CLAUDE.md / AGENTS.md, memory.md, context/).

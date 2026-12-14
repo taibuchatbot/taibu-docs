@@ -2,9 +2,9 @@
 
 Taibu remembers your work across months. Everything is plain files in your project that you can read, edit or delete.
 
-**Gear icon → Settings → "Memory"**
+Open **Settings → "Memory"**. You can also ask any agent "what do you remember about…".
 
-![The memory panel](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/15-memory.png)
+![The memory panel](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-memory.png)
 
 ## Three layers, and the files behind them
 
@@ -60,6 +60,6 @@ Add the **"Memory tidy-up"** routine and Taibu consolidates weekly: merging dupl
 
 Memory is local. It is ordinary files in your project folder, and nothing goes to a Taibu server.
 
-A memory with **no scope is private** and never leaves your computer. That is the default. Only memories explicitly given a team scope are ever shared, and even then they are encrypted before they leave. See **Working as a team** for how scopes work.
+A memory with **no scope is private** and never leaves your computer. That is the default. Giving a single fact a team scope only applies to teams still on Team Classic; on Team 2.0 the company knowledge you share lives in Company, Playbook, and the memory folder itself cannot be shared. See [Company and your team](team.md).
 
-Two files are never shared with a team no matter how sharing is set up: your onboarding answers (`intake.md`) and your personal profile (`context/persona.md`). See **Your data** for the rest of what Taibu writes about you.
+Two files are never shared with a team no matter how sharing is set up: your onboarding answers (`intake.md`) and your personal profile (`context/persona.md`). See [Your data](your-data.md) for the rest of what Taibu writes about you.

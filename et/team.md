@@ -1,81 +1,134 @@
-# Tiimina töötamine
+# Ettevõte ja sinu tiim
 
-**Inimeste ikoon → "Tiim"**
+Vasaku riba jaotises **Ettevõte** töötab sinu tiim koos. Seal on ettevõtte teadmised ja töökorraldus, tiimi liikmed ning nende ülesanded. Tiim ja ettevõte on nüüd samas kohas. Sellel lehel tutvustame nelja vahekaarti, inimeste kutsumist ja jagamist.
 
-Tiimis jagamine laseb grupil töötada sama ettevõtte teadmise pealt. Kõik jagatu on **krüpteeritud sinu enda arvutis** enne, kui see kuhugi liigub, ja see sünkroonib läbi taristu, **mida sina omad**. Mitte miski ei liigu läbi Taibu serveri.
+## Neli vahekaarti
 
-## Kuidas see töötab
+Ava vasakul ribal **Ettevõte**. Ülaservas on järgmised vahekaardid:
 
-Tiimi juht loob **skoobid** ehk sihtrühmad, näiteks müük, turundus või üks iga kliendi jaoks, otsustab, kes millisesse kuulub, ja valib, mida jagada. Kui tiimikaaslasel ei ole skoobi võtit, siis ta päriselt ei saa selle skoobi sisu lugeda, isegi kui ta näeb sünkroonimiskausta.
+- **"Tiimi tegevus"**: anna ülesandeid ja jälgi nende täitmist
+- **"Tööjuhend"**: mida ettevõte müüb ja kellele, strateegia, protseduurid ning reeglid
+- **"Oskused ja automatiseerimine"**: jagatud agenditiimid, rutiinid ja oskused
+- **"Tiimi seaded"**: inimesed, rühmad, kutsed, jagatud kaustad ja tiim ise
 
-![Skoobid, ligipääsumaatriks ja jagatud kausta lülitid](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/et/23-team-admin.png)
+Kui sul pole veel tiimi, kuvatakse vahekaardil **"Tiimi tegevus"** teade **"Tiimi veel pole"** ning võimalus tiim luua või sellega liituda.
 
-## Kuhu see sünkroonib
+## Kuidas tiimi luua?
 
-| Valik | Sobib hästi |
-|---|---|
-| **Jagatud kaust** | Kõige lihtsam ja kiirem. Suuna see kausta, mida hoiab sünkroonis Syncthing, NAS või pilveketas |
-| **Git-hoidla** | Sinu enda privaatne hoidla koos täieliku ajalooga. Kõik peavad enne giti sisse logima |
+Tiimid asuvad sinu ettevõtte enda Supabase'i kontol ELis. Kõik andmed krüptitakse sinu arvutis enne sealt lahkumist. Neid saab avada ainult sinu tiim, mitte Supabase ega Taibu.
 
-Git-hoidla puhul peab igal inimesel olema oma masinas git sisse logitud, enne kui see töötab. Käivita `gh auth login` või klooni hoidla üks kord käsitsi, et sisselogimine jääks meelde. Taibu ei salvesta sinu tokenit, seega kasutab ta sinu süsteemi git-sisselogimist. Kui see puudub, ütleb Tiimi leht seda sulle.
+1. Ava **Ettevõte → "Tiimi seaded"** ja vali **"Loo mu ettevõttele tiim"**.
+2. Sisesta oma nimi ja tiimi nimi, tavaliselt ettevõtte nimi.
+3. Logi Supabase'i sisse, sobib ka tasuta konto, ja loo juurdepääsutõend. Kleebi see Taibusse. Seda kasutatakse seadistamiseks ainult üks kord ja seda ei salvestata.
+4. Vali **"A new project"**, see on soovitatav, ja asukohaks EL ning seejärel **"Set up my team"**. Seadistamine võtab mõne minuti. Kui see katkeb, jätkub seadistamine järgmisel korral.
 
-## Seadistamine juhina
+Supabase'i tasuta pakett sisaldab 1 GB salvestusruumi. Kui sul on nimeline litsents, saab tiimi luua ainult sinu ettevõtte Taibu konto administraator. Vaata jaotist [Litsents ja arveldamine](licence.md).
 
-1. Vajuta **"Loo tiim"**, pane nimi ja vali kaust või git
-2. Lisa **skoob**, näiteks `company`
-3. Lülita sisse see, mida tahad jagada
-4. Kopeeri **tiimikood** ja saada see kolleegidele
+## Kuidas kedagi kutsuda?
 
-## Liitumine liikmena
+1. Vajuta jaotises **"Tiimi seaded"** nuppu **"Kopeeri kutse"** ning saada kutse e-posti teel või vestluses.
+2. Kolleeg avab Taibu, läheb jaotisse **Ettevõte → "Tiimi seaded"**, valib **"Liitu minu ettevõtte tiimiga"**, kleebib kutse ja vajutab **"Liitu"**. Seejärel sisestab ta oma nime ja vajutab **"Join team"**. Taibu loob tema arvutis tiimi jaoks uue projekti. Teised projektid jäävad muutmata.
+3. Tema nimi ilmub jaotisse **"Inimesed"** koos märkega **"soovib liituda"**. Vajuta **"Luba sisse"**.
 
-1. Kleebi tiimikood jaotisesse **"Liitu tiimiga"**
-2. Vajuta **"Sünkrooni kohe"**. Näed teadet "Ootan administraatori kinnitust"
-3. Tiimi juht kinnitab sind ühe vajutusega ja sinu ligipääs jõuab kohale järgmise sünkroonimisega
+**"Lükka tagasi"** peidab taotluse ainult sinu arvutis. Kolleeg ei saa liituda enne, kui sa ta sisse lubad. Kui kolleeg liitub uuest arvutist, kuvatakse tema nime juures teade **"soovib uuest arvutist liituda kasutajana"**.
 
-![Mida liige näeb kinnituse ootel](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/et/24-team-pending.png)
+## Tiimi tegevus
 
-Sina saadad koodi ainult ühe korra.
+![Ettevõte, tiimi tegevus koos ülesandekaartidega](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-company-activity.png)
 
-## Mida saad jagada
+### Ülesande andmine
 
-Ettevõtte käsiraamat, ettevõtte reeglid, mälu, ettevõtte kontekst, oskused, viited, otsused, tööriistad ja ükskõik milline kaust, mille valid.
+Vali jaotises **"Anna ülesanne"** inimene, rühm või **"Kõik"**, kirjelda, mida tuleb teha, ja lisa soovi korral üksikasjad. Vajuta **"Saada"**.
 
-Kui lülitad kausta välja, siis jagamine peatub sellest hetkest alates. See ei kustuta midagi: kõigile jääb alles koopia, mis neil juba on, ja sinu enda failid jäävad täpselt sinna, kus nad on.
+- Rühmale või kõigile antud ülesandest luuakse igale inimesele eraldi ülesanne.
+- Nad saavad hüpikakna ning võivad ülesande vastu võtta, vastata, kellegi kaasata või ülesande tehtuks märkida.
 
-## Ühes suunas või mõlemas
+### Ülesandekaardid
 
-Igal üksusel on seadistus **"Kes võib seda muuta"**:
+Igal kaardil kuvatakse selle olek: **"Alustamise ootel"**, **"Töös"** või **"Valmis"**. Kui ülesanne pole vähemalt kolm päeva edasi liikunud, kuvatakse ka päevade arv märkega **"Uudiseid pole olnud"**. Ava kaart, et näha, kes ülesande andis, kes vastutab ja kes aitab.
 
-- **Ainult mina**. Juhi koopia on tõde. Liikmed loevad seda, nende muudatused edasi ei levi. Kasuta seda ettevõtte põhiteadmiseks
-- **Igaüks skoobis**. Kahesuunaline. Kõik panustavad ja kõik saavad. Kasuta seda jagatud mälu jaoks
+Olenevalt sinu rollist kuvatakse järgmised valikud:
 
-Kui muudatused lähevad konflikti, jätab süsteem alles uuema versiooni ja salvestab teise selle kõrvale, nii et midagi ei lähe kaotsi.
+- **"Tee Taibu abil"**: annab ülesande ja selle failid sinu agendile
+- **"Kinnita"** ja **"Märgi tehtuks"**
+- **"Vasta"**, **"Lisa fail"**, **"Kaasa keegi"**, **"Anna vastutus üle"**
+- **"Ava uuesti"** lõpetatud ülesandel, kui oled ülesande andja või vastutaja
 
-## Ettevõtte reeglid ilma kellegi oma üle kirjutamata
+Kaardid on jaotatud vaadetesse **"Sulle"** ja **"Sinu antud ülesanded"**. Tiimi omanik ning oma rühmade puhul ka rühmajuhid näevad lisaks vaadet **"Sinu tiim tööhoos"**. Seal on näha, kes millega tegeleb, milliseid ülesandeid pole alustatud, mille kohta pole uudiseid ja mis on sel nädalal valmis saanud. Inimese ülesannete vaatamiseks klõpsa tema nimel.
 
-Sinu juhiste fail segab ettevõtte põhimõtteid isiklike asjadega, nagu sinu nimi, keel ja prioriteedid, seega Taibu ei sünkrooni seda faili kunagi.
+Uued ülesanded ilmuvad ka akna ülaservas oleva kella alla, avalehele ja ülesannete lehele. Kellal olev roheline number näitab, mitut uut ülesannet sa pole veel vaadanud.
 
-Selle asemel kirjutab juht ettevõtte reeglid ühte kohta ja iga liikme Taibu lisab need tema enda juhistesse eraldi märgitud plokina. Isiklikud seaded jäävad puutumata. Muudad reeglit ja kõik saavad selle kätte.
+## Tööjuhend
 
-## Mida ei jagata kunagi
+![Ettevõte, tööjuhend](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-playbook.png)
 
-**Sinu isiklik profiil ja sinu hääl ei lahku kunagi sinu arvutist**, ükskõik mida seaded ütlevad. Igaüks hoiab alles oma kirjutamisviisi. Mälu ilma skoobita on privaatne ja see on vaikimisi nii.
+Tööjuhendis on viis jaotist: **"Mida müüme"**, **"Kellele müüme"**, **"Strateegia ja prioriteedid"**, **"Kuidas me töötame"** ja **"Reeglid kõigile"**. Iga jaotise juures on olek **"Pole veel kirjas"**, **"Ainult sina"** või **"Jagatud"**.
 
-## Tiimi ülevaated
+- Tühjas jaotises on nupp **"Koosta Taibuga"**. Taibu koostab teksti olemasolevate teadmiste põhjal ja küsib ainult puuduvat teavet.
+- Täidetud jaotise ülaservas on **"Jaga"** ja **"Muuda"**.
+- Jaotis **"Kuidas me töötame"** sisaldab samm-sammulisi protseduure. Kasuta nuppu **"Lisa tööjuhis Taibuga"**.
 
-Juht saab tegevusaruanded sisse lülitada. Iga liige otsustab ise, kas osaleda, ja näeb täpselt, mida saadetaks.
+Allpool olev jaotis **"Rühmade ja inimeste reeglid"** sisaldab lisareegleid, mida järgivad ainult mõned kolleegid, näiteks turundusrühma suhtlusstiili. Vajuta **"Uued reeglid"**, et koostada need Taibu abil.
 
-**Saadetakse:** mitu vestlust ja milliste agentidega, kuidas mälu kasvas, teemade ja oskuste nimed, tegevus päevade kaupa ja kohad, kus töö paistab takerduvat.
+## Oskused ja automatiseerimine
 
-**Mitte kunagi ei saadeta:** mida sina kirjutasid või millele AI vastas, sinu mustandid, sinu privaatne mälu, sinu võtmed, mitte midagi isiklikku.
+![Ettevõte, oskused ja automatiseerimine](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-company-skills.png)
 
-![Nõusolekukaart, mida liige näeb](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/et/25-team-consent.png)
+- **Agenditiimid**: jaga agenti lehel Agendid. Koos agendiga jagatakse ka tema abilised ja oskused. Kolleeg vajutab **"Lisa minu agentide hulka"**.
+- **Rutiinid**: jaga rutiini lehel Rutiinid. Iga kolleeg otsustab nupuga **"Lülita sisse"**, kas rutiin tema arvutis töötab.
+- **Oskused**: sinu loodud oskused, millest igaühel on oma nupp **"Jaga"**.
 
-Midagi ei saadeta enne, kui oled nõus, ja sa saad selle igal ajal peatada.
+Kui sulle on saabunud midagi uut, kuvatakse riba **"Sulle valmis:"**. **"Võta kõik kasutusele"** lisab kõik korraga.
 
-## Piirangud, mida tasub teada
+## Tiimi seaded
 
-- Kellegi eemaldamine vaatab ettepoole. Tema võtmed vahetatakse välja, nii et ta ei saa enam midagi uut, aga juba sünkroonitud koopiad jäävad tema masinasse alles
-- Tiimi põhivõti on juhi seadmes. Varunda seda nagu parooli
-- Jagamine on teadmise jaoks, mitte meedia jaoks. Igal skoobil on suuruspiirang
-- Tiimi liikmesus käib projekti kaupa. Kui ühendad ühe projekti, siis teised jäävad puutumata
+![Ettevõte, tiimi seaded koos inimeste ja rühmadega](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-team-settings.png)
+
+- **"Inimesed"**: kõik tiimi liikmed, märk **"Administraator"** ja liikmete rühmad. Administraator näeb siin liitumistaotlusi.
+- **"Rühmad"**: administraator vajutab **"Uus grupp"**, annab sellele nime ja klõpsab inimeste lisamiseks nende nimedel. Klõpsa inimese nimel uuesti, et määrata ta rühmajuhiks, mida tähistab kroon, ning kolmandat korda, et ta rühmast eemaldada. **"Kolleegid saavad ise liituda"** võimaldab inimestel alustamisel rühma valida, näiteks oma rolli järgi.
+- **Rühmajuhid** näevad jaotist **"Sinu juhitud grupid"** ja saavad nupuga **"Muuda liikmeid"** muuta oma rühma liikmeid. Kui tiimi omaniku Taibu on avatud, jõustub muudatus minuti jooksul.
+- **"Jagatud kaustad"**: tiimiga jagatud terved projektikaustad. Vaata jaotist [Jagatud kaustad](shared-folders.md).
+- **"Sinu foto"**: kolleegid näevad seda ülesannete juures ja hüpikakendes.
+- **"Andmete säilitamine ja privaatsus"**: millises Supabase'i projektis hoitakse tiimi andmeid.
+- **"Kustuta tiim"** administraatorile või **"Lahku tiimist"** kõigile teistele. Kustutamine eemaldab tiimi sellest projektist. Ettevõtte andmed jäävad alles.
+- **"Team Classicu tööriistad"**: varasem viis mälu ja oskuste tiimiga jagamiseks. See töötab endiselt ja jätkab sünkroonimist. Team Classicus loodud tiimi puhul kuvatakse **"See tiim kasutab Team Classicut"** ja avatakse vana vaade.
+
+## Tiimiga jagamine
+
+Tiimi administraator jagab üksust selle enda juurest. See võib olla tööjuhendi jaotis, oskus, agent, rutiin, äpp või kaust.
+
+![Jagamisvalik koos sihtrühmade ning valikutega Saab kasutada ja Saab muuta](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-share.png)
+
+- Kui klõpsad otse nupul **"Jaga"**, jagatakse üksust kõigiga ja neile antakse kasutusõigus.
+- Selle kõrval olev nool avab kõik valikud.
+
+**"Kes selle saab"**: saajaks võid valida kogu tiimi valikuga **"Kõik tiimis"**, ühe või mitu rühma valikuga **"Rühmad"** või üksikud inimesed valikuga **"Inimesed"**. Neid valikuid saab kombineerida.
+
+**"Mida nad teha saavad"**:
+
+- **"Saab kasutada"**: nende Taibu kasutab seda ja saab sinu tehtud uuendused. Nende jaoks on see kirjutuskaitstud.
+- **"Saab muuta"**: nende tehtud muudatused jõuavad ka kõigile teistele, kellel see üksus on.
+
+### Mida näeb kolleeg, kellel on õigus "Saab kasutada"
+
+Ettevõtte fail, mis on jagatud õigusega **"Saab kasutada"**, on kolleegi jaoks kõikjal kirjutuskaitstud. See kehtib tööjuhendis, failiredaktoris ja jaotises **Seaded → "Minu ettevõtte DNA"**. Faili juures kuvatakse sinu nimi märkega **"Jagas"**, märge **"kirjutuskaitstud"** ja rida **"Viimati sünkroonitud"**, mis näitab, millal fail viimati saabus.
+
+Sinu versioon jääb alati kehtima. Kui kolleegi arvutis on faili siiski muudetud, asendab järgmine uuendus selle sinu versiooniga ja säilitab kolleegi muudatuse kõrval eraldi koopiana nimega `<name>.conflict-<date>`. Nii ei lähe midagi kaduma.
+
+**"Määra kellelegi teised õigused"** võimaldab anda ühele rühmale või inimesele teistsugused õigused või valida **"Jäta välja"**, et üks inimene ei saaks üksust, mida jagatakse kõigi teistega.
+
+**"Lõpeta jagamine"** toimib olenevalt üksuse liigist erinevalt. Jagatud agenditiim või rutiin eemaldatakse ka kolleegidelt. Teadmised ja oskused jäävad kolleegidele viimati saadud versioonina alles.
+
+Jagatud üksused ilmuvad iga kolleegi Taibus samasse kohta. Nende juures on märge **"Tiimilt"** ja sinu tiimi nimi ning neid kasutatakse automaatselt. Rühmajuht saab jagada oma oskusi, reegleid ja teadmisi rühmaga ning valida, kes rühmast saab üksused, mida tiimi omanik rühmaga jagas.
+
+## Mida kunagi ei jagata
+
+- Sinu isiklik profiil, persoona ja privaatne mälu jäävad sinu arvutisse.
+- Failid ja võtmed ei lahku sinu arvutist, kui sa neid ise ei jaga.
+- Taibu enda seadete, tööriistade või võtmetega kaustu ei saa jagada.
+
+## Mida tasub teada
+
+- Tiimi andmed krüptitakse sinu arvutis ja neid hoitakse sinu ettevõtte enda Supabase'i kontol ELis.
+- Kui eemaldad kellegi rühmast, ei saa ta enam uuendusi. Tema arvutis juba olevad koopiad jäävad alles.
+- Tiimi liikmesus on projektipõhine. Tiimiga liitumine ei mõjuta sinu teisi projekte. Kui vahetad projekti, näed jaotises Ettevõte kohe valitud projekti tiimi.

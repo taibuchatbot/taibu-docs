@@ -1,53 +1,61 @@
 # Getting started
 
-Taibu AI OS turns an AI assistant into a business operating system. You give it goals in plain language; it turns them into steps and does the work.
+Taibu is a business OS that runs on your own computer. You give it goals in plain language, it turns them into steps, does the work in your project files and asks before anything leaves your computer.
 
-![Taibu on the Home screen](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/01-hero.png)
+![Taibu on the Home screen](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-home.png)
 
 ## What you need
 
-- **A licence key** for Taibu, emailed when you bought it
-- **Claude Code**, the engine that does the work. The app installs it for you
-- **A Claude account**: Claude Pro, Max or Team, or Anthropic API billing
+- **A Taibu licence key.** It arrives by email after you start a trial or buy a plan.
+- **An AI engine.** Claude Code (with a Claude Pro, Max or Team plan, or Anthropic API billing) or OpenAI Codex (with a ChatGPT plan). Taibu installs the engine for you.
+- **Windows or a Mac.**
 
-Your Claude subscription is separate from your Taibu licence.
+Your Claude or ChatGPT plan is separate from your Taibu licence and is paid to Anthropic or OpenAI directly.
 
 ## First run
 
 1. **Activate** with your licence key.
-2. **Pick your language.** This also sets the language of every new project you create.
 
-![The language picker](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/04-language.png)
-3. **Choose a folder** where your projects will be saved.
+   ![The activation card](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-activate.png)
 
-![Choosing where projects live](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/05-folder-warning.png)
-4. **Install Claude Code and sign in.** Press "Install Claude Code", then "I have a Claude subscription", and finish in your browser. Taibu notices within a few seconds.
+2. **Pick your language.** It sets the app's language and the language of every new project.
+
+   ![The language picker](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-language.png)
+
+3. **Choose the folder** where your projects are saved.
+4. **Install the engine and sign in.** Press the install button, then sign in with your Claude or ChatGPT account in the browser. Taibu notices within a few seconds. Have ChatGPT instead of Claude? The sign-in window offers the other engine at the bottom.
 5. **Create your first project.**
 
-If the browser does not open during sign-in, expand "If something doesn't work…" for copy-paste steps.
+If the browser does not open during sign-in, open **"If something doesn't work…"** in the same window for steps you can copy.
 
 ## Projects
 
-A project is a folder holding one body of work: your business, or one client. It contains your chats, memory, skills, keys, routines and files. Switching projects switches all of it.
+**Already have a Team 2.0 invitation?** On the first-project screen, open **"Join my company's team"** and paste the invitation. You do not need to create a project first. Taibu creates the team's local project when you join. Your admin then approves your join request.
 
-Most people need only one. Create more when work should stay genuinely separate.
+A project is one folder for one body of work: your business, or one client. It holds your agents and chats, memory, skills, keys, routines, apps and files. Switching projects switches all of it.
 
-**Sidebar → "Projects" → "Add project…"**. Tick "Use my profile from …" to copy your personal answers across so you do not fill them in twice.
+Most people need one project. Make another when work must stay separate.
 
-![Adding a project](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/07-new-project.png)
+**How do I add a project?** Open the project switcher at the top left, then **"Add project…"**.
 
-New projects take their language from Settings, not from the create dialog. Set the app language first if you want a project in a different language.
+![Adding a project](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-new-project.png)
 
-Hovering a project gives you "Clone", "Export (zip)" and "Remove from list". Removing takes it out of Taibu; the files stay on disk.
+You choose how the project starts:
 
-## Setting up your profile
+- **"Get set up together"** is marked **"Recommended"** and is chosen already. Taibu asks a few questions that follow your answers, can take a look at your website, and ends with two to four helpers that each have a first task. It takes about ten minutes, and Taibu works much better once it knows your business.
+- **"Start right now"** skips the questions and Taibu picks up your details as you work. It is offered from your second project on: your first project always starts with the interview.
+- **"Bring something over from another project"** lets you pick, item by item, what to copy from a project you already have. Nothing comes along unless you tick it.
 
-The first time you open a fresh project, Taibu runs a short tour and then asks about you: your name, what you do, your priorities, and a sample of your writing.
+A new project takes its language from **Settings → General → "App language"**. Hover a project in the switcher for **"Rename"**, **"Clone"**, **"Export (zip)"** and **"Remove from list"**. Removing a project only takes it off the list: the files stay on your disk.
 
-The writing sample matters more than people expect. Paste something you actually wrote, unedited. That is what teaches Taibu your voice.
+## After setup
 
-![The profile form, on the writing samples](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/09-profile.png)
+- What Taibu learned about your business is in **Settings → "My business DNA"**, and how you write and decide is in **Settings → "My persona"**. Both can be edited any time. See [Your data](your-data.md).
+- **Help → "Take the tour"** walks you through the main pages again.
+- If you are joining a colleague's team instead of running the business, your company knowledge arrives when you join. See [Company and your team](team.md).
 
-"Skip for now" does not come back. If you skip it, edit everything later in **Settings → My data and goals**.
+## Next
 
-If you are joining a team rather than running the business, Taibu gives you a shorter setup and your company knowledge arrives when you join the team.
+- [How Taibu works](tutorial.md): the layout and the working loop.
+- [Home](home.md): what needs you today.
+- [Agents and chat](chat-and-agents.md): giving Taibu work.
