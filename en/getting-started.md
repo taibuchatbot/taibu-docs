@@ -46,7 +46,9 @@ You choose how the project starts:
 - **"Start right now"** skips the questions and Taibu picks up your details as you work. It is offered from your second project on: your first project always starts with the interview.
 - **"Bring something over from another project"** lets you pick, item by item, what to copy from a project you already have. Nothing comes along unless you tick it.
 
-A new project takes its language from **Settings → General → "App language"**. Hover a project in the switcher for **"Rename"**, **"Clone"**, **"Export (zip)"** and **"Remove from list"**. Removing a project only takes it off the list: the files stay on your disk.
+While you answer, the engine in use (Claude or ChatGPT) is shown at the top right with a **"Change"** link. If it is out of allowance, not signed in or does not answer, Taibu says so and offers **"Open Settings"**, **"Try again"** or **"Continue with simple questions"**. The simple questions are the same for everyone and are marked as simple, so Taibu never switches to them without telling you. When Taibu reads your website it reads up to eight pages and lists which ones; if it could only read the home page it says so. On a question you can tick options, write **"Or answer in your own words"**, or choose **"I'll tell you later"**: that topic stays open and is listed in the **"Check"** step. You can open Settings, Help, another view or another project at any time. The setup pauses with every answer kept, and Home shows **"Finish setting up Taibu"** with how many topics are answered. Use **"Continue"** to pick it up.
+
+A new project takes its language from **Settings → General → "App language"**. Hover a project in the switcher for **"Rename"**, **"Clone"**, **"Export (zip)"** and **"Remove from list"**. Removing a project only takes it off the list: the files stay on your disk. If an agent is still working in it, Taibu says so and stops that agent (and its routines and apps) when you confirm.
 
 ## After setup
 

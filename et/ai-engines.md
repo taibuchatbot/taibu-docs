@@ -57,6 +57,8 @@ Taibu hoiab kasutuskogemuse kõigi mootorite puhul ühesugusena ja teeb vajaliku
 
 Kaks asja töötavad ainult Claude'iga: **Gmail, Google Drive ja Google Calendar**, sest need on seotud sinu Anthropicu kontoga ega ole Taibu paigaldatud tööriistad, ning **õiguste alampiir**, mis blokeerib ohtlikud käsud igas režiimis. Teiste mootorite puhul töötab ajastatud töö liivakastis, mis ei lase sellel sinu projektist väljuda.
 
+Väljalogimine: **Seaded → Üldine → "Logi välja"**, nupu **"Logi uuesti sisse"** kõrval, logib Claude'i või ChatGPT sellest arvutist välja. Sisse saad uuesti logida igal ajal.
+
 ## Mootori vahetamine
 
 Mootori vahetamine on kohene ja turvaline. See muudab vastuseid andvat AI-d, mitte sinu andmeid. Iga vestlusseanss kuulub ühele mootorile. Pärast mootori vahetamist saada uus sõnum. Uus mootor tutvub projektiga selle failide kaudu (CLAUDE.md / AGENTS.md, memory.md, context/).

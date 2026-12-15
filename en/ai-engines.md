@@ -57,6 +57,8 @@ Taibu keeps the experience the same on every engine, and does the translating fo
 
 Two things stay Claude-only, honestly: **Gmail, Google Drive and Google Calendar**, because those are connectors on your Anthropic account rather than something Taibu installs, and the **permission floor** that blocks dangerous commands in every mode. On other engines, scheduled work runs in a sandbox that keeps it inside your project instead.
 
+Signing out: **Settings → General → "Sign out"**, next to **"Sign in again"**, signs Claude or ChatGPT out on this computer. You can sign in again at any time.
+
 ## Switching engines
 
 Switching is instant and safe: it changes which AI answers, not your data. Each chat session belongs to one engine; after switching, start a fresh message and the new engine picks up the project from its files (CLAUDE.md / AGENTS.md, memory.md, context/).

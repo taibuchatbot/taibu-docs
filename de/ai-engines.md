@@ -57,6 +57,8 @@ Taibu sorgt bei jeder Engine für dasselbe Nutzungserlebnis und übernimmt die A
 
 Zwei Dinge sind ausschließlich mit Claude verfügbar: **Gmail, Google Drive und Google Calendar**, weil es sich dabei um Konnektoren deines Anthropic-Kontos handelt und nicht um Komponenten, die Taibu installiert. Das gilt auch für die **Mindestberechtigungsstufe**, die in jedem Modus gefährliche Befehle blockiert. Bei anderen Engines werden geplante Aufgaben stattdessen in einer Sandbox ausgeführt, die sie auf dein Projekt beschränkt.
 
+Abmelden: **Einstellungen → Allgemein → "Abmelden"**, neben **"Erneut anmelden"**, meldet Claude oder ChatGPT auf diesem Computer ab. Du kannst dich jederzeit wieder anmelden.
+
 ## Engines wechseln
 
 Der Wechsel erfolgt sofort und ist sicher: Er ändert nur, welche KI antwortet, nicht deine Daten. Jede Chatsitzung gehört zu einer Engine. Sende nach dem Wechsel eine neue Nachricht. Die neue Engine übernimmt das Projekt anhand seiner Dateien (CLAUDE.md / AGENTS.md, memory.md, context/).

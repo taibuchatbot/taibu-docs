@@ -46,7 +46,9 @@ Saad valida, kuidas projektiga alustada:
 - **"Alusta kohe"** jätab küsimused vahele ja Taibu õpib sinu ettevõtet tundma töö käigus. Seda valikut pakutakse alates teisest projektist. Esimene projekt algab alati intervjuuga.
 - **"Too midagi teisest projektist üle"** võimaldab valida ükshaaval, mida olemasolevast projektist kopeerida. Kopeeritakse ainult sinu märgitud asjad.
 
-Uue projekti keel võetakse seadest **Seaded → Üldine → "Äpi keel"**. Projektivahetajas projektile kursori viimisel kuvatakse valikud **"Nimeta ümber"**, **"Klooni"**, **"Ekspordi (zip)"** ja **"Eemalda loendist"**. Projekti eemaldamisel kaob see ainult loendist. Failid jäävad sinu kettale alles.
+Küsimuste ajal näed üleval paremal, millist mootorit (Claude või ChatGPT) kasutatakse, koos lingiga **"Muuda"**. Kui mootori limiit on täis, ta pole sisse logitud või ei vasta, ütleb Taibu seda ja pakub **"Ava seaded"**, **"Proovi uuesti"** või **"Jätka lihtsate küsimustega"**. Lihtsad küsimused on kõigile ühesugused ja märgitud lihtsatena, nii et Taibu ei lülitu neile kunagi vaikselt. Veebilehte lugedes loeb Taibu kuni kaheksa lehte ja näitab, millised need olid; kui ta sai lugeda ainult avalehte, ütleb ta seda. Küsimusele saad vastata valikutega, kirjutada **"Või vasta oma sõnadega"** või valida **"Räägin sellest hiljem"**: teema jääb lahti ja ilmub sammu **"Kontroll"** loendisse. Seaded, Abi, mõne muu vaate või teise projekti saad avada igal ajal. Seadistus peatub ja kõik vastused jäävad alles, ning Kodu näitab kaarti **"Lõpeta Taibu seadistamine"**, kus on kirjas, mitu teemat on vastatud. **"Jätka"** viib sind tagasi.
+
+Uue projekti keel võetakse seadest **Seaded → Üldine → "Äpi keel"**. Projektivahetajas projektile kursori viimisel kuvatakse valikud **"Nimeta ümber"**, **"Klooni"**, **"Ekspordi (zip)"** ja **"Eemalda loendist"**. Projekti eemaldamisel kaob see ainult loendist. Failid jäävad sinu kettale alles. Kui selles töötab veel mõni agent, ütleb Taibu seda ja peatab agendi (ning selle rutiinid ja äpid), kui kinnitad.
 
 ## Pärast seadistamist
 
