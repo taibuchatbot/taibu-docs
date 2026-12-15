@@ -2,7 +2,7 @@
 
 Taibu kann Software für dein Unternehmen erstellen: Dashboards, Berichte, Boards und kleine Portale. Du beschreibst, was du sehen möchtest. Taibu ruft die Daten aus den von dir verbundenen Tools ab, erstellt die App und legt sie auf der Apps-Seite ab.
 
-Apps sind Teil des Team-Tarifs. Öffne **Apps** unter **"Mehr"** in der Seitenleiste oder hefte den Eintrag mit einem Rechtsklick auf die Seitenleiste an.
+Apps sind Teil des Tarifs Business. Öffne **Apps** unter **"Mehr"** in der Seitenleiste oder hefte den Eintrag mit einem Rechtsklick auf die Seitenleiste an.
 
 ![Die Apps-Seite](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-apps.png)
 

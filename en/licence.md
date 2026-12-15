@@ -8,10 +8,10 @@ Your Taibu licence, the computers it runs on, and how admins manage licences and
 
 | Plan | Monthly | Billed yearly |
 |---|---|---|
-| **Solo** | 67 EUR a month | 47 EUR a month (564 EUR a year) |
-| **Team**, from 2 licences | 127 EUR per person a month | 89 EUR per person a month |
+| **Personal**, from 1 licence | 67 EUR per licence a month | 47 EUR per licence a month (564 EUR a year) |
+| **Business**, from 2 licences | 127 EUR per person a month | 89 EUR per person a month |
 
-Prices are before VAT. Every plan starts with a 7 day free trial. Team adds Apps and shared team work: team sharing, team apps, shared folders. On Solo those pages are locked.
+Prices are before VAT. Every plan starts with a 7 day free trial. Both plans can have up to 50 licences at the same price per licence. Business adds Apps and shared team work: team sharing, team apps, shared folders. On Personal those pages are locked, however many licences it has.
 
 You can ask for a refund within 14 days of your first payment by writing to hello@taibu.eu. Customers who bought before 13 December 2026 keep the refund terms they bought under. The full terms are at taibu.eu.
 
@@ -58,9 +58,9 @@ Only an admin of your company's Taibu account can create a team.
 
 Signed in as admin, **"Billing"** shows your subscription:
 
-- **"Number of licences"**: move the slider or type a number. Under it you see the exact price for that number: what is charged now and what each renewal costs. More licences are added today, charged for the rest of this period, and you can hand them out at once. Fewer licences leave at the next renewal, and the period already paid is not refunded. To go below the licences people hold, first use **"Remove licence"** on a row under **"Licences"**. During the trial nothing is charged. Team needs at least 2 licences.
+- **"Number of licences"**: move the slider or type a number. Under it you see the exact price for that number: what is charged now and what each renewal costs. More licences are added today, charged for the rest of this period, and you can hand them out at once. Fewer licences leave at the next renewal, and the period already paid is not refunded. To go below the licences people hold, first use **"Remove licence"** on a row under **"Licences"**. During the trial nothing is charged. Personal needs at least 1 licence and Business at least 2.
 - **"Switch to annual billing"** happens today: the unused part of this month is credited and the year is charged. **"Switch to monthly billing"** happens when the paid year runs out.
-- **"See the price"** and the licence number show **"What this change costs"**, the exact amount from Stripe including VAT, before you confirm. Going above one licence moves you to Team.
+- **"See the price"** and the licence number show **"What this change costs"**, the exact amount from Stripe including VAT, before you confirm. More licences on Personal stay on Personal at the same price per licence.
 - A change waiting for the next renewal can be cancelled with **"Cancel this change"**.
 - **"Card and billing details"** opens Stripe's secure page in your browser. Taibu never sees your card.
 - **"Invoices"** lists your invoices.

@@ -2,7 +2,7 @@
 
 Eine Team-App ist eine App, die dein gesamtes Team gemeinsam nutzt: geteilte Tabellen mit Live-Daten, Kommentaren, Dateien und Zuweisungen sowie optional einer eigenen Ansicht. Die Daten bleiben verschlüsselt in der unternehmenseigenen Supabase-Instanz, und alle sehen dieselben Zeilen.
 
-Team-Apps benötigen ein Team in der unternehmenseigenen Supabase-Instanz und den Team-Tarif. Apps, die nur du verwendest, findest du auf der Seite [Apps](apps.md).
+Team-Apps benötigen ein Team in der unternehmenseigenen Supabase-Instanz und den Tarif Business. Apps, die nur du verwendest, findest du auf der Seite [Apps](apps.md).
 
 ![Tabelle einer Team-App](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-team-app.png)
 

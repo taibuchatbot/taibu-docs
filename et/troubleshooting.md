@@ -28,7 +28,7 @@ Need asuvad menüüs **"Veel"** (…). Tee ribal paremklõps ja kinnita need val
 Häälassistent vajab sinu AssemblyAI võtit. Lisa see jaotises **Seaded → Kohanda → "Häälassistent"**. Vaata lehte [Hääl- ja ekraanijuhtimine](voice-assistant.md).
 
 **Rakendused või tiimifunktsioonid on lukus**
-Need kuuluvad tiimipaketti. Vaata lehte [Litsents ja arveldamine](licence.md).
+Need kuuluvad Business paketti. Vaata lehte [Litsents ja arveldamine](licence.md).
 
 **Rakendus on tühi**
 Kontrolli, kas server töötab. Ava äpp Äppide lehelt uuesti, et selle salvestatud käivituskäsk tööle panna, või palu äpi loonud agendil veateadet uurida. Kui äpp töötab väljaspool Taibut, kuid vanemas Taibus jääb tühjaks, uuenda Taibu versioonile 2.1.0 või uuemale.

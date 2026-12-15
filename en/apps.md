@@ -2,7 +2,7 @@
 
 Taibu can build software for your business: dashboards, reports, boards and small portals. You describe what you want to see, it pulls the data from the tools you connected, builds the app and keeps it on the Apps page.
 
-Apps are part of the Team plan. Open **Apps** under **"More"** in the rail (or pin it with a right-click on the rail).
+Apps are part of the Business plan. Open **Apps** under **"More"** in the rail (or pin it with a right-click on the rail).
 
 ![The Apps page](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-apps.png)
 

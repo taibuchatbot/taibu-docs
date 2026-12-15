@@ -2,7 +2,7 @@
 
 Taibu saab sinu ettevõttele luua tarkvara: juhtpaneele, aruandeid, tahvleid ja väikseid portaale. Kirjelda, mida soovid näha. Taibu võtab andmed sinu ühendatud tööriistadest, loob äpi ja lisab selle Äppide lehele.
 
-Äpid kuuluvad Team-paketti. Ava külgribal **"Veel"** alt **Äpid** või kinnita see külgribale parema hiireklõpsuga.
+Äpid kuuluvad Business paketti. Ava külgribal **"Veel"** alt **Äpid** või kinnita see külgribale parema hiireklõpsuga.
 
 ![Äppide leht](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-apps.png)
 

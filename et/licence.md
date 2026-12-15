@@ -8,10 +8,10 @@ Siit saad teada, kuidas sinu Taibu litsents toimib, millistes arvutites seda kas
 
 | Pakett | Kuupõhine arveldamine | Aastase arveldamise korral |
 |---|---|---|
-| **Solo** | 67 EUR kuus | 47 EUR kuus (564 EUR aastas) |
-| **Team**, alates 2 litsentsist | 127 EUR inimese kohta kuus | 89 EUR inimese kohta kuus |
+| **Personal**, alates 1 litsentsist | 67 EUR litsentsi kohta kuus | 47 EUR litsentsi kohta kuus (564 EUR aastas) |
+| **Business**, alates 2 litsentsist | 127 EUR inimese kohta kuus | 89 EUR inimese kohta kuus |
 
-Hindadele lisandub käibemaks. Iga pakett algab 7-päevase tasuta prooviperioodiga. Team sisaldab äppe ja tiimi ühistööd: tiimiga jagamist, tiimiäppe ning jagatud kaustu. Solo paketis on need lehed lukustatud.
+Hindadele lisandub käibemaks. Iga pakett algab 7-päevase tasuta prooviperioodiga. Mõlemas paketis võib olla kuni 50 litsentsi sama litsentsihinnaga. Business pakett sisaldab äppe ja tiimi ühistööd: tiimiga jagamist, tiimiäppe ning jagatud kaustu. Personal paketis on need lehed lukustatud, olenemata litsentside arvust.
 
 Raha tagastamist saab taotleda 14 päeva jooksul esimesest maksest, kirjutades aadressile hello@taibu.eu. Enne 13. detsembrit 2026 ostnud klientidele jäävad kehtima ostu ajal kehtinud raha tagastamise tingimused. Täielikud tingimused leiad veebisaidilt taibu.eu.
 
@@ -58,9 +58,9 @@ Tiimi saab luua ainult sinu ettevõtte Taibu konto administraator.
 
 Kui oled administraatorina sisse loginud, näed jaotises **"Arveldamine"** oma tellimust:
 
-- **"Litsentside arv"**: liiguta liugurit või sisesta arv. Selle all näed valitud litsentside täpset hinda, kohe võetavat tasu ja iga järgmise perioodi maksumust. Lisalitsentsid lisatakse kohe ja nende eest võetakse tasu jooksva perioodi järelejäänud aja eest. Saad need kohe kasutajatele määrata. Litsentside arvu vähendamine jõustub tellimuse järgmisel pikenemisel ning juba tasutud perioodi eest raha tagasi ei maksta. Kui soovid litsentside arvu vähendada allapoole kasutajatele määratud litsentside arvu, vali esmalt jaotises **"Litsentsid"** vastaval real **"Eemalda litsents"**. Prooviperioodi ajal tasu ei võeta. Team vajab vähemalt 2 litsentsi.
+- **"Litsentside arv"**: liiguta liugurit või sisesta arv. Selle all näed valitud litsentside täpset hinda, kohe võetavat tasu ja iga järgmise perioodi maksumust. Lisalitsentsid lisatakse kohe ja nende eest võetakse tasu jooksva perioodi järelejäänud aja eest. Saad need kohe kasutajatele määrata. Litsentside arvu vähendamine jõustub tellimuse järgmisel pikenemisel ning juba tasutud perioodi eest raha tagasi ei maksta. Kui soovid litsentside arvu vähendada allapoole kasutajatele määratud litsentside arvu, vali esmalt jaotises **"Litsentsid"** vastaval real **"Eemalda litsents"**. Prooviperioodi ajal tasu ei võeta. Personal pakett vajab vähemalt 1 ja Business pakett vähemalt 2 litsentsi.
 - **"Vali aastane arveldamine"** jõustub kohe: jooksva kuu kasutamata osa maksumus arvestatakse aasta hinnast maha ja tasu võetakse aasta eest. **"Vali kuupõhine arveldamine"** jõustub tasutud aasta lõppemisel.
-- **"Vaata hinda"** avab litsentside arvu juures vaate **"Muudatuse maksumus"**, kus näed enne kinnitamist Stripe'i arvutatud täpset summat koos käibemaksuga. Rohkem kui ühe litsentsi valimisel lähed üle Team paketile.
+- **"Vaata hinda"** avab litsentside arvu juures vaate **"Muudatuse maksumus"**, kus näed enne kinnitamist Stripe'i arvutatud täpset summat koos käibemaksuga. Lisalitsentsid jäävad Personal paketis samale paketile ja samale litsentsihinnale.
 - Järgmist pikenemist ootava muudatuse saad tühistada valikuga **"Tühista see muudatus"**.
 - **"Kaardi- ja arveldusandmed"** avab brauseris Stripe'i turvalise lehe. Taibu ei näe sinu kaardiandmeid.
 - **"Arved"** kuvab sinu arved.

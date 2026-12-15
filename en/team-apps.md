@@ -2,7 +2,7 @@
 
 A team app is an app your whole team uses together: shared tables with live data, comments, files and assignments, and optionally a screen of your own. The data stays in your company's own Supabase, encrypted, and everyone sees the same rows.
 
-Team apps need a team on your company's own Supabase and the Team plan. Apps that only you use are on the [Apps](apps.md) page.
+Team apps need a team on your company's own Supabase and the Business plan. Apps that only you use are on the [Apps](apps.md) page.
 
 ![A team app table](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-team-app.png)
 

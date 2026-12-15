@@ -28,7 +28,7 @@ They are under **"More"** (…). Right-click the rail and use **"Show in the bar
 The voice assistant needs your AssemblyAI key. Add it in **Settings → Customise → "Voice assistant"**. See [Voice and screen control](voice-assistant.md).
 
 **Apps or team features are locked**
-They are part of the Team plan. See [Licence and billing](licence.md).
+They are part of the Business plan. See [Licence and billing](licence.md).
 
 **An app is blank**
 Check that its server is running. Open it again from Apps to start its saved command, or ask the agent that built it to read the error. If it runs outside Taibu but stays blank inside an older copy of Taibu, update to 2.1.0 or newer.

@@ -8,10 +8,10 @@ Deine Taibu Lizenz, die Computer, auf denen sie verwendet wird, sowie die Verwal
 
 | Tarif | Monatlich | Jährliche Abrechnung |
 |---|---|---|
-| **Solo** | 67 EUR pro Monat | 47 EUR pro Monat (564 EUR pro Jahr) |
-| **Team**, ab 2 Lizenzen | 127 EUR pro Person und Monat | 89 EUR pro Person und Monat |
+| **Personal**, ab 1 Lizenz | 67 EUR pro Lizenz und Monat | 47 EUR pro Lizenz und Monat (564 EUR pro Jahr) |
+| **Business**, ab 2 Lizenzen | 127 EUR pro Person und Monat | 89 EUR pro Person und Monat |
 
-Alle Preise verstehen sich zuzüglich Umsatzsteuer. Jeder Tarif beginnt mit einer kostenlosen 7-tägigen Testphase. Team umfasst zusätzlich Apps und Funktionen für die gemeinsame Arbeit im Team: Freigaben im Team, Team-Apps und freigegebene Ordner. Bei Solo sind diese Seiten gesperrt.
+Alle Preise verstehen sich zuzüglich Umsatzsteuer. Jeder Tarif beginnt mit einer kostenlosen 7-tägigen Testphase. Beide Tarife können bis zu 50 Lizenzen zum gleichen Preis pro Lizenz haben. Business umfasst zusätzlich Apps und Funktionen für die gemeinsame Arbeit im Team: Freigaben im Team, Team-Apps und freigegebene Ordner. Bei Personal sind diese Seiten gesperrt, egal wie viele Lizenzen es hat.
 
 Du kannst innerhalb von 14 Tagen nach deiner ersten Zahlung eine Rückerstattung anfordern. Schreib dazu an hello@taibu.eu. Für Kunden, die vor dem 13. Dezember 2026 gekauft haben, gelten weiterhin die beim Kauf vereinbarten Rückerstattungsbedingungen. Die vollständigen Bedingungen findest du auf taibu.eu.
 
@@ -58,9 +58,9 @@ Nur ein Admin des Taibu Kontos deines Unternehmens kann ein Team erstellen.
 
 Wenn du als Admin angemeldet bist, zeigt **"Abrechnung"** dein Abo an:
 
-- **"Anzahl der Lizenzen"**: Verschiebe den Regler oder gib eine Zahl ein. Darunter siehst du den genauen Preis für diese Anzahl: den jetzt fälligen Betrag und die Kosten jeder Verlängerung. Weitere Lizenzen werden heute hinzugefügt und für den verbleibenden Teil des aktuellen Zeitraums berechnet. Du kannst sie sofort vergeben. Weniger Lizenzen gelten ab der nächsten Verlängerung. Für den bereits bezahlten Zeitraum erfolgt keine Rückerstattung. Wenn du die Anzahl unter die bereits vergebenen Lizenzen reduzieren möchtest, verwende zuerst **"Lizenz entfernen"** in einer Zeile unter **"Lizenzen"**. Während der Testphase fallen keine Kosten an. Team erfordert mindestens 2 Lizenzen.
+- **"Anzahl der Lizenzen"**: Verschiebe den Regler oder gib eine Zahl ein. Darunter siehst du den genauen Preis für diese Anzahl: den jetzt fälligen Betrag und die Kosten jeder Verlängerung. Weitere Lizenzen werden heute hinzugefügt und für den verbleibenden Teil des aktuellen Zeitraums berechnet. Du kannst sie sofort vergeben. Weniger Lizenzen gelten ab der nächsten Verlängerung. Für den bereits bezahlten Zeitraum erfolgt keine Rückerstattung. Wenn du die Anzahl unter die bereits vergebenen Lizenzen reduzieren möchtest, verwende zuerst **"Lizenz entfernen"** in einer Zeile unter **"Lizenzen"**. Während der Testphase fallen keine Kosten an. Personal erfordert mindestens 1 Lizenz und Business mindestens 2.
 - **"Auf jährliche Abrechnung wechseln"** erfolgt heute: Der ungenutzte Teil dieses Monats wird gutgeschrieben und das Jahr wird berechnet. **"Auf monatliche Abrechnung wechseln"** erfolgt nach Ablauf des bezahlten Jahres.
-- **"Preis anzeigen"** und die Anzahl der Lizenzen zeigen unter **"Kosten dieser Änderung"** den genauen Betrag von Stripe einschließlich Umsatzsteuer an, bevor du bestätigst. Wenn du auf mehr als eine Lizenz wechselst, wechselst du zu Team.
+- **"Preis anzeigen"** und die Anzahl der Lizenzen zeigen unter **"Kosten dieser Änderung"** den genauen Betrag von Stripe einschließlich Umsatzsteuer an, bevor du bestätigst. Mehr Lizenzen im Tarif Personal bleiben im Tarif Personal, zum gleichen Preis pro Lizenz.
 - Eine für die nächste Verlängerung vorgemerkte Änderung kannst du mit **"Diese Änderung stornieren"** stornieren.
 - **"Karten- und Rechnungsdaten"** öffnet die sichere Seite von Stripe in deinem Browser. Taibu erhält niemals Zugriff auf deine Kartendaten.
 - **"Rechnungen"** listet deine Rechnungen auf.

@@ -2,7 +2,7 @@
 
 Tiimiäpp on äpp, mida kogu tiim koos kasutab. Selles on reaalajas andmetega ühised tabelid, kommentaarid, failid ja ülesanded ning soovi korral ka kohandatud kuva. Andmeid hoitakse krüpteeritult sinu ettevõtte enda Supabase'i andmebaasis ja kõik näevad samu ridu.
 
-Tiimiäppide kasutamiseks peab ettevõttel olema enda Supabase'is loodud tiim ja Team-pakett. Ainult enda kasutatavad äpid leiad lehelt [Äpid](apps.md).
+Tiimiäppide kasutamiseks peab ettevõttel olema enda Supabase'is loodud tiim ja Business pakett. Ainult enda kasutatavad äpid leiad lehelt [Äpid](apps.md).
 
 ![Tiimiäpi tabel](https://raw.githubusercontent.com/taibuchatbot/taibu-docs/main/images/v2-team-app.png)
 
