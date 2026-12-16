@@ -16,19 +16,31 @@ Klicke auf **„Routine hinzufügen“** oder **„Hinzufügen“**. Wähle dann
 | Wöchentliche Prüfung | Montags 09:00 |
 | Unbeantwortete Leads | Täglich 09:00 |
 | Mitbewerber beobachten | Montags 08:00 |
+| Monatsbericht | Am 1. jedes Monats, 08:30 |
+| Jahresrückblick | 5. Januar, 09:00 |
 | Abendjournal | Täglich 18:00 |
 | Erinnerungen aufräumen | Sonntags 20:00 |
 | Meinen Schreibstil lernen | Freitags 16:00 |
 
 Gib einen Namen ein und lege fest, was wann erledigt werden soll. Lass das Nachholen aktiviert, damit ein Durchlauf, der bei geschlossener App verpasst wurde, einmalig ausgeführt wird, wenn du die App öffnest.
 
-Du kannst auch einfach einen Agenten oder den Sprachassistenten bitten: „Erstelle mir jeden Wochentag um 08:30 ein Briefing zu neuen Leads.“ Die Routine wird hinzugefügt und du erfährst, wann sie ausgeführt wird.
+## Auswählen, wann die Routine ausgeführt wird
+
+Wähle unter **„Zeitplan“** aus, wie oft die Routine ausgeführt werden soll:
+
+- **„Täglich“**, **„Montag bis Freitag“**, **„Wochenenden“** oder **„Tage wählen“** für die von dir ausgewählten Wochentage.
+- **„Monatlich“**: an einem Tag des Monats von 1 bis 31 oder am **„Letzten Tag im Monat“**.
+- **„Jährlich“**: in einem Monat und an einem Tag, zum Beispiel am 5. Januar.
+
+Lege dann die Uhrzeit fest. Die Uhrzeiten richten sich nach der Uhr deines Computers. Wenn ein Monat den von dir gewählten Tag nicht hat, etwa den 31. im April oder den 30. im Februar, wird die Routine stattdessen am letzten Tag dieses Monats ausgeführt. Eine jährliche Routine am 29. Februar wird in Jahren, die keine Schaltjahre sind, am 28. Februar ausgeführt. Auf der Seite einer Routine siehst du, wann sie das nächste Mal ausgeführt wird.
+
+Du kannst auch einfach einen Agenten oder den Sprachassistenten bitten: „Erstelle mir jeden Wochentag um 08:30 ein Briefing zu neuen Leads“ oder „Erstelle am 1. jedes Monats meinen Monatsbericht“. Die Routine wird hinzugefügt und du erfährst, wann sie ausgeführt wird.
 
 ## So funktioniert die Zeitplanung
 
 **Routinen werden nur ausgeführt, während Taibu geöffnet ist**, und zwar auf deinem eigenen Computer nach dessen lokaler Uhrzeit. In der Cloud wird nichts ausgeführt.
 
-- Beim Nachholen wird nur der letzte verpasste Zeitpunkt ausgeführt, niemals der gesamte Rückstand.
+- Beim Nachholen wird nur der letzte verpasste Zeitpunkt ausgeführt, niemals der gesamte Rückstand. Eine monatliche Routine, die drei Monate lang verpasst wurde, wird beim Öffnen von Taibu einmal ausgeführt, nicht dreimal.
 - Projektübergreifend wird immer nur eine Routine gleichzeitig ausgeführt.
 - Routinen werden für jedes Projekt in deiner Liste ausgeführt, nicht nur für das gerade geöffnete.
 

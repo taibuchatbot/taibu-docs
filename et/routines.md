@@ -16,19 +16,31 @@ Klõpsa **"Lisa rutiin"** või **"Lisa"**. Seejärel vali valmis mall või kirju
 | Iganädalane audit | Esmaspäeviti 09:00 |
 | Vastamata müügivihjed | Iga päev 09:00 |
 | Konkurentide jälgimine | Esmaspäeviti 08:00 |
+| Kuuaruanne | Iga kuu 1. kuupäeval 08:30 |
+| Aastaülevaade | 5. jaanuaril 09:00 |
 | Õhtune päevik | Iga päev 18:00 |
 | Mälu korrastamine | Pühapäeviti 20:00 |
 | Õpi minu kirjutamisstiili | Reedeti 16:00 |
 
 Anna rutiinile nimi ning määra, mida ja millal see tegema peab. Hoia järelejõudmine sisse lülitatud. Nii käivitub äpi sulgemise ajal vahele jäänud rutiin ühe korra, kui äpi uuesti avad.
 
-Võid paluda rutiini lisada ka agendil või häälassistendil, näiteks: „Koosta mulle igal tööpäeval kell 08:30 ülevaade uutest müügivihjetest.” Assistent lisab rutiini ja ütleb, millal see käivitub.
+## Käivitusaja valimine
+
+Vali jaotises **"Ajakava"**, kui tihti rutiin käivitub:
+
+- **"Iga päev"**, **"Esmaspäevast reedeni"**, **"Nädalavahetustel"** või **"Vali päevad"**, et valida sobivad nädalapäevad.
+- **"Iga kuu"**: vali kuupäev 1 kuni 31 või **"Kuu viimane päev"**.
+- **"Iga aasta"**: vali kuu ja kuupäev, näiteks 5. jaanuar.
+
+Seejärel määra kellaaeg. Rutiinid järgivad sinu arvuti kellaaega. Kui valitud kuupäeva mõnes kuus pole, näiteks 31. aprillil või 30. veebruaril, käivitub rutiin selle kuu viimasel päeval. Iga-aastane rutiin, mille kuupäev on 29. veebruar, käivitub lihtaastal 28. veebruaril. Rutiini lehel näed ka järgmist käivitusaega.
+
+Võid paluda rutiini lisada ka agendil või häälassistendil, näiteks: „Koosta mulle igal tööpäeval kell 08:30 ülevaade uutest müügivihjetest” või „Koosta iga kuu 1. kuupäeval minu kuuaruanne”. Assistent lisab rutiini ja ütleb, millal see käivitub.
 
 ## Kuidas ajastamine toimib?
 
 **Rutiinid käivituvad ainult siis, kui Taibu on sinu arvutis avatud**, ning järgivad arvuti kohalikku kellaaega. Pilves ei käivitata midagi.
 
-- Järelejõudmisel käivitatakse ainult kõige hiljutisem vahele jäänud kord. Varasemaid kordi tagantjärele ei käivitata.
+- Järelejõudmisel käivitatakse ainult kõige hiljutisem vahele jäänud kord. Varasemaid kordi tagantjärele ei käivitata. Kui igakuine rutiin jäi kolm kuud käivitamata, käivitub see Taibu avamisel ühe korra, mitte kolm korda.
 - Kõigi projektide peale saab korraga töötada ainult üks rutiin.
 - Rutiinid käivituvad kõigi loendis olevate projektide jaoks, mitte ainult avatud projekti jaoks.
 
