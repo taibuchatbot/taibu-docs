@@ -12,6 +12,8 @@ Klicke in der Titelleiste neben dem Projektwechsler auf die Ordnerschaltfläche 
 
 ## Mit Dateien arbeiten
 
+Ziehe am Rand der Dateiliste. Taibu merkt sich die Breite. Bewege die Maus über einen Dateinamen, um die Aktionen zu sehen. **Speichern unter** erstellt eine Kopie. Bei aktiver Team 2.0-Synchronisierung kannst du mit **Teilen** eine Person auswählen, eine Nachricht hinzufügen und bestätigen. Die gespeicherte Datei erscheint mit deinem Namen im Aufgabeneingang.
+
 - Klicke auf eine Datei, um sie zu öffnen.
 - Klicke mit der rechten Maustaste auf eine Datei oder einen Ordner, um **"Umbenennen"**, **"Löschen"**, **"Pfad kopieren"** oder **"Datei zu Favoriten hinzufügen"** auszuwählen. Favorisierte Dateien bleiben oben unter **"Favoriten"**.
 - Ziehe Dateien auf Ordner, um sie zu verschieben. Ziehe Dateien von deinem Desktop in die Seitenleiste, um sie in das Projekt zu kopieren.

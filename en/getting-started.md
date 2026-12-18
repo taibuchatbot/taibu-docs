@@ -30,6 +30,14 @@ If the browser does not open during sign-in, open **"If something doesn't workâ€
 
 ## Projects
 
+### Subprojects
+
+Choose **New subproject** in the project menu or use **Link existing project** to keep files in place. Legal and Marketing can have separate agents, chats and local notes. Search memory to find the main projectâ€™s business DNA, facts and journal entries alongside local results. **Project overview** shows tasks and drafts and lets you ask another project a question or suggest a fact for approval.
+
+**Unlink subproject** ends sharing for new requests and keeps existing files and chats. Secure mode pauses sharing. Agents with full access can still edit files in other folders.
+
+### Setting up a main project
+
 **Already have a Team 2.0 invitation?** On the first-project screen, open **"Join my company's team"** and paste the invitation. You do not need to create a project first. Taibu creates the team's local project when you join. Your admin then approves your join request.
 
 A project is one folder for one body of work: your business, or one client. It holds your agents and chats, memory, skills, keys, routines, apps and files. Switching projects switches all of it.

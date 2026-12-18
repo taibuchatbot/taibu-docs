@@ -30,6 +30,14 @@ Wenn sich der Browser bei der Anmeldung nicht öffnet, öffne im selben Fenster 
 
 ## Projekte
 
+### Unterprojekte
+
+Wähle im Projektmenü **Neues Unterprojekt** oder **Projekt verknüpfen**. Die Dateien bleiben am selben Ort. Recht und Marketing haben eigene Agenten, Chats und Notizen. Die Gedächtnissuche findet auch das Unternehmensprofil, Fakten und Tagebucheinträge des Hauptprojekts. In der **Projektübersicht** siehst du Aufgaben und Entwürfe. Du kannst Fragen stellen und Fakten zur Freigabe vorschlagen.
+
+**Verknüpfung lösen** beendet den Zugriff für neue Anfragen. Dateien und Chats bleiben erhalten. Im sicheren Modus pausiert die Freigabe. Agenten mit Vollzugriff können auch Dateien in anderen Ordnern ändern.
+
+### Hauptprojekt einrichten
+
 **Du hast schon eine Einladung für Team 2.0?** Öffne auf der Seite für dein erstes Projekt **"Dem Team meines Unternehmens beitreten"** und füge die Einladung ein. Du musst vorher kein Projekt erstellen. Taibu legt beim Beitritt das lokale Teamprojekt an. Danach bestätigt der Admin deine Beitrittsanfrage.
 
 Ein Projekt ist ein Ordner für einen zusammengehörigen Arbeitsbereich, also für dein Unternehmen oder einen einzelnen Kunden. Er enthält deine Agenten und Chats, Erinnerungen, Skills, Schlüssel, Routinen, Apps und Dateien. Wenn du das Projekt wechselst, wechselst du all diese Inhalte.

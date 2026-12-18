@@ -12,6 +12,8 @@ Vajuta tiitliribal projektivaliku kõrval olevat kaustanuppu või klahvikombinat
 
 ## Failidega töötamine
 
+Lohista failipaneeli serva. Taibu jätab laiuse meelde. Toimingute nägemiseks vii hiir failinimele. **Salvesta nimega** teeb failist koopia. Kui Team 2.0 sünkroonimine on sisse lülitatud, vali **Jaga**, vali kolleeg, lisa soovi korral sõnum ja kinnita. Salvestatud fail jõuab sinu nimega kolleegi ülesannete postkasti.
+
 - Faili avamiseks klõpsa sellel.
 - Paremklõpsa failil või kaustal, et valida **"Nimeta ümber"**, **"Kustuta"**, **"Kopeeri failitee"** või **"Märgi see fail tärniga"**. Tärniga märgitud failid püsivad loendi ülaosas jaotises **"Tärniga märgitud"**.
 - Failide teisaldamiseks lohista need kaustadesse. Töölaualt projekti kopeerimiseks lohista failid failide paneelile.

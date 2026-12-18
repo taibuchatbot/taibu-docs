@@ -12,6 +12,8 @@ Press the folder button in the title bar, next to the project switcher, or Ctrl+
 
 ## Working with files
 
+Drag the edge of Files to resize it. Taibu remembers the width. Hover over a filename to see its actions. **Save as** saves a copy anywhere. With Team 2.0 sync active, choose **Share**, pick a colleague, add an optional message and confirm. The saved file appears in their assignment inbox with your name.
+
 - Click a file to open it.
 - Right-click a file or folder for **"Rename"**, **"Delete"**, **"Copy path"** and **"Star this file"**. Starred files stay at the top under **"Starred"**.
 - Drag files onto folders to move them. Drag files in from your desktop to copy them into the project.

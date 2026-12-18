@@ -30,6 +30,14 @@ Kui brauser sisselogimisel ei avane, ava samas aknas **"Kui midagi ei tööta…
 
 ## Projektid
 
+### Alamprojektid
+
+Vali projektimenüüst **Uus alamprojekt** või **Seo olemasolev projekt**. Failid jäävad paika. Näiteks õiguse ja turunduse alamprojektil on kummalgi oma agendid, vestlused ja märkmed. Mäluotsingust leiad ka põhiprojekti ettevõtte DNA, faktid ja päevikukirjed. **Projektide ülevaade** näitab ülesandeid ja mustandeid. Sealt saad saata teisele projektile küsimuse või pakkuda põhiprojektile kinnitamiseks uut fakti.
+
+Valik **Eemalda seos** lõpetab uute päringute puhul teadmiste jagamise. Failid ja vestlused jäävad alles. Turvarežiim peatab jagamise. Täieliku juurdepääsuga agendid saavad siiski muuta ka teiste kaustade faile.
+
+### Põhiprojekti seadistamine
+
 **Said juba Team 2.0 kutse?** Ava esimese projekti loomise lehel **"Liitu minu ettevõtte tiimiga"** ja kleebi kutse. Projekti ei pea enne ise looma. Taibu loob liitumisel sinu arvutisse tiimi projekti. Seejärel kinnitab tiimi haldur sinu liitumistaotluse.
 
 Projekt on ühe tervikliku töö jaoks mõeldud kaust, näiteks sinu ettevõtte või ühe kliendi jaoks. Seal on sinu agendid ja vestlused, mälu, oskused, võtmed, rutiinid, äpid ja failid. Projekti vahetades vahetub kõik.
