@@ -12,6 +12,8 @@ Press the folder button in the title bar, next to the project switcher, or Ctrl+
 
 ## Working with files
 
+The admin can enable **File and folder sharing** beside each person in **Company**, **Team settings**. Enabled members can share saved files with a colleague or **Everyone**, and share project folders, including subfolders and their contents, using the existing audience picker. A member’s folder share starts after the admin’s Taibu next syncs. Turning the switch off blocks new shares and audience changes. Existing copies remain.
+
 Drag the edge of Files to resize it. Taibu remembers the width. Hover over a filename to see its actions. **Save as** saves a copy anywhere. With Team 2.0 sync active, choose **Share**, pick a colleague, add an optional message and confirm. The saved file appears in their assignment inbox with your name.
 
 - Click a file to open it.

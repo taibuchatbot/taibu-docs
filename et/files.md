@@ -12,6 +12,8 @@ Vajuta tiitliribal projektivaliku kõrval olevat kaustanuppu või klahvikombinat
 
 ## Failidega töötamine
 
+Admin saab ettevõtte **Tiimi seadetes** iga liikme juures lülitada sisse **Failide ja kaustade jagamise**. Selle õigusega liige saab jagada salvestatud faili kolleegi või kogu ettevõttega ning jagada projektikaustu koos alamkaustade ja failidega. Liikme jagatud kaust muutub kättesaadavaks pärast admini Taibu järgmist sünkroonimist. Õiguse väljalülitamine takistab uute jagamiste loomist ja saajate muutmist. Olemasolevad koopiad jäävad alles.
+
 Lohista failipaneeli serva. Taibu jätab laiuse meelde. Toimingute nägemiseks vii hiir failinimele. **Salvesta nimega** teeb failist koopia. Kui Team 2.0 sünkroonimine on sisse lülitatud, vali **Jaga**, vali kolleeg, lisa soovi korral sõnum ja kinnita. Salvestatud fail jõuab sinu nimega kolleegi ülesannete postkasti.
 
 - Faili avamiseks klõpsa sellel.

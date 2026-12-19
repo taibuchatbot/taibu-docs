@@ -12,6 +12,8 @@ Klicke in der Titelleiste neben dem Projektwechsler auf die Ordnerschaltfläche 
 
 ## Mit Dateien arbeiten
 
+Der Admin kann unter **Unternehmen**, **Teameinstellungen** bei jeder Person **Dateien und Ordner teilen** aktivieren. Berechtigte Mitglieder können gespeicherte Dateien mit Kollegen oder allen teilen und Projektordner samt Unterordnern und Dateien freigeben. Eine Ordnerfreigabe durch ein Mitglied beginnt nach der nächsten Synchronisierung beim Admin. Wird die Berechtigung deaktiviert, sind neue Freigaben und Änderungen der Empfänger gesperrt. Vorhandene Kopien bleiben erhalten.
+
 Ziehe am Rand der Dateiliste. Taibu merkt sich die Breite. Bewege die Maus über einen Dateinamen, um die Aktionen zu sehen. **Speichern unter** erstellt eine Kopie. Bei aktiver Team 2.0-Synchronisierung kannst du mit **Teilen** eine Person auswählen, eine Nachricht hinzufügen und bestätigen. Die gespeicherte Datei erscheint mit deinem Namen im Aufgabeneingang.
 
 - Klicke auf eine Datei, um sie zu öffnen.
